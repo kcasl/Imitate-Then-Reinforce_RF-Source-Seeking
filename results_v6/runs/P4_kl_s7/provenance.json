@@ -1,0 +1,33 @@
+{
+ "method": "P4",
+ "label": "P4 Dyn(B)+IL+DAgger+RL FT",
+ "kind": "ppo",
+ "seed": 7,
+ "init": "P3",
+ "pretrain": null,
+ "dyn_mode": "candidate",
+ "workers": 14,
+ "hp": {
+  "iters": 600,
+  "lr_actor": 5e-05,
+  "ent_coef": 0.003,
+  "kl_coef": 0.2,
+  "critic_warmup": 10
+ },
+ "label_envs": [
+  "Cantwell",
+  "Edgemere",
+  "Eudora",
+  "Greigsville",
+  "Pablo",
+  "Ribera",
+  "Sands1",
+  "Sands2"
+ ],
+ "reward": "oracle",
+ "params_actor": 1072234,
+ "params_critic": 1072234,
+ "env_steps": 1075200,
+ "trainable": "all actor + critic params (nothing frozen)",
+ "difficulty_sampling": "uniform easy/modest/hard"
+}

@@ -1,0 +1,3977 @@
+{
+"note": "checkpoint selection + STOP-threshold tuning",
+"n": 180,
+"cells": {
+"Swormville/easy": 20,
+"Swormville/modest": 20,
+"Swormville/hard": 20,
+"Sisters1/easy": 20,
+"Sisters1/modest": 20,
+"Sisters1/hard": 20,
+"Sisters2/easy": 20,
+"Sisters2/modest": 20,
+"Sisters2/hard": 20
+},
+"episodes": [
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+146,
+347
+],
+"source": [
+153,
+76
+],
+"heading": -2.4808823458486504,
+"noise_seed": 826490141,
+"geo_m": 2.7800000000000002,
+"euc_m": 2.710903908293321,
+"detour_ratio": 1.0254882113288109,
+"extra_m": 0.06909609170667919,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/000"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+26,
+182
+],
+"source": [
+65,
+440
+],
+"heading": -2.5928694029525197,
+"noise_seed": 877526593,
+"geo_m": 2.97,
+"euc_m": 2.6093102536877444,
+"detour_ratio": 1.138231835713094,
+"extra_m": 0.3606897463122558,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/001"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+292,
+552
+],
+"source": [
+353,
+846
+],
+"heading": -0.966197083325607,
+"noise_seed": 1065753561,
+"geo_m": 3.5500000000000003,
+"euc_m": 3.002615526503518,
+"detour_ratio": 1.1823025521132569,
+"extra_m": 0.5473844734964821,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/002"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+352,
+774
+],
+"source": [
+63,
+739
+],
+"heading": -1.0264433257609569,
+"noise_seed": 384242881,
+"geo_m": 3.24,
+"euc_m": 2.9111166242526254,
+"detour_ratio": 1.1129749914542875,
+"extra_m": 0.3288833757473748,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/003"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+431,
+372
+],
+"source": [
+459,
+633
+],
+"heading": -1.7312314819505106,
+"noise_seed": 2114784300,
+"geo_m": 2.89,
+"euc_m": 2.62497619036821,
+"detour_ratio": 1.1009623670508855,
+"extra_m": 0.2650238096317903,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/004"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+338,
+443
+],
+"source": [
+295,
+732
+],
+"heading": -2.1181104456093323,
+"noise_seed": 1903342422,
+"geo_m": 3.3200000000000003,
+"euc_m": 2.921814504721339,
+"detour_ratio": 1.1362802103402652,
+"extra_m": 0.3981854952786614,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/005"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+422,
+624
+],
+"source": [
+425,
+322
+],
+"heading": -0.6554381084535241,
+"noise_seed": 1839541403,
+"geo_m": 3.0500000000000003,
+"euc_m": 3.020149002946709,
+"detour_ratio": 1.0098839484489561,
+"extra_m": 0.029850997053291195,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/006"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+83,
+272
+],
+"source": [
+36,
+503
+],
+"heading": -2.689343150157927,
+"noise_seed": 701681085,
+"geo_m": 2.7800000000000002,
+"euc_m": 2.35732899697942,
+"detour_ratio": 1.179300811877414,
+"extra_m": 0.42267100302058,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/007"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+44,
+750
+],
+"source": [
+351,
+715
+],
+"heading": 0.8384916960503341,
+"noise_seed": 57633999,
+"geo_m": 3.42,
+"euc_m": 3.089886729315494,
+"detour_ratio": 1.106836690016024,
+"extra_m": 0.3301132706845058,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/008"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+35,
+784
+],
+"source": [
+263,
+759
+],
+"heading": -2.0170640490635234,
+"noise_seed": 1056215740,
+"geo_m": 2.5300000000000002,
+"euc_m": 2.2936651891677653,
+"detour_ratio": 1.103038059760582,
+"extra_m": 0.23633481083223495,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/009"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+444,
+369
+],
+"source": [
+460,
+660
+],
+"heading": -2.120814832004455,
+"noise_seed": 384920081,
+"geo_m": 3.0700000000000003,
+"euc_m": 2.914395306062649,
+"detour_ratio": 1.0533917597292501,
+"extra_m": 0.15560469393735143,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/010"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+324,
+769
+],
+"source": [
+283,
+984
+],
+"heading": -0.5509503493644492,
+"noise_seed": 641514225,
+"geo_m": 2.56,
+"euc_m": 2.1887439320304236,
+"detour_ratio": 1.1696206040992538,
+"extra_m": 0.37125606796957644,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/011"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+455,
+677
+],
+"source": [
+487,
+453
+],
+"heading": -3.0694756139214605,
+"noise_seed": 1421674511,
+"geo_m": 2.56,
+"euc_m": 2.262741699796952,
+"detour_ratio": 1.131370849898476,
+"extra_m": 0.297258300203048,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/012"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+283,
+396
+],
+"source": [
+58,
+371
+],
+"heading": -1.0046188363804123,
+"noise_seed": 51535946,
+"geo_m": 2.5,
+"euc_m": 2.2638462845343543,
+"detour_ratio": 1.1043152607484654,
+"extra_m": 0.23615371546564567,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/013"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+341,
+676
+],
+"source": [
+277,
+953
+],
+"heading": -1.7220921351418244,
+"noise_seed": 1176081548,
+"geo_m": 3.41,
+"euc_m": 2.8429737951659,
+"detour_ratio": 1.1994482699060587,
+"extra_m": 0.5670262048341002,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/014"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+443,
+587
+],
+"source": [
+462,
+319
+],
+"heading": 2.8773559934915456,
+"noise_seed": 1619850841,
+"geo_m": 2.87,
+"euc_m": 2.686726632912251,
+"detour_ratio": 1.0682143709161405,
+"extra_m": 0.18327336708774933,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/015"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+458,
+603
+],
+"source": [
+458,
+318
+],
+"heading": 0.557502740995623,
+"noise_seed": 910387445,
+"geo_m": 2.85,
+"euc_m": 2.85,
+"detour_ratio": 1.0,
+"extra_m": 0.0,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/016"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+479,
+582
+],
+"source": [
+188,
+532
+],
+"heading": 1.9323446312223531,
+"noise_seed": 845172300,
+"geo_m": 3.41,
+"euc_m": 2.952642883926196,
+"detour_ratio": 1.154897538934897,
+"extra_m": 0.45735711607380436,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/017"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+324,
+740
+],
+"source": [
+48,
+741
+],
+"heading": 2.11954996693765,
+"noise_seed": 431005781,
+"geo_m": 2.77,
+"euc_m": 2.760018115882575,
+"detour_ratio": 1.0036166009418503,
+"extra_m": 0.009981884117424844,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/018"
+},
+{
+"building": "Swormville",
+"difficulty": "easy",
+"split": "val",
+"start": [
+312,
+893
+],
+"source": [
+321,
+432
+],
+"heading": -2.8800186425297545,
+"noise_seed": 665110309,
+"geo_m": 4.7,
+"euc_m": 4.6108784412517325,
+"detour_ratio": 1.0193285422471632,
+"extra_m": 0.08912155874826766,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Swormville/easy/019"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+94,
+736
+],
+"source": [
+446,
+394
+],
+"heading": -2.1308818715201454,
+"noise_seed": 1236284843,
+"geo_m": 6.94,
+"euc_m": 4.907830477919953,
+"detour_ratio": 1.4140667717075113,
+"extra_m": 2.0321695220800473,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/modest/000"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+298,
+425
+],
+"source": [
+85,
+721
+],
+"heading": -1.3706091245649756,
+"noise_seed": 1360896844,
+"geo_m": 5.09,
+"euc_m": 3.6467108467768594,
+"detour_ratio": 1.3957783366615946,
+"extra_m": 1.4432891532231404,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/001"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+138,
+546
+],
+"source": [
+301,
+987
+],
+"heading": -2.609211420628575,
+"noise_seed": 1803117258,
+"geo_m": 6.04,
+"euc_m": 4.7015954738790535,
+"detour_ratio": 1.2846702855566379,
+"extra_m": 1.3384045261209465,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/002"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+220,
+529
+],
+"source": [
+250,
+954
+],
+"heading": 2.5535921710389564,
+"noise_seed": 391130436,
+"geo_m": 5.3500000000000005,
+"euc_m": 4.260575078554537,
+"detour_ratio": 1.2556990315530518,
+"extra_m": 1.0894249214454632,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/modest/003"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+206,
+942
+],
+"source": [
+253,
+390
+],
+"heading": -0.4436658531100659,
+"noise_seed": 640203113,
+"geo_m": 6.73,
+"euc_m": 5.539972924121561,
+"detour_ratio": 1.2148073812232818,
+"extra_m": 1.1900270758784393,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/004"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+421,
+296
+],
+"source": [
+68,
+733
+],
+"heading": 1.2878973508287128,
+"noise_seed": 69971841,
+"geo_m": 7.9,
+"euc_m": 5.617632953477826,
+"detour_ratio": 1.4062862535561675,
+"extra_m": 2.2823670465221744,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/005"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+194,
+534
+],
+"source": [
+679,
+575
+],
+"heading": 2.2744948715579874,
+"noise_seed": 396192244,
+"geo_m": 6.7,
+"euc_m": 4.867299045672046,
+"detour_ratio": 1.3765334607820274,
+"extra_m": 1.8327009543279544,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/006"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+289,
+920
+],
+"source": [
+160,
+339
+],
+"heading": 1.3780919315731817,
+"noise_seed": 1745029311,
+"geo_m": 7.12,
+"euc_m": 5.951487209093203,
+"detour_ratio": 1.1963396290462391,
+"extra_m": 1.1685127909067967,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/modest/007"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+209,
+117
+],
+"source": [
+448,
+666
+],
+"heading": 2.2715281680615647,
+"noise_seed": 364804191,
+"geo_m": 7.88,
+"euc_m": 5.987670665626158,
+"detour_ratio": 1.3160376446950013,
+"extra_m": 1.8923293343738417,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/008"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+49,
+455
+],
+"source": [
+283,
+732
+],
+"heading": -1.3042294235945324,
+"noise_seed": 1881057184,
+"geo_m": 5.19,
+"euc_m": 3.6260860442079967,
+"detour_ratio": 1.4312953241388378,
+"extra_m": 1.5639139557920037,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/009"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+350,
+587
+],
+"source": [
+143,
+954
+],
+"heading": 0.5364929753555536,
+"noise_seed": 25266095,
+"geo_m": 5.74,
+"euc_m": 4.2135258394840776,
+"detour_ratio": 1.3622795299394272,
+"extra_m": 1.5264741605159227,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/010"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+452,
+568
+],
+"source": [
+501,
+38
+],
+"heading": 1.5164388970398512,
+"noise_seed": 136082833,
+"geo_m": 7.01,
+"euc_m": 5.322602746777181,
+"detour_ratio": 1.3170248341837143,
+"extra_m": 1.6873972532228185,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/011"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+379,
+977
+],
+"source": [
+597,
+444
+],
+"heading": 2.41691520312318,
+"noise_seed": 1975649982,
+"geo_m": 7.61,
+"euc_m": 5.758584895614547,
+"detour_ratio": 1.3215052201097877,
+"extra_m": 1.8514151043854534,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/modest/012"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+635,
+193
+],
+"source": [
+452,
+549
+],
+"heading": -0.7725552959673969,
+"noise_seed": 2129254306,
+"geo_m": 5.39,
+"euc_m": 4.002811511925087,
+"detour_ratio": 1.346553537168121,
+"extra_m": 1.387188488074913,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/013"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+521,
+683
+],
+"source": [
+73,
+738
+],
+"heading": 0.6963228485126969,
+"noise_seed": 1485529488,
+"geo_m": 6.33,
+"euc_m": 4.513634898837078,
+"detour_ratio": 1.402417373552057,
+"extra_m": 1.8163651011629218,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/014"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+245,
+530
+],
+"source": [
+514,
+169
+],
+"heading": 1.0482242955843661,
+"noise_seed": 925437450,
+"geo_m": 6.3,
+"euc_m": 4.502021768050439,
+"detour_ratio": 1.399371287964287,
+"extra_m": 1.7979782319495605,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/015"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+383,
+999
+],
+"source": [
+558,
+466
+],
+"heading": 2.188466937988328,
+"noise_seed": 1167156519,
+"geo_m": 7.34,
+"euc_m": 5.6099376110612855,
+"detour_ratio": 1.3083924472756163,
+"extra_m": 1.7300623889387143,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/modest/016"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+27,
+467
+],
+"source": [
+422,
+362
+],
+"heading": 0.8399212874998168,
+"noise_seed": 1678208703,
+"geo_m": 6.1000000000000005,
+"euc_m": 4.0871750635371615,
+"detour_ratio": 1.4924733844703195,
+"extra_m": 2.012824936462839,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/modest/017"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+60,
+784
+],
+"source": [
+309,
+497
+],
+"heading": 2.554637392067148,
+"noise_seed": 5957188,
+"geo_m": 5.36,
+"euc_m": 3.799605242653505,
+"detour_ratio": 1.4106728614409356,
+"extra_m": 1.5603947573464954,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/modest/018"
+},
+{
+"building": "Swormville",
+"difficulty": "modest",
+"split": "val",
+"start": [
+169,
+926
+],
+"source": [
+294,
+453
+],
+"heading": 1.6248992966880023,
+"noise_seed": 981688425,
+"geo_m": 5.98,
+"euc_m": 4.892381833013445,
+"detour_ratio": 1.222308520493512,
+"extra_m": 1.0876181669865552,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/modest/019"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+490,
+181
+],
+"source": [
+209,
+127
+],
+"heading": 0.1525179777044876,
+"noise_seed": 894928829,
+"geo_m": 10.13,
+"euc_m": 2.8614157335137445,
+"detour_ratio": 3.540205598702228,
+"extra_m": 7.268584266486256,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Swormville/hard/000"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+102,
+295
+],
+"source": [
+57,
+746
+],
+"heading": -0.3022162713004626,
+"noise_seed": 1728777452,
+"geo_m": 8.66,
+"euc_m": 4.532394510631218,
+"detour_ratio": 1.9106898085961053,
+"extra_m": 4.127605489368782,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/001"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+595,
+159
+],
+"source": [
+80,
+377
+],
+"heading": 0.3745036557831072,
+"noise_seed": 1816139305,
+"geo_m": 10.19,
+"euc_m": 5.592396623988682,
+"detour_ratio": 1.822116828461311,
+"extra_m": 4.5976033760113175,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/002"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+636,
+435
+],
+"source": [
+165,
+984
+],
+"heading": -2.8001788984489338,
+"noise_seed": 593074896,
+"geo_m": 10.200000000000001,
+"euc_m": 7.2335468478471885,
+"detour_ratio": 1.4100966254245901,
+"extra_m": 2.9664531521528126,
+"los_blocked": true,
+"walls": 5,
+"episode_id": "val/Swormville/hard/003"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+502,
+46
+],
+"source": [
+92,
+756
+],
+"heading": -0.4830949829010005,
+"noise_seed": 2062715706,
+"geo_m": 12.4,
+"euc_m": 8.198780397107853,
+"detour_ratio": 1.512420067303442,
+"extra_m": 4.201219602892147,
+"los_blocked": true,
+"walls": 6,
+"episode_id": "val/Swormville/hard/004"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+623,
+439
+],
+"source": [
+169,
+960
+],
+"heading": -3.0729483820453747,
+"noise_seed": 1567919090,
+"geo_m": 9.75,
+"euc_m": 6.910549905760034,
+"detour_ratio": 1.4108862728671199,
+"extra_m": 2.8394500942399663,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/005"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+107,
+956
+],
+"source": [
+138,
+263
+],
+"heading": 2.5664570904084654,
+"noise_seed": 1959434946,
+"geo_m": 10.28,
+"euc_m": 6.936930156776843,
+"detour_ratio": 1.4819235263536905,
+"extra_m": 3.343069843223156,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/hard/006"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+526,
+54
+],
+"source": [
+237,
+525
+],
+"heading": -0.9936712299475032,
+"noise_seed": 1684920694,
+"geo_m": 8.32,
+"euc_m": 5.525956930704401,
+"detour_ratio": 1.505621579091721,
+"extra_m": 2.794043069295599,
+"los_blocked": true,
+"walls": 5,
+"episode_id": "val/Swormville/hard/007"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+677,
+549
+],
+"source": [
+161,
+753
+],
+"heading": 0.662916029075423,
+"noise_seed": 859191606,
+"geo_m": 8.94,
+"euc_m": 5.548621450414508,
+"detour_ratio": 1.6112110151850672,
+"extra_m": 3.3913785495854913,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/hard/008"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+543,
+31
+],
+"source": [
+277,
+419
+],
+"heading": -1.2482234695187013,
+"noise_seed": 2036969764,
+"geo_m": 8.94,
+"euc_m": 4.70425339453563,
+"detour_ratio": 1.9004078331291698,
+"extra_m": 4.235746605464369,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Swormville/hard/009"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+571,
+570
+],
+"source": [
+314,
+969
+],
+"heading": -1.4480839244213133,
+"noise_seed": 393471125,
+"geo_m": 8.72,
+"euc_m": 4.746050990033715,
+"detour_ratio": 1.8373169648432404,
+"extra_m": 3.9739490099662858,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/010"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+543,
+40
+],
+"source": [
+130,
+297
+],
+"heading": 1.242326477746503,
+"noise_seed": 1650721502,
+"geo_m": 11.540000000000001,
+"euc_m": 4.8643396263007785,
+"detour_ratio": 2.3723672454129017,
+"extra_m": 6.675660373699222,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/011"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+134,
+956
+],
+"source": [
+191,
+358
+],
+"heading": 1.7205433901649725,
+"noise_seed": 2114588240,
+"geo_m": 8.53,
+"euc_m": 6.0071041276142365,
+"detour_ratio": 1.4199853737823833,
+"extra_m": 2.522895872385763,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/012"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+56,
+914
+],
+"source": [
+483,
+445
+],
+"heading": 2.4699558094306138,
+"noise_seed": 1066005146,
+"geo_m": 8.96,
+"euc_m": 6.342633522441605,
+"detour_ratio": 1.4126624166913615,
+"extra_m": 2.617366477558396,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/013"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+637,
+184
+],
+"source": [
+142,
+310
+],
+"heading": -2.204352149134938,
+"noise_seed": 151800734,
+"geo_m": 10.41,
+"euc_m": 5.107846904518576,
+"detour_ratio": 2.038040723340975,
+"extra_m": 5.302153095481424,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/014"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+146,
+1005
+],
+"source": [
+30,
+477
+],
+"heading": 1.2653716093580263,
+"noise_seed": 1012523329,
+"geo_m": 9.32,
+"euc_m": 5.405922677952396,
+"detour_ratio": 1.7240350177428252,
+"extra_m": 3.9140773220476044,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/015"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+64,
+927
+],
+"source": [
+574,
+449
+],
+"heading": -2.0405557276277047,
+"noise_seed": 1333309837,
+"geo_m": 9.88,
+"euc_m": 6.989878396653264,
+"detour_ratio": 1.4134723723849787,
+"extra_m": 2.8901216033467367,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/016"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+654,
+596
+],
+"source": [
+380,
+881
+],
+"heading": -0.10610434113354694,
+"noise_seed": 289476686,
+"geo_m": 8.39,
+"euc_m": 3.953492127221199,
+"detour_ratio": 2.1221744548906187,
+"extra_m": 4.436507872778801,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/017"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+25,
+221
+],
+"source": [
+181,
+745
+],
+"heading": -2.3743357619015395,
+"noise_seed": 2118211821,
+"geo_m": 8.92,
+"euc_m": 5.467284517930268,
+"detour_ratio": 1.6315229197870271,
+"extra_m": 3.452715482069732,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Swormville/hard/018"
+},
+{
+"building": "Swormville",
+"difficulty": "hard",
+"split": "val",
+"start": [
+21,
+216
+],
+"source": [
+412,
+347
+],
+"heading": -1.3607723615993974,
+"noise_seed": 1877521501,
+"geo_m": 8.72,
+"euc_m": 4.123614918975825,
+"detour_ratio": 2.1146494450470588,
+"extra_m": 4.5963850810241755,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Swormville/hard/019"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+735,
+71
+],
+"source": [
+719,
+383
+],
+"heading": 0.6082269072382531,
+"noise_seed": 995932458,
+"geo_m": 3.2800000000000002,
+"euc_m": 3.1240998703626617,
+"detour_ratio": 1.0499024154497472,
+"extra_m": 0.15590012963733857,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/000"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+535,
+301
+],
+"source": [
+790,
+290
+],
+"heading": 1.056771837475785,
+"noise_seed": 85730325,
+"geo_m": 2.66,
+"euc_m": 2.5523714463220277,
+"detour_ratio": 1.042168060543486,
+"extra_m": 0.10762855367797242,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/001"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+740,
+386
+],
+"source": [
+805,
+56
+],
+"heading": 2.5430479946709283,
+"noise_seed": 353418117,
+"geo_m": 3.95,
+"euc_m": 3.363406011768428,
+"detour_ratio": 1.1744047510705227,
+"extra_m": 0.5865939882315723,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/002"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+436,
+284
+],
+"source": [
+772,
+239
+],
+"heading": -2.7640711681519,
+"noise_seed": 33541959,
+"geo_m": 3.81,
+"euc_m": 3.39,
+"detour_ratio": 1.1238938053097345,
+"extra_m": 0.41999999999999993,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/003"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+184,
+241
+],
+"source": [
+634,
+217
+],
+"heading": 1.136718182534036,
+"noise_seed": 1658182295,
+"geo_m": 4.74,
+"euc_m": 4.506395455350097,
+"detour_ratio": 1.0518384475939773,
+"extra_m": 0.23360454464990354,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/004"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+146,
+238
+],
+"source": [
+540,
+220
+],
+"heading": -2.6813580291058847,
+"noise_seed": 1332735567,
+"geo_m": 4.12,
+"euc_m": 3.944109531947611,
+"detour_ratio": 1.0445957361548055,
+"extra_m": 0.17589046805238917,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/005"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+738,
+57
+],
+"source": [
+736,
+376
+],
+"heading": 0.18857605370721764,
+"noise_seed": 549592061,
+"geo_m": 3.21,
+"euc_m": 3.1900626953086677,
+"detour_ratio": 1.0062498159426936,
+"extra_m": 0.019937304691332258,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/006"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+531,
+51
+],
+"source": [
+570,
+340
+],
+"heading": 0.06084622930887251,
+"noise_seed": 1421708945,
+"geo_m": 3.2800000000000002,
+"euc_m": 2.9161961525247233,
+"detour_ratio": 1.1247528727312497,
+"extra_m": 0.36380384747527694,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/007"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+668,
+368
+],
+"source": [
+724,
+74
+],
+"heading": 0.05271966795984051,
+"noise_seed": 2109407000,
+"geo_m": 3.5,
+"euc_m": 2.992858165700473,
+"detour_ratio": 1.16945067431247,
+"extra_m": 0.5071418342995271,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/008"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+470,
+252
+],
+"source": [
+724,
+304
+],
+"heading": -0.8715814785838383,
+"noise_seed": 1598499824,
+"geo_m": 3.06,
+"euc_m": 2.59268200904006,
+"detour_ratio": 1.1802450085781881,
+"extra_m": 0.46731799095993987,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/009"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+561,
+199
+],
+"source": [
+865,
+151
+],
+"heading": 0.9366091781658854,
+"noise_seed": 1210345713,
+"geo_m": 3.52,
+"euc_m": 3.077661449867415,
+"detour_ratio": 1.1437255388020802,
+"extra_m": 0.44233855013258516,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/010"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+503,
+380
+],
+"source": [
+849,
+318
+],
+"heading": -2.709271818169006,
+"noise_seed": 1375975625,
+"geo_m": 4.08,
+"euc_m": 3.5151102400920515,
+"detour_ratio": 1.16070328420003,
+"extra_m": 0.5648897599079485,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/011"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+745,
+70
+],
+"source": [
+692,
+348
+],
+"heading": -0.7327792968071036,
+"noise_seed": 1667271699,
+"geo_m": 3.31,
+"euc_m": 2.830070670495703,
+"detour_ratio": 1.169582100725504,
+"extra_m": 0.479929329504297,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/012"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+806,
+397
+],
+"source": [
+863,
+74
+],
+"heading": 2.016832369345968,
+"noise_seed": 1215286946,
+"geo_m": 3.8000000000000003,
+"euc_m": 3.279908535310093,
+"detour_ratio": 1.1585688927269846,
+"extra_m": 0.5200914646899073,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/013"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+676,
+231
+],
+"source": [
+945,
+263
+],
+"heading": -2.905810934920095,
+"noise_seed": 1288827981,
+"geo_m": 3.0100000000000002,
+"euc_m": 2.708966592632696,
+"detour_ratio": 1.1111248134938225,
+"extra_m": 0.3010334073673042,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/014"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+850,
+321
+],
+"source": [
+555,
+326
+],
+"heading": 0.28333010034254746,
+"noise_seed": 352651845,
+"geo_m": 3.0,
+"euc_m": 2.950423698386386,
+"detour_ratio": 1.0168031125972612,
+"extra_m": 0.04957630161361415,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/015"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+930,
+123
+],
+"source": [
+595,
+153
+],
+"heading": 0.5715413223890478,
+"noise_seed": 1734966801,
+"geo_m": 3.65,
+"euc_m": 3.363406011768428,
+"detour_ratio": 1.0852094535208627,
+"extra_m": 0.286593988231572,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/016"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+901,
+363
+],
+"source": [
+641,
+313
+],
+"heading": 1.2822284061239566,
+"noise_seed": 1758174359,
+"geo_m": 3.1,
+"euc_m": 2.6476404589747453,
+"detour_ratio": 1.1708538406307718,
+"extra_m": 0.4523595410252548,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/017"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+647,
+383
+],
+"source": [
+640,
+71
+],
+"heading": 0.9940471957089851,
+"noise_seed": 859647641,
+"geo_m": 3.19,
+"euc_m": 3.1207851576165893,
+"detour_ratio": 1.0221786630247471,
+"extra_m": 0.06921484238341069,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/018"
+},
+{
+"building": "Sisters1",
+"difficulty": "easy",
+"split": "val",
+"start": [
+580,
+99
+],
+"source": [
+943,
+143
+],
+"heading": -0.8710385756359678,
+"noise_seed": 1181446757,
+"geo_m": 4.07,
+"euc_m": 3.6565694304908254,
+"detour_ratio": 1.1130651495529458,
+"extra_m": 0.4134305695091749,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters1/easy/019"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+842,
+347
+],
+"source": [
+205,
+195
+],
+"heading": 2.100437993175479,
+"noise_seed": 718676417,
+"geo_m": 7.890000000000001,
+"euc_m": 6.548839591866639,
+"detour_ratio": 1.2047935957690918,
+"extra_m": 1.3411604081333612,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/000"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+174,
+151
+],
+"source": [
+717,
+186
+],
+"heading": -2.949711830252543,
+"noise_seed": 366186045,
+"geo_m": 6.5200000000000005,
+"euc_m": 5.441268234520331,
+"detour_ratio": 1.198250062115301,
+"extra_m": 1.0787317654796693,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Sisters1/modest/001"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+166,
+146
+],
+"source": [
+695,
+260
+],
+"heading": 1.4308735061188775,
+"noise_seed": 1973813036,
+"geo_m": 6.43,
+"euc_m": 5.411441582425149,
+"detour_ratio": 1.188223119858273,
+"extra_m": 1.0185584175748508,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/002"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+404,
+205
+],
+"source": [
+967,
+372
+],
+"heading": -1.8731331273971885,
+"noise_seed": 1329322097,
+"geo_m": 7.3,
+"euc_m": 5.872461153553934,
+"detour_ratio": 1.2430903856353546,
+"extra_m": 1.4275388464460654,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/003"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+607,
+133
+],
+"source": [
+223,
+129
+],
+"heading": -1.70582257859664,
+"noise_seed": 244525255,
+"geo_m": 5.68,
+"euc_m": 3.840208327682237,
+"detour_ratio": 1.4790864232691698,
+"extra_m": 1.8397916723177627,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/004"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+377,
+125
+],
+"source": [
+871,
+156
+],
+"heading": -2.0117037589522653,
+"noise_seed": 62558632,
+"geo_m": 6.59,
+"euc_m": 4.949717163636727,
+"detour_ratio": 1.3313892051072471,
+"extra_m": 1.6402828363632729,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/005"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+139,
+114
+],
+"source": [
+486,
+293
+],
+"heading": -1.947061954656133,
+"noise_seed": 699916475,
+"geo_m": 5.26,
+"euc_m": 3.9044846010709273,
+"detour_ratio": 1.3471688423504808,
+"extra_m": 1.3555153989290725,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/006"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+198,
+165
+],
+"source": [
+587,
+302
+],
+"heading": 2.0862906845983655,
+"noise_seed": 958373665,
+"geo_m": 5.26,
+"euc_m": 4.124196891517184,
+"detour_ratio": 1.2753998265259794,
+"extra_m": 1.1358031084828157,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/007"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+418,
+83
+],
+"source": [
+957,
+243
+],
+"heading": -1.8731515706634045,
+"noise_seed": 1093211799,
+"geo_m": 6.99,
+"euc_m": 5.6224638727163025,
+"detour_ratio": 1.243227196873569,
+"extra_m": 1.3675361272836977,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/008"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+406,
+133
+],
+"source": [
+896,
+170
+],
+"heading": 2.8282594582378735,
+"noise_seed": 1601922401,
+"geo_m": 6.33,
+"euc_m": 4.91394953169037,
+"detour_ratio": 1.2881695180582202,
+"extra_m": 1.4160504683096304,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/009"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+129,
+245
+],
+"source": [
+738,
+126
+],
+"heading": 1.9643111203444636,
+"noise_seed": 447260474,
+"geo_m": 7.28,
+"euc_m": 6.205175259410487,
+"detour_ratio": 1.173214243861925,
+"extra_m": 1.0748247405895128,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/010"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+182,
+146
+],
+"source": [
+785,
+133
+],
+"heading": -2.338909594284046,
+"noise_seed": 1222317861,
+"geo_m": 7.7,
+"euc_m": 6.031401163908765,
+"detour_ratio": 1.2766519405268457,
+"extra_m": 1.6685988360912356,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/011"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+175,
+122
+],
+"source": [
+549,
+252
+],
+"heading": -2.918880147099129,
+"noise_seed": 1545673821,
+"geo_m": 5.04,
+"euc_m": 3.959494917284274,
+"detour_ratio": 1.272889624885999,
+"extra_m": 1.0805050827157259,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/012"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+345,
+73
+],
+"source": [
+670,
+276
+],
+"heading": -1.855231508613674,
+"noise_seed": 1980911223,
+"geo_m": 5.28,
+"euc_m": 3.831892482834037,
+"detour_ratio": 1.377909224659392,
+"extra_m": 1.4481075171659632,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/013"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+398,
+56
+],
+"source": [
+703,
+376
+],
+"heading": -1.7268260524729895,
+"noise_seed": 336375711,
+"geo_m": 6.25,
+"euc_m": 4.420689991392747,
+"detour_ratio": 1.4138064447335121,
+"extra_m": 1.8293100086072531,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/014"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+183,
+128
+],
+"source": [
+695,
+195
+],
+"heading": -3.136103460608028,
+"noise_seed": 1366935558,
+"geo_m": 6.3500000000000005,
+"euc_m": 5.163651808555646,
+"detour_ratio": 1.229749842829971,
+"extra_m": 1.1863481914443543,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/015"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+367,
+178
+],
+"source": [
+915,
+72
+],
+"heading": -2.431972073635117,
+"noise_seed": 319280575,
+"geo_m": 7.44,
+"euc_m": 5.581576838134542,
+"detour_ratio": 1.3329566564717534,
+"extra_m": 1.858423161865458,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/016"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+350,
+103
+],
+"source": [
+747,
+193
+],
+"heading": 1.777672085956704,
+"noise_seed": 307313806,
+"geo_m": 5.47,
+"euc_m": 4.070737034002565,
+"detour_ratio": 1.3437370074041863,
+"extra_m": 1.3992629659974352,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/017"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+192,
+149
+],
+"source": [
+671,
+285
+],
+"heading": 1.1621472703282114,
+"noise_seed": 1580949186,
+"geo_m": 6.15,
+"euc_m": 4.979327263797791,
+"detour_ratio": 1.235106606612019,
+"extra_m": 1.1706727362022091,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/modest/018"
+},
+{
+"building": "Sisters1",
+"difficulty": "modest",
+"split": "val",
+"start": [
+347,
+77
+],
+"source": [
+571,
+357
+],
+"heading": -0.128867418274194,
+"noise_seed": 920621091,
+"geo_m": 5.04,
+"euc_m": 3.585749572962395,
+"detour_ratio": 1.4055638569974547,
+"extra_m": 1.4542504270376049,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/modest/019"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+354,
+67
+],
+"source": [
+902,
+62
+],
+"heading": 2.988308937209296,
+"noise_seed": 49822339,
+"geo_m": 8.65,
+"euc_m": 5.4802280974426605,
+"detour_ratio": 1.5784014545008644,
+"extra_m": 3.16977190255734,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/000"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+376,
+96
+],
+"source": [
+941,
+78
+],
+"heading": -2.0475315688076954,
+"noise_seed": 1448606304,
+"geo_m": 8.370000000000001,
+"euc_m": 5.652866529469805,
+"detour_ratio": 1.4806647134449575,
+"extra_m": 2.7171334705301957,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/001"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+354,
+75
+],
+"source": [
+895,
+96
+],
+"heading": 1.6622722139184374,
+"noise_seed": 1721022353,
+"geo_m": 8.16,
+"euc_m": 5.4140742514302485,
+"detour_ratio": 1.507182875787925,
+"extra_m": 2.7459257485697517,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/002"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+172,
+117
+],
+"source": [
+725,
+69
+],
+"heading": 1.7149235702492103,
+"noise_seed": 836780304,
+"geo_m": 8.13,
+"euc_m": 5.55079273617742,
+"detour_ratio": 1.4646556602649812,
+"extra_m": 2.579207263822581,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/hard/003"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+375,
+60
+],
+"source": [
+928,
+128
+],
+"heading": -1.725783883646496,
+"noise_seed": 1561075481,
+"geo_m": 8.11,
+"euc_m": 5.571651460743035,
+"detour_ratio": 1.4555827939241646,
+"extra_m": 2.5383485392569645,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/004"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+121,
+134
+],
+"source": [
+739,
+54
+],
+"heading": 2.131844270485275,
+"noise_seed": 1456430894,
+"geo_m": 8.76,
+"euc_m": 6.231564811506015,
+"detour_ratio": 1.405746432071999,
+"extra_m": 2.528435188493985,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/hard/005"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+863,
+53
+],
+"source": [
+364,
+87
+],
+"heading": 0.5247046820059293,
+"noise_seed": 1611262629,
+"geo_m": 8.05,
+"euc_m": 5.0015697535873676,
+"detour_ratio": 1.609494697984798,
+"extra_m": 3.048430246412633,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/006"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+361,
+85
+],
+"source": [
+902,
+88
+],
+"heading": 2.2387609447163044,
+"noise_seed": 532562052,
+"geo_m": 8.14,
+"euc_m": 5.410083178658161,
+"detour_ratio": 1.5045979389209554,
+"extra_m": 2.729916821341839,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/007"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+355,
+70
+],
+"source": [
+937,
+71
+],
+"heading": -1.5469286611411948,
+"noise_seed": 314927076,
+"geo_m": 8.870000000000001,
+"euc_m": 5.820008591058952,
+"detour_ratio": 1.5240527331225302,
+"extra_m": 3.0499914089410494,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/008"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+350,
+61
+],
+"source": [
+911,
+119
+],
+"heading": 1.9488390003361005,
+"noise_seed": 1911722386,
+"geo_m": 8.27,
+"euc_m": 5.63990248142643,
+"detour_ratio": 1.4663374104845113,
+"extra_m": 2.63009751857357,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/009"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+401,
+67
+],
+"source": [
+883,
+41
+],
+"heading": 1.3407613782411163,
+"noise_seed": 760843052,
+"geo_m": 8.2,
+"euc_m": 4.827007354458868,
+"detour_ratio": 1.6987751204533355,
+"extra_m": 3.3729926455411317,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/010"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+335,
+53
+],
+"source": [
+875,
+127
+],
+"heading": 2.4364859687606684,
+"noise_seed": 610499317,
+"geo_m": 8.06,
+"euc_m": 5.450467869825489,
+"detour_ratio": 1.4787721334201833,
+"extra_m": 2.609532130174512,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/011"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+366,
+65
+],
+"source": [
+938,
+91
+],
+"heading": -2.5347686051199787,
+"noise_seed": 1085939685,
+"geo_m": 8.620000000000001,
+"euc_m": 5.725906041841763,
+"detour_ratio": 1.505438604302934,
+"extra_m": 2.894093958158238,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/012"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+670,
+45
+],
+"source": [
+146,
+123
+],
+"heading": 0.8699596262937552,
+"noise_seed": 669724839,
+"geo_m": 8.02,
+"euc_m": 5.297735365229185,
+"detour_ratio": 1.5138544013802484,
+"extra_m": 2.7222646347708146,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/hard/013"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+409,
+129
+],
+"source": [
+964,
+43
+],
+"heading": -2.5548446851231135,
+"noise_seed": 1108684500,
+"geo_m": 8.290000000000001,
+"euc_m": 5.616235393927146,
+"detour_ratio": 1.476077731528847,
+"extra_m": 2.6737646060728553,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/014"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+356,
+83
+],
+"source": [
+872,
+46
+],
+"heading": -1.097471690370865,
+"noise_seed": 1199217113,
+"geo_m": 8.33,
+"euc_m": 5.173248495867949,
+"detour_ratio": 1.6102068181440454,
+"extra_m": 3.1567515041320506,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/015"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+935,
+41
+],
+"source": [
+390,
+56
+],
+"heading": -1.7160649753907284,
+"noise_seed": 1917709127,
+"geo_m": 8.94,
+"euc_m": 5.452063829413592,
+"detour_ratio": 1.6397460264073174,
+"extra_m": 3.4879361705864076,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/016"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+905,
+67
+],
+"source": [
+358,
+115
+],
+"heading": -0.6756233944930572,
+"noise_seed": 1692138045,
+"geo_m": 8.11,
+"euc_m": 5.491019941686608,
+"detour_ratio": 1.4769569380782384,
+"extra_m": 2.618980058313391,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/017"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+344,
+60
+],
+"source": [
+859,
+81
+],
+"heading": 1.4849699962839447,
+"noise_seed": 1680255694,
+"geo_m": 8.2,
+"euc_m": 5.154279775099524,
+"detour_ratio": 1.5909109240857353,
+"extra_m": 3.0457202249004753,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters1/hard/018"
+},
+{
+"building": "Sisters1",
+"difficulty": "hard",
+"split": "val",
+"start": [
+192,
+117
+],
+"source": [
+774,
+75
+],
+"heading": -1.3515226466338395,
+"noise_seed": 1401338256,
+"geo_m": 8.36,
+"euc_m": 5.835134959878821,
+"detour_ratio": 1.4327003672548497,
+"extra_m": 2.5248650401211785,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters1/hard/019"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+119,
+776
+],
+"source": [
+118,
+521
+],
+"heading": 2.6294757678245215,
+"noise_seed": 1709497830,
+"geo_m": 2.56,
+"euc_m": 2.550019607767752,
+"detour_ratio": 1.0039138492119222,
+"extra_m": 0.009980392232248114,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/000"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+163,
+517
+],
+"source": [
+214,
+808
+],
+"heading": -1.2519568289021388,
+"noise_seed": 1422398271,
+"geo_m": 3.42,
+"euc_m": 2.954352720986443,
+"detour_ratio": 1.1576139760516069,
+"extra_m": 0.46564727901355685,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/001"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+134,
+808
+],
+"source": [
+127,
+547
+],
+"heading": 0.8601707573503612,
+"noise_seed": 552147845,
+"geo_m": 2.68,
+"euc_m": 2.6109385285755007,
+"detour_ratio": 1.0264508224413,
+"extra_m": 0.06906147142449948,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/002"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+221,
+414
+],
+"source": [
+169,
+692
+],
+"heading": -2.7549990290365916,
+"noise_seed": 479007786,
+"geo_m": 3.3000000000000003,
+"euc_m": 2.8282149847562863,
+"detour_ratio": 1.1668137032674581,
+"extra_m": 0.47178501524371397,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/003"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+249,
+563
+],
+"source": [
+290,
+249
+],
+"heading": 2.724144502792379,
+"noise_seed": 219592717,
+"geo_m": 3.5500000000000003,
+"euc_m": 3.166654385941099,
+"detour_ratio": 1.1210569791767708,
+"extra_m": 0.38334561405890133,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/004"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+149,
+422
+],
+"source": [
+99,
+639
+],
+"heading": 2.7242953003181523,
+"noise_seed": 2028251155,
+"geo_m": 2.67,
+"euc_m": 2.226858774148015,
+"detour_ratio": 1.198998351847224,
+"extra_m": 0.4431412258519849,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/005"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+252,
+246
+],
+"source": [
+306,
+547
+],
+"heading": 2.6614127648347266,
+"noise_seed": 189601069,
+"geo_m": 3.5500000000000003,
+"euc_m": 3.058054937374409,
+"detour_ratio": 1.160868615083798,
+"extra_m": 0.49194506262559123,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/006"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+96,
+813
+],
+"source": [
+111,
+577
+],
+"heading": 1.510816921671668,
+"noise_seed": 1208382940,
+"geo_m": 2.5100000000000002,
+"euc_m": 2.3647621444872633,
+"detour_ratio": 1.0614175323515371,
+"extra_m": 0.14523785551273694,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/007"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+285,
+538
+],
+"source": [
+292,
+810
+],
+"heading": 3.0416235086006065,
+"noise_seed": 602478556,
+"geo_m": 2.79,
+"euc_m": 2.7209005862030313,
+"detour_ratio": 1.0253957877576834,
+"extra_m": 0.06909941379696871,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/008"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+135,
+815
+],
+"source": [
+148,
+527
+],
+"heading": 0.423903281679884,
+"noise_seed": 1535037479,
+"geo_m": 3.0100000000000002,
+"euc_m": 2.8829325347638646,
+"detour_ratio": 1.044075767887001,
+"extra_m": 0.12706746523613566,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/009"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+109,
+816
+],
+"source": [
+82,
+579
+],
+"heading": 0.5904122228205835,
+"noise_seed": 1389873738,
+"geo_m": 2.64,
+"euc_m": 2.3853301658261064,
+"detour_ratio": 1.1067650247426837,
+"extra_m": 0.25466983417389377,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/010"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+270,
+632
+],
+"source": [
+275,
+338
+],
+"heading": 0.40011429904168727,
+"noise_seed": 145888208,
+"geo_m": 2.99,
+"euc_m": 2.9404251393293452,
+"detour_ratio": 1.0168597594978943,
+"extra_m": 0.049574860670654974,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/011"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+169,
+461
+],
+"source": [
+172,
+711
+],
+"heading": -2.00722304440147,
+"noise_seed": 1187574429,
+"geo_m": 2.5300000000000002,
+"euc_m": 2.5001799935204665,
+"detour_ratio": 1.011927143868368,
+"extra_m": 0.029820006479533756,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/012"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+259,
+575
+],
+"source": [
+207,
+819
+],
+"heading": -1.0281885953290137,
+"noise_seed": 2088172506,
+"geo_m": 2.96,
+"euc_m": 2.4947945807220284,
+"detour_ratio": 1.1864704304205016,
+"extra_m": 0.46520541927797154,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/013"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+316,
+340
+],
+"source": [
+285,
+569
+],
+"heading": -2.981381903584397,
+"noise_seed": 2097292886,
+"geo_m": 2.6,
+"euc_m": 2.3108872754853276,
+"detour_ratio": 1.1251089690015077,
+"extra_m": 0.2891127245146725,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/014"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+87,
+790
+],
+"source": [
+136,
+570
+],
+"heading": 1.220661089522947,
+"noise_seed": 882038813,
+"geo_m": 2.69,
+"euc_m": 2.2539077177204927,
+"detour_ratio": 1.193482758344939,
+"extra_m": 0.43609228227950725,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/015"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+274,
+811
+],
+"source": [
+248,
+532
+],
+"heading": 2.9220983278148944,
+"noise_seed": 103114151,
+"geo_m": 3.0500000000000003,
+"euc_m": 2.8020885068105894,
+"detour_ratio": 1.0884738267855751,
+"extra_m": 0.24791149318941086,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/016"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+262,
+520
+],
+"source": [
+295,
+761
+],
+"heading": -0.23374730089418527,
+"noise_seed": 156726995,
+"geo_m": 2.74,
+"euc_m": 2.432488437793693,
+"detour_ratio": 1.1264185093044985,
+"extra_m": 0.30751156220630715,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/017"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+233,
+787
+],
+"source": [
+247,
+352
+],
+"heading": 0.8477013706161989,
+"noise_seed": 1450541660,
+"geo_m": 4.49,
+"euc_m": 4.352252290481332,
+"detour_ratio": 1.031649752892297,
+"extra_m": 0.13774770951866788,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/018"
+},
+{
+"building": "Sisters2",
+"difficulty": "easy",
+"split": "val",
+"start": [
+222,
+793
+],
+"source": [
+200,
+529
+],
+"heading": 2.761618953643537,
+"noise_seed": 434450616,
+"geo_m": 2.86,
+"euc_m": 2.649150807334305,
+"detour_ratio": 1.0795912380986197,
+"extra_m": 0.21084919266569502,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "val/Sisters2/easy/019"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+121,
+193
+],
+"source": [
+246,
+629
+],
+"heading": 0.34448371553415136,
+"noise_seed": 209291283,
+"geo_m": 5.61,
+"euc_m": 4.535647693549401,
+"detour_ratio": 1.2368685530797605,
+"extra_m": 1.0743523064505993,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/000"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+150,
+147
+],
+"source": [
+296,
+687
+],
+"heading": -2.9139121467764815,
+"noise_seed": 790305205,
+"geo_m": 6.86,
+"euc_m": 5.593889523399618,
+"detour_ratio": 1.2263381268622051,
+"extra_m": 1.2661104766003826,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/001"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+167,
+153
+],
+"source": [
+180,
+552
+],
+"heading": -1.8697251475855452,
+"noise_seed": 662748573,
+"geo_m": 5.08,
+"euc_m": 3.992117232747556,
+"detour_ratio": 1.2725077205470026,
+"extra_m": 1.0878827672524443,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/002"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+125,
+136
+],
+"source": [
+217,
+619
+],
+"heading": -0.7082618558863341,
+"noise_seed": 1710135543,
+"geo_m": 5.97,
+"euc_m": 4.916838415079349,
+"detour_ratio": 1.2141948740252948,
+"extra_m": 1.0531615849206508,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/003"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+183,
+140
+],
+"source": [
+141,
+544
+],
+"heading": -1.7851955005553461,
+"noise_seed": 1032516341,
+"geo_m": 5.36,
+"euc_m": 4.061773011875479,
+"detour_ratio": 1.3196207627380634,
+"extra_m": 1.2982269881245214,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/004"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+161,
+152
+],
+"source": [
+121,
+591
+],
+"heading": 2.66582273214999,
+"noise_seed": 1680350080,
+"geo_m": 6.13,
+"euc_m": 4.408185567781828,
+"detour_ratio": 1.3905948163349615,
+"extra_m": 1.7218144322181717,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/005"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+125,
+139
+],
+"source": [
+218,
+695
+],
+"heading": 2.5156522358736106,
+"noise_seed": 2131749239,
+"geo_m": 6.69,
+"euc_m": 5.637242233574853,
+"detour_ratio": 1.1867504930256547,
+"extra_m": 1.052757766425147,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/006"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+169,
+200
+],
+"source": [
+298,
+755
+],
+"heading": 2.2768804791593817,
+"noise_seed": 903716015,
+"geo_m": 6.84,
+"euc_m": 5.697946998700497,
+"detour_ratio": 1.2004323665277976,
+"extra_m": 1.1420530012995025,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/007"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+132,
+192
+],
+"source": [
+272,
+628
+],
+"heading": 2.8537324126613877,
+"noise_seed": 1498490229,
+"geo_m": 5.76,
+"euc_m": 4.579257581748378,
+"detour_ratio": 1.2578458182736274,
+"extra_m": 1.1807424182516222,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/008"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+181,
+167
+],
+"source": [
+119,
+710
+],
+"heading": -0.02133641131395736,
+"noise_seed": 44657419,
+"geo_m": 6.99,
+"euc_m": 5.465281328531955,
+"detour_ratio": 1.2789826506291864,
+"extra_m": 1.5247186714680456,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/009"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+136,
+142
+],
+"source": [
+270,
+542
+],
+"heading": -0.41855101736628386,
+"noise_seed": 100529345,
+"geo_m": 5.34,
+"euc_m": 4.218483139707921,
+"detour_ratio": 1.265857850594546,
+"extra_m": 1.121516860292079,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/010"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+179,
+165
+],
+"source": [
+108,
+554
+],
+"heading": -1.0959978577219593,
+"noise_seed": 907805890,
+"geo_m": 5.58,
+"euc_m": 3.954263521820467,
+"detour_ratio": 1.4111350872819612,
+"extra_m": 1.6257364781795332,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/011"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+125,
+193
+],
+"source": [
+235,
+799
+],
+"heading": -2.5915525910215145,
+"noise_seed": 1943848269,
+"geo_m": 7.16,
+"euc_m": 6.1590258970067655,
+"detour_ratio": 1.1625214960501626,
+"extra_m": 1.0009741029932346,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/012"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+138,
+199
+],
+"source": [
+193,
+796
+],
+"heading": -2.029526519205136,
+"noise_seed": 819439602,
+"geo_m": 7.22,
+"euc_m": 5.9952814779624815,
+"detour_ratio": 1.2042804039375552,
+"extra_m": 1.2247185220375183,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/013"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+178,
+704
+],
+"source": [
+142,
+161
+],
+"heading": 1.327101729868625,
+"noise_seed": 1074244877,
+"geo_m": 6.79,
+"euc_m": 5.44192061684108,
+"detour_ratio": 1.2477212510206463,
+"extra_m": 1.34807938315892,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/014"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+149,
+285
+],
+"source": [
+186,
+708
+],
+"heading": 3.0337713948218097,
+"noise_seed": 268006594,
+"geo_m": 5.44,
+"euc_m": 4.246151198438416,
+"detour_ratio": 1.2811602191652147,
+"extra_m": 1.1938488015615842,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/015"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+156,
+149
+],
+"source": [
+192,
+564
+],
+"heading": -0.06197543743210687,
+"noise_seed": 1368680686,
+"geo_m": 5.23,
+"euc_m": 4.1655851929830945,
+"detour_ratio": 1.2555258763666404,
+"extra_m": 1.064414807016906,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/016"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+81,
+761
+],
+"source": [
+205,
+279
+],
+"heading": 0.6740095157498218,
+"noise_seed": 1054213208,
+"geo_m": 6.5200000000000005,
+"euc_m": 4.976946855251722,
+"detour_ratio": 1.310040108851079,
+"extra_m": 1.5430531447482787,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/017"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+171,
+135
+],
+"source": [
+91,
+531
+],
+"heading": -1.0004006592405976,
+"noise_seed": 2126304801,
+"geo_m": 5.9,
+"euc_m": 4.04,
+"detour_ratio": 1.4603960396039604,
+"extra_m": 1.8600000000000003,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/018"
+},
+{
+"building": "Sisters2",
+"difficulty": "modest",
+"split": "val",
+"start": [
+136,
+248
+],
+"source": [
+178,
+822
+],
+"heading": -3.00337354198678,
+"noise_seed": 126752311,
+"geo_m": 7.16,
+"euc_m": 5.755345341506451,
+"detour_ratio": 1.244060881692615,
+"extra_m": 1.4046546584935493,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/modest/019"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+129,
+204
+],
+"source": [
+63,
+790
+],
+"heading": 0.09827854102467226,
+"noise_seed": 1535168836,
+"geo_m": 8.5,
+"euc_m": 5.897050110012632,
+"detour_ratio": 1.4413986385443471,
+"extra_m": 2.602949889987368,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/000"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+51,
+741
+],
+"source": [
+142,
+163
+],
+"heading": -2.56445088051466,
+"noise_seed": 1405324104,
+"geo_m": 8.41,
+"euc_m": 5.851196458844977,
+"detour_ratio": 1.43731287423908,
+"extra_m": 2.558803541155023,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/001"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+123,
+137
+],
+"source": [
+61,
+672
+],
+"heading": -1.940336167036002,
+"noise_seed": 1175609026,
+"geo_m": 8.07,
+"euc_m": 5.385805417948183,
+"detour_ratio": 1.498383133766167,
+"extra_m": 2.684194582051817,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Sisters2/hard/002"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+120,
+135
+],
+"source": [
+76,
+675
+],
+"heading": -1.4038108140551033,
+"noise_seed": 1993879135,
+"geo_m": 8.0,
+"euc_m": 5.417896270694005,
+"detour_ratio": 1.47658788583179,
+"extra_m": 2.582103729305995,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "val/Sisters2/hard/003"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+124,
+191
+],
+"source": [
+71,
+764
+],
+"heading": -3.087465035769047,
+"noise_seed": 1198852270,
+"geo_m": 8.34,
+"euc_m": 5.754459140527457,
+"detour_ratio": 1.4493108381399595,
+"extra_m": 2.585540859472543,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/004"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+142,
+165
+],
+"source": [
+52,
+727
+],
+"heading": -0.610915905769573,
+"noise_seed": 1587745041,
+"geo_m": 8.24,
+"euc_m": 5.691607857187633,
+"detour_ratio": 1.44774555920857,
+"extra_m": 2.548392142812367,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/005"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+135,
+184
+],
+"source": [
+65,
+808
+],
+"heading": -1.7862860427552816,
+"noise_seed": 1787329927,
+"geo_m": 8.8,
+"euc_m": 6.279140068512567,
+"detour_ratio": 1.4014657905353252,
+"extra_m": 2.5208599314874336,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/006"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+51,
+789
+],
+"source": [
+147,
+180
+],
+"heading": -0.007653718095992357,
+"noise_seed": 1787610870,
+"geo_m": 8.67,
+"euc_m": 6.165200726659271,
+"detour_ratio": 1.4062802468879227,
+"extra_m": 2.504799273340729,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "val/Sisters2/hard/007"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+51,
+799
+],
+"source": [
+133,
+147
+],
+"heading": 0.8810487534664375,
+"noise_seed": 506554013,
+"geo_m": 9.24,
+"euc_m": 6.571362111465172,
+"detour_ratio": 1.4061011770875949,
+"extra_m": 2.6686378885348283,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/008"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+120,
+190
+],
+"source": [
+68,
+723
+],
+"heading": -0.4374351277028139,
+"noise_seed": 135349826,
+"geo_m": 8.01,
+"euc_m": 5.355305780251955,
+"detour_ratio": 1.4957129113966574,
+"extra_m": 2.6546942197480448,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters2/hard/009"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+139,
+186
+],
+"source": [
+62,
+781
+],
+"heading": -1.8599003494099702,
+"noise_seed": 204951071,
+"geo_m": 8.5,
+"euc_m": 5.999616654420514,
+"detour_ratio": 1.4167571846006537,
+"extra_m": 2.500383345579486,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/010"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+140,
+194
+],
+"source": [
+52,
+796
+],
+"heading": -1.965446496550021,
+"noise_seed": 1307463491,
+"geo_m": 8.66,
+"euc_m": 6.0839789611733535,
+"detour_ratio": 1.4234105764116312,
+"extra_m": 2.5760210388266467,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/011"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+142,
+153
+],
+"source": [
+55,
+702
+],
+"heading": -0.5352358923734362,
+"noise_seed": 1350863248,
+"geo_m": 8.08,
+"euc_m": 5.55850699378889,
+"detour_ratio": 1.4536277473480994,
+"extra_m": 2.5214930062111103,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/012"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+130,
+192
+],
+"source": [
+69,
+798
+],
+"heading": -0.015690963064164176,
+"noise_seed": 1686369880,
+"geo_m": 8.63,
+"euc_m": 6.090623941764916,
+"detour_ratio": 1.416932006066235,
+"extra_m": 2.539376058235085,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/013"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+134,
+210
+],
+"source": [
+53,
+783
+],
+"heading": -0.5912135170228527,
+"noise_seed": 520714200,
+"geo_m": 8.42,
+"euc_m": 5.786968118108134,
+"detour_ratio": 1.45499332779332,
+"extra_m": 2.633031881891866,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/014"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+127,
+143
+],
+"source": [
+62,
+701
+],
+"heading": 2.6094808444645343,
+"noise_seed": 1675719544,
+"geo_m": 8.25,
+"euc_m": 5.617730858629666,
+"detour_ratio": 1.4685644805013718,
+"extra_m": 2.632269141370334,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters2/hard/015"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+50,
+721
+],
+"source": [
+143,
+154
+],
+"heading": -3.0434783332433537,
+"noise_seed": 110907130,
+"geo_m": 8.3,
+"euc_m": 5.745763656817082,
+"detour_ratio": 1.4445425352907504,
+"extra_m": 2.554236343182919,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/016"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+127,
+193
+],
+"source": [
+75,
+793
+],
+"heading": 3.1105665313474864,
+"noise_seed": 593448292,
+"geo_m": 8.540000000000001,
+"euc_m": 6.022491178905952,
+"detour_ratio": 1.4180178511363766,
+"extra_m": 2.517508821094049,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/017"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+127,
+143
+],
+"source": [
+70,
+721
+],
+"heading": -0.895524821322291,
+"noise_seed": 1758977200,
+"geo_m": 8.370000000000001,
+"euc_m": 5.8080375343139785,
+"detour_ratio": 1.4411063893010172,
+"extra_m": 2.5619624656860225,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "val/Sisters2/hard/018"
+},
+{
+"building": "Sisters2",
+"difficulty": "hard",
+"split": "val",
+"start": [
+54,
+789
+],
+"source": [
+143,
+175
+],
+"heading": 0.04031234666376671,
+"noise_seed": 1739309158,
+"geo_m": 8.73,
+"euc_m": 6.204167953883905,
+"detour_ratio": 1.4071185797823036,
+"extra_m": 2.5258320461160952,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "val/Sisters2/hard/019"
+}
+]
+}

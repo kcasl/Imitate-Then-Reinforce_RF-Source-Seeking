@@ -1,0 +1,24 @@
+{
+ "checkpoint": "last.pt",
+ "ckpt_step": 2000,
+ "tau_stop": 0.5,
+ "selected_on": "valL",
+ "selection": {
+  "0.3": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0,
+   "n_stop": 0
+  },
+  "note": "no STOP at tau=0.3 -> rollouts identical for all tau; grid skipped, tie-break picks 0.5"
+ },
+ "test": {
+  "macro_sr": 0.0,
+  "macro_spl": 0.0,
+  "n_stop": 0
+ },
+ "seen": {
+  "macro_sr": 0.0,
+  "macro_spl": 0.0,
+  "n_stop": 0
+ }
+}

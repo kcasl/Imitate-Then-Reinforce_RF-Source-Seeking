@@ -1,0 +1,33 @@
+{
+ "method": "B2L",
+ "label": "B2L IL+RL FT (600)",
+ "kind": "ppo",
+ "seed": 31,
+ "init": "B1",
+ "pretrain": null,
+ "dyn_mode": "none",
+ "workers": 14,
+ "hp": {
+  "iters": 600,
+  "lr_actor": 0.0001,
+  "ent_coef": 0.003,
+  "kl_coef": 0.05,
+  "critic_warmup": 10
+ },
+ "label_envs": [
+  "Cantwell",
+  "Edgemere",
+  "Eudora",
+  "Greigsville",
+  "Pablo",
+  "Ribera",
+  "Sands1",
+  "Sands2"
+ ],
+ "reward": "oracle",
+ "params_actor": 554666,
+ "params_critic": 554666,
+ "env_steps": 1075200,
+ "trainable": "all actor + critic params (nothing frozen)",
+ "difficulty_sampling": "uniform easy/modest/hard"
+}

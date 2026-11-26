@@ -1,0 +1,21 @@
+ADWA split curriculum protocol
+started 2026-10-14 04:56:58
+seed=7 timesteps=2000000 device=cuda-if-available
+
+Map split (17 ADWA buildings, frozen, independent of env seed)
+  train (10): Cantwell, Denmark, Edgemere, Elmira, Eudora, Greigsville, Pablo, Ribera, Sands1, Sisters1
+    used for DAgger collection and PPO rollouts
+  val   (2): Sands2, Scioto1
+    used only for checkpoint selection (no gradient updates)
+  test  (5): Eastville, Mosquito, Scioto2, Sisters2, Swormville
+    held out from training and model selection; final report only
+
+Spawn difficulty (geodesic band + walls / detour, not Euclidean only)
+  easy: geo 2.5–5.0 m LOS-blocked=False detour=False ratio 1.00–1.35 extra≥0.0 m
+  modest: geo 4.5–8.5 m LOS-blocked=True detour=True ratio 1.15–2.50 extra≥0.5 m
+  hard: geo 7.0–14.0 m LOS-blocked=True detour=True ratio 1.30–8.00 extra≥2.0 m
+
+Curriculum per difficulty: DAgger → critic warmup → PPO+BC
+  easy: gate=40% dagger=6x64ep ppo=150000 bc=0.4
+  modest: gate=30% dagger=8x80ep ppo=250000 bc=0.25
+  hard: gate=20% dagger=10x96ep ppo=400000 bc=0.15

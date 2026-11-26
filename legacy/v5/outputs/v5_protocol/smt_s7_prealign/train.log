@@ -1,0 +1,77 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+ADWA v5 split curriculum protocol
+started 2026-11-10 12:55:32
+seed=7 timesteps=200000
+Spec: pddl/source_seeking.pddl
+
+  train (8): Cantwell, Edgemere, Eudora, Greigsville, Pablo, Ribera, Sands1, Sisters1
+  val seen (2): Sands1, Sisters1
+  val unseen (2): Sands2, Scioto1
+  test (7): Eastville, Mosquito, Scioto2, Sisters2, Swormville, Denmark, Elmira
+
+  easy: geo 2.5–5.0 m LOS-blocked=False open=True walls 0–0
+  modest: geo 5.0–8.0 m LOS-blocked=True open=False walls 1–99
+  hard: geo 8.0–14.0 m LOS-blocked=True open=False walls 1–99
+
+Action: (theta, go, stop). L_IL = masked VM(theta) + masked BCE(go) + weighted BCE(stop).
+memory=smt  rf_only_reward=True
+PPO: freeze encoder+GO+STOP; heading+critic; RF-only R; BC = L_IL.
+PPO lr=3e-05  restore_stage_best=True
+  easy: dagger=4x24ep ppo=15000 bc=1.0
+  modest: dagger=4x24ep ppo=15000 bc=1.0
+  hard: dagger=5x24ep ppo=20000 bc=1.0
+obs=59 memory=smt:16 rf_only_reward=True device=cuda
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+=== stage=easy geo 2.5–5.0 m ===
+stage=easy spawn probe train geo=3.3±0.3m ratio=1.10 extra=0.3m walls=0.0 LOS-blocked=0/8 maps=Cantwell,Edgemere,Eudora,Greigsville,Ribera,Sisters1
+stage=easy spawn probe val geo=3.3±0.8m ratio=1.09 extra=0.2m walls=0.0 LOS-blocked=0/8 maps=Sands1,Sands2,Sisters1
+stage=easy spawn probe test geo=3.2±0.6m ratio=1.12 extra=0.3m walls=0.0 LOS-blocked=0/8 maps=Denmark,Elmira,Mosquito,Scioto2,Swormville
+stage=easy expert-only train success=100.0%
+eval at steps=358 [dagger-easy-0] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=12.5% ret=-16.37 geo=3.6m LOS=0% spl=0.06 maps=Cantwell,Edgemere,Eudora,Greigsville,Pablo,Sisters1
+  val   success=37.5% ret= -9.07 geo=3.7m LOS=0% spl=0.26 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=12.5% ret=  1.06 geo=3.4m LOS=0% spl=0.10 maps=Denmark,Eastville,Mosquito,Scioto2,Sisters2,Swormville
+steps=    358 episodes=  24 phase=dagger/easy/agg0 beta=1.00 recent-success=24/24  train-eval=12.5% (-16.37) val-eval=37.5% ( -9.07) test-eval=12.5% (  1.06) dagger[loss=0.408 h=0.397 go=0.010 s=0.000 steps=800] clone[head_err=86deg go_acc=55% stop_recall=33% stop_fp=0%] expert-mix=100.0% kappa=3.30
+eval at steps=721 [dagger-easy-1] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=37.5% ret=  2.15 geo=3.6m LOS=0% spl=0.21 maps=Edgemere,Eudora,Greigsville,Pablo,Ribera,Sands1,Sisters1
+  val   success=25.0% ret=  7.93 geo=3.2m LOS=0% spl=0.14 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=75.0% ret= 13.96 geo=3.2m LOS=0% spl=0.38 maps=Denmark,Eastville,Elmira,Scioto2,Sisters2,Swormville
+steps=    721 episodes=  48 phase=dagger/easy/agg1 beta=0.67 recent-success=43/48  train-eval=37.5% (  2.15) val-eval=25.0% (  7.93) test-eval=75.0% ( 13.96) dagger[loss=0.300 h=0.297 go=0.002 s=0.000 steps=800] clone[head_err=65deg go_acc=61% stop_recall=80% stop_fp=1%] expert-mix=79.2% kappa=3.89
+eval at steps=1192 [dagger-easy-2] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=50.0% ret= 14.89 geo=3.5m LOS=0% spl=0.20 maps=Pablo,Ribera,Sands1,Sisters1
+  val   success=62.5% ret=  5.48 geo=3.4m LOS=0% spl=0.32 maps=Sands1,Sands2,Scioto1
+  test  success=87.5% ret= 21.85 geo=3.4m LOS=0% spl=0.44 maps=Eastville,Elmira,Sisters2,Swormville
+steps=   1192 episodes=  72 phase=dagger/easy/agg2 beta=0.33 recent-success=36/50  train-eval=50.0% ( 14.89) val-eval=62.5% (  5.48) test-eval=87.5% ( 21.85) dagger[loss=0.261 h=0.260 go=0.001 s=0.000 steps=800] clone[head_err=28deg go_acc=81% stop_recall=43% stop_fp=2%] expert-mix=62.5% kappa=4.33
+eval at steps=1818 [dagger-easy-3] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=62.5% ret= 17.11 geo=3.2m LOS=0% spl=0.36 maps=Cantwell,Edgemere,Pablo,Ribera,Sands1
+  val   success=62.5% ret= 17.22 geo=3.0m LOS=0% spl=0.31 maps=Sands1,Sands2,Sisters1
+  test  success=62.5% ret= 16.30 geo=3.3m LOS=0% spl=0.38 maps=Denmark,Elmira,Mosquito,Scioto2,Sisters2
+steps=   1818 episodes=  96 phase=dagger/easy/agg3 beta=0.00 recent-success=36/50  train-eval=62.5% ( 17.11) val-eval=62.5% ( 17.22) test-eval=62.5% ( 16.30) dagger[loss=0.717 h=0.581 go=0.134 s=0.002 steps=289] clone[head_err=127deg go_acc=23% stop_recall=67% stop_fp=0%] expert-mix=79.2% kappa=4.38
+saved DAgger-only checkpoints/adwa_v5_smt_s7_dagger_easy.pt
+steps=   2842 episodes=  96 phase=critic/easy recent-success=36/50  value-loss=57.634 kappa=4.38
+steps=   3866 episodes=  96 phase=critic/easy recent-success=36/50  value-loss=60.892 kappa=4.38
+steps=   4890 episodes= 138 phase=ppo/easy recent-success=31/50  loss=26.191 entropy=0.753 kappa=4.38
+steps=   5914 episodes= 196 phase=ppo/easy recent-success=40/50  loss=42.249 entropy=0.753 kappa=4.38
+steps=   6938 episodes= 245 phase=ppo/easy recent-success=31/50  loss=29.352 entropy=0.753 kappa=4.38

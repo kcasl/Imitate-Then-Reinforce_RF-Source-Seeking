@@ -1,0 +1,35 @@
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+v2 v2_dagger  easy   train      success=59.4% SPL=0.37
+v2 v2_dagger  easy   val_seen   success=43.8% SPL=0.29
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+v2 v2_dagger  modest train      success=15.6% SPL=0.10
+v2 v2_dagger  modest val_seen   success=12.5% SPL=0.08
+v2 v2_dagger  hard   train      success=9.4% SPL=0.05
+v2 v2_dagger  hard   val_seen   success=15.6% SPL=0.11
+v2 v2_ilft    easy   train      success=71.9% SPL=0.45
+v2 v2_ilft    easy   val_seen   success=43.8% SPL=0.26
+v2 v2_ilft    modest train      success=28.1% SPL=0.13
+v2 v2_ilft    modest val_seen   success=18.8% SPL=0.12
+v2 v2_ilft    hard   train      success=6.2% SPL=0.05
+v2 v2_ilft    hard   val_seen   success=15.6% SPL=0.06
+wrote outputs/v3_protocol/eval/episodes_v2_strict_seen.csv

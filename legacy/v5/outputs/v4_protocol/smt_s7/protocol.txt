@@ -1,0 +1,29 @@
+ADWA v4 split curriculum protocol
+started 2026-11-04 09:43:23
+seed=7 timesteps=200000 device=cuda-if-available
+
+Map split (17 ADWA, val overlaps 2 train maps, test +2)
+  train (8): Cantwell, Edgemere, Eudora, Greigsville, Pablo, Ribera, Sands1, Sisters1
+    DAgger collection and PPO rollouts
+  val seen (2): Sands1, Sisters1
+    overlap train; seen-map report only
+  val unseen (2): Sands2, Scioto1
+    paired-floor holdout
+  val (4): Sands1, Sisters1, Sands2, Scioto1
+    checkpoint selection (no gradients)
+  test (7): Eastville, Mosquito, Scioto2, Sisters2, Swormville, Denmark, Elmira
+    never used for train or selection
+
+Spawn difficulty (disjoint; walls required on modest/hard; no relaxed fallback)
+  easy: geo 2.5–5.0 m LOS-blocked=False open=True walls 0–0 ratio 1.00–1.20 extra 0.0–0.6 m
+  modest: geo 5.0–8.0 m LOS-blocked=True open=False walls 1–99 ratio 1.15–1.50 extra 1.0–3.0 m
+  hard: geo 8.0–14.0 m LOS-blocked=True open=False walls 1–99 ratio 1.40–8.00 extra 2.5–99.0 m
+
+Curriculum: DAgger each stage; PPO only if stage.ppo_steps>0
+Action: (theta, go, stop). IL loss = VM NLL + BCE(go) + weighted BCE(stop).
+memory=smt  rf_only_reward=True
+PPO (if on): freeze encoder+STOP; RF-only reward; no geodesic shaping.
+PPO lr=0.0001  restore_stage_best=True
+  easy: gate=101% dagger=4x24ep ppo=0 bc=1.0
+  modest: gate=101% dagger=4x24ep ppo=0 bc=1.0
+  hard: gate=101% dagger=5x24ep ppo=0 bc=1.0

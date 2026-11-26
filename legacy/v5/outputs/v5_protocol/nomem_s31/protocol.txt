@@ -1,0 +1,21 @@
+ADWA v5 split curriculum protocol
+started 2026-11-10 19:07:06
+seed=31  report_seeds=[7, 11, 23, 29, 31]  timesteps=200000
+Spec: pddl/source_seeking.pddl
+
+  train (8): Cantwell, Edgemere, Eudora, Greigsville, Pablo, Ribera, Sands1, Sisters1
+  val seen (2): Sands1, Sisters1
+  val unseen (2): Sands2, Scioto1
+  test (7): Eastville, Mosquito, Scioto2, Sisters2, Swormville, Denmark, Elmira
+
+  easy: geo 2.5–5.0 m LOS-blocked=False open=True walls 0–0
+  modest: geo 5.0–8.0 m LOS-blocked=True open=False walls 1–99
+  hard: geo 8.0–14.0 m LOS-blocked=True open=False walls 1–99
+
+Action: (theta, go, stop). L_IL = masked VM(theta) + masked BCE(go) + weighted BCE(stop).
+memory=off  rf_only_reward=True
+PPO: freeze encoder+GO+STOP; heading+critic; RF-only R; BC = λ L_IL.
+PPO lr=3e-05  restore_stage_best=True
+  easy: dagger=4x24ep ppo=15000 bc=0.1
+  modest: dagger=4x24ep ppo=15000 bc=0.1
+  hard: dagger=5x24ep ppo=20000 bc=0.1

@@ -1,0 +1,29 @@
+{
+ "method": "P1",
+ "seed": 29,
+ "phi": "cfr",
+ "dyn_mode": "response",
+ "pretrain": "actcond",
+ "params_total": 891882,
+ "params_dynamics": 140608,
+ "demo_episodes": 3600,
+ "demo_rows": 130116,
+ "label_envs": [
+  "Cantwell",
+  "Edgemere",
+  "Eudora",
+  "Greigsville",
+  "Pablo",
+  "Ribera",
+  "Sands1",
+  "Sands2"
+ ],
+ "il_steps": 6000,
+ "batch_episodes": 32,
+ "selection": "closed-loop VAL macro SR (tie: SPL), n=180",
+ "stop_band_ignored": [
+  0.7,
+  1.0
+ ],
+ "stop_pos_weight": 3.0
+}

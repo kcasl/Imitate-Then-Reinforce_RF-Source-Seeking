@@ -1,0 +1,149 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+ADWA v4 split curriculum protocol
+started 2026-11-04 09:43:23
+seed=7 timesteps=200000 device=cuda-if-available
+
+Map split (17 ADWA, val overlaps 2 train maps, test +2)
+  train (8): Cantwell, Edgemere, Eudora, Greigsville, Pablo, Ribera, Sands1, Sisters1
+    DAgger collection and PPO rollouts
+  val seen (2): Sands1, Sisters1
+    overlap train; seen-map report only
+  val unseen (2): Sands2, Scioto1
+    paired-floor holdout
+  val (4): Sands1, Sisters1, Sands2, Scioto1
+    checkpoint selection (no gradients)
+  test (7): Eastville, Mosquito, Scioto2, Sisters2, Swormville, Denmark, Elmira
+    never used for train or selection
+
+Spawn difficulty (disjoint; walls required on modest/hard; no relaxed fallback)
+  easy: geo 2.5–5.0 m LOS-blocked=False open=True walls 0–0 ratio 1.00–1.20 extra 0.0–0.6 m
+  modest: geo 5.0–8.0 m LOS-blocked=True open=False walls 1–99 ratio 1.15–1.50 extra 1.0–3.0 m
+  hard: geo 8.0–14.0 m LOS-blocked=True open=False walls 1–99 ratio 1.40–8.00 extra 2.5–99.0 m
+
+Curriculum: DAgger each stage; PPO only if stage.ppo_steps>0
+Action: (theta, go, stop). IL loss = VM NLL + BCE(go) + weighted BCE(stop).
+memory=smt  rf_only_reward=True
+PPO (if on): freeze encoder+STOP; RF-only reward; no geodesic shaping.
+PPO lr=0.0001  restore_stage_best=True
+  easy: gate=101% dagger=4x24ep ppo=0 bc=1.0
+  modest: gate=101% dagger=4x24ep ppo=0 bc=1.0
+  hard: gate=101% dagger=5x24ep ppo=0 bc=1.0
+occupancy: native PNG pixels, no downsample (example Cantwell 1528x727 @ 0.01 m/px)
+obs=59 (MIMO+pose+action encoders, memory=smt:16, action=(theta,go,stop), rf_only_reward=True)
+logs: outputs/v4_protocol/smt_s7/protocol.txt events.jsonl eval_summary.csv eval_episodes.csv
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+=== stage=easy geodesic 2.5–5.0 m los_blocked=False detour=False ratio≥1.0 extra≥0.0m ===
+stage=easy spawn probe train geo=3.3±0.3m ratio=1.10 extra=0.3m walls=0.0 LOS-blocked=0/8 maps=Cantwell,Edgemere,Eudora,Greigsville,Ribera,Sisters1
+stage=easy spawn probe val geo=3.3±0.8m ratio=1.09 extra=0.2m walls=0.0 LOS-blocked=0/8 maps=Sands1,Sands2,Sisters1
+stage=easy spawn probe test geo=3.2±0.6m ratio=1.12 extra=0.3m walls=0.0 LOS-blocked=0/8 maps=Denmark,Elmira,Mosquito,Scioto2,Swormville
+stage=easy expert-only train success=100.0% (teacher uses map BFS; policy still RF-only)
+eval at steps=358 [dagger-easy-0] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=12.5% ret= -6.52 geo=3.6m LOS=0% spl=0.09 maps=Cantwell,Edgemere,Eudora,Greigsville,Pablo,Sisters1
+  val   success=37.5% ret= 10.42 geo=3.7m LOS=0% spl=0.27 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=0.0% ret=-65.66 geo=3.4m LOS=0% spl=0.00 maps=Denmark,Eastville,Mosquito,Scioto2,Sisters2,Swormville
+steps=    358 episodes=  24 phase=dagger/easy/agg0 beta=1.00 recent-success=24/24 (100.0%) collide=0/0 (0.0%) train-eval=12.5% ( -6.52) val-eval=37.5% ( 10.42) test-eval=0.0% (-65.66) dagger[loss=0.347 h=0.346 go=0.000 s=0.000 steps=800] clone[head_err=109deg go_acc=61% stop_recall=50% stop_fp=0%] expert-mix=100.0% kappa=3.56
+eval at steps=725 [dagger-easy-1] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=37.5% ret= 10.40 geo=2.9m LOS=0% spl=0.23 maps=Cantwell,Edgemere,Greigsville,Pablo,Sands1,Sisters1
+  val   success=50.0% ret= -5.18 geo=3.5m LOS=0% spl=0.25 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=50.0% ret= 13.45 geo=4.0m LOS=0% spl=0.31 maps=Eastville,Mosquito,Scioto2,Sisters2
+steps=    725 episodes=  48 phase=dagger/easy/agg1 beta=0.67 recent-success=45/48 (93.8%) collide=0/0 (0.0%) train-eval=37.5% ( 10.40) val-eval=50.0% ( -5.18) test-eval=50.0% ( 13.45) dagger[loss=0.261 h=0.260 go=0.000 s=0.001 steps=800] clone[head_err=53deg go_acc=82% stop_recall=60% stop_fp=4%] expert-mix=87.5% kappa=4.25
+eval at steps=1139 [dagger-easy-2] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=37.5% ret= 11.00 geo=3.4m LOS=0% spl=0.23 maps=Edgemere,Eudora,Greigsville,Ribera,Sands1
+  val   success=62.5% ret= 16.46 geo=3.4m LOS=0% spl=0.38 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=62.5% ret= 16.92 geo=3.2m LOS=0% spl=0.38 maps=Denmark,Elmira,Mosquito,Scioto2,Sisters2,Swormville
+steps=   1139 episodes=  72 phase=dagger/easy/agg2 beta=0.33 recent-success=42/50 (84.0%) collide=0/0 (0.0%) train-eval=37.5% ( 11.00) val-eval=62.5% ( 16.46) test-eval=62.5% ( 16.92) dagger[loss=0.262 h=0.254 go=0.004 s=0.005 steps=450] clone[head_err=29deg go_acc=90% stop_recall=62% stop_fp=0%] expert-mix=79.2% kappa=4.40
+eval at steps=1900 [dagger-easy-3] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=62.5% ret= 15.31 geo=3.3m LOS=0% spl=0.34 maps=Cantwell,Eudora,Pablo,Ribera,Sisters1
+  val   success=50.0% ret= 13.08 geo=3.0m LOS=0% spl=0.35 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=50.0% ret= 14.50 geo=3.5m LOS=0% spl=0.29 maps=Denmark,Eastville,Elmira,Scioto2,Sisters2,Swormville
+steps=   1900 episodes=  96 phase=dagger/easy/agg3 beta=0.00 recent-success=38/50 (76.0%) collide=0/0 (0.0%) train-eval=62.5% ( 15.31) val-eval=50.0% ( 13.08) test-eval=50.0% ( 14.50) dagger[loss=0.824 h=0.294 go=0.072 s=0.458 steps=488] clone[head_err=132deg go_acc=21% stop_recall=31% stop_fp=1%] expert-mix=70.8% kappa=4.51
+saved DAgger-only checkpoints/adwa_v4_smt_s7_dagger_easy.pt
+stage=easy DAgger gate missed; continuing to PPO with current clone
+eval at steps=1900 [end-easy] difficulty=easy (8 ep × train/val/test, greedy)...
+ difficulty=easy
+  train success=62.5% ret= 15.31 geo=3.3m LOS=0% spl=0.34 maps=Cantwell,Eudora,Pablo,Ribera,Sisters1
+  val   success=50.0% ret= 13.08 geo=3.0m LOS=0% spl=0.35 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=50.0% ret= 14.50 geo=3.5m LOS=0% spl=0.29 maps=Denmark,Eastville,Elmira,Scioto2,Sisters2,Swormville
+stage=easy restored checkpoints/adwa_v4_smt_s7_daggerbest_easy.pt val=62.5%
+=== stage=modest geodesic 5.0–8.0 m los_blocked=True detour=True ratio≥1.15 extra≥1.0m ===
+stage=modest spawn probe train geo=6.7±1.0m ratio=1.36 extra=1.7m walls=1.4 LOS-blocked=8/8 maps=Cantwell,Edgemere,Greigsville,Sands1,Sisters1
+stage=modest spawn probe val geo=6.8±0.9m ratio=1.38 extra=1.9m walls=1.8 LOS-blocked=8/8 maps=Sands1,Sands2,Scioto1,Sisters1
+stage=modest spawn probe test geo=6.4±1.1m ratio=1.33 extra=1.6m walls=1.9 LOS-blocked=8/8 maps=Denmark,Elmira,Mosquito,Swormville
+stage=modest expert-only train success=75.0% (teacher uses map BFS; policy still RF-only)
+eval at steps=2555 [dagger-modest-0] difficulty=modest (8 ep × train/val/test, greedy)...
+ difficulty=modest
+  train success=50.0% ret= -0.92 geo=6.5m LOS=100% spl=0.27 maps=Edgemere,Eudora,Greigsville,Ribera,Sands1,Sisters1
+  val   success=37.5% ret= -3.09 geo=7.0m LOS=100% spl=0.10 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=12.5% ret=-10.51 geo=6.4m LOS=100% spl=0.05 maps=Elmira,Mosquito,Scioto2,Sisters2,Swormville
+steps=   2555 episodes= 120 phase=dagger/modest/agg0 beta=1.00 recent-success=43/50 (86.0%) collide=0/0 (0.0%) train-eval=50.0% ( -0.92) val-eval=37.5% ( -3.09) test-eval=12.5% (-10.51) dagger[loss=0.602 h=0.454 go=0.138 s=0.009 steps=444] clone[head_err=62deg go_acc=21% stop_recall=75% stop_fp=0%] expert-mix=100.0% kappa=4.70
+eval at steps=3364 [dagger-modest-1] difficulty=modest (8 ep × train/val/test, greedy)...
+ difficulty=modest
+  train success=25.0% ret=  3.88 geo=5.8m LOS=100% spl=0.08 maps=Cantwell,Eudora,Pablo,Sands1
+  val   success=37.5% ret= 13.14 geo=6.3m LOS=100% spl=0.26 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=62.5% ret=  0.50 geo=7.4m LOS=100% spl=0.44 maps=Eastville,Mosquito,Scioto2,Sisters2,Swormville
+steps=   3364 episodes= 144 phase=dagger/modest/agg1 beta=0.67 recent-success=48/50 (96.0%) collide=0/0 (0.0%) train-eval=25.0% (  3.88) val-eval=37.5% ( 13.14) test-eval=62.5% (  0.50) dagger[loss=0.428 h=0.321 go=0.095 s=0.012 steps=278] clone[head_err=105deg go_acc=28% stop_recall=75% stop_fp=0%] expert-mix=91.7% kappa=4.83
+eval at steps=4019 [dagger-modest-2] difficulty=modest (8 ep × train/val/test, greedy)...
+ difficulty=modest
+  train success=12.5% ret= -2.53 geo=5.5m LOS=100% spl=0.12 maps=Edgemere,Eudora,Greigsville,Pablo,Ribera
+  val   success=12.5% ret=-53.52 geo=6.8m LOS=100% spl=0.04 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=0.0% ret=-34.07 geo=5.9m LOS=100% spl=0.00 maps=Denmark,Eastville,Elmira,Scioto2
+steps=   4019 episodes= 168 phase=dagger/modest/agg2 beta=0.33 recent-success=34/50 (68.0%) collide=0/0 (0.0%) train-eval=12.5% ( -2.53) val-eval=12.5% (-53.52) test-eval=0.0% (-34.07) dagger[loss=2.486 h=1.957 go=0.474 s=0.055 steps=181] clone[head_err=47deg go_acc=25% stop_recall=0% stop_fp=0%] expert-mix=41.7% kappa=4.86
+eval at steps=5427 [dagger-modest-3] difficulty=modest (8 ep × train/val/test, greedy)...
+ difficulty=modest
+  train success=37.5% ret= -5.20 geo=7.0m LOS=100% spl=0.18 maps=Eudora,Greigsville,Ribera,Sisters1
+  val   success=37.5% ret= 18.82 geo=6.3m LOS=100% spl=0.18 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=62.5% ret= 20.26 geo=5.9m LOS=100% spl=0.28 maps=Denmark,Eastville,Elmira,Sisters2,Swormville
+steps=   5427 episodes= 192 phase=dagger/modest/agg3 beta=0.00 recent-success=16/50 (32.0%) collide=0/0 (0.0%) train-eval=37.5% ( -5.20) val-eval=37.5% ( 18.82) test-eval=62.5% ( 20.26) dagger[loss=1.846 h=1.405 go=0.429 s=0.012 steps=156] clone[head_err=103deg go_acc=68% stop_recall=100% stop_fp=0%] expert-mix=20.8% kappa=4.80
+saved DAgger-only checkpoints/adwa_v4_smt_s7_dagger_modest.pt
+stage=modest DAgger gate missed; continuing to PPO with current clone
+eval at steps=5427 [end-modest] difficulty=modest (8 ep × train/val/test, greedy)...
+ difficulty=modest
+  train success=37.5% ret= -5.20 geo=7.0m LOS=100% spl=0.18 maps=Eudora,Greigsville,Ribera,Sisters1
+  val   success=37.5% ret= 18.82 geo=6.3m LOS=100% spl=0.18 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=62.5% ret= 20.26 geo=5.9m LOS=100% spl=0.28 maps=Denmark,Eastville,Elmira,Sisters2,Swormville
+stage=modest restored checkpoints/adwa_v4_smt_s7_daggerbest_modest.pt val=37.5%
+=== stage=hard geodesic 8.0–14.0 m los_blocked=True detour=True ratio≥1.4 extra≥2.5m ===
+stage=hard spawn probe train geo=9.4±1.2m ratio=1.76 extra=3.8m walls=1.9 LOS-blocked=8/8 maps=Cantwell,Greigsville,Ribera,Sands1,Sisters1
+stage=hard spawn probe val geo=9.7±0.8m ratio=1.52 extra=3.3m walls=1.6 LOS-blocked=8/8 maps=Sands1,Sands2,Scioto1,Sisters1
+stage=hard spawn probe test geo=9.4±1.3m ratio=1.52 extra=3.2m walls=2.4 LOS-blocked=8/8 maps=Denmark,Eastville,Mosquito,Sisters2,Swormville
+stage=hard expert-only train success=75.0% (teacher uses map BFS; policy still RF-only)
+eval at steps=7107 [dagger-hard-0] difficulty=hard (8 ep × train/val/test, greedy)...
+ difficulty=hard
+  train success=0.0% ret=-27.19 geo=8.9m LOS=100% spl=0.00 maps=Cantwell,Greigsville,Pablo,Ribera,Sands1,Sisters1
+  val   success=0.0% ret= -7.59 geo=9.8m LOS=100% spl=0.00 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=12.5% ret=-65.47 geo=8.6m LOS=100% spl=0.05 maps=Denmark,Elmira,Sisters2,Swormville
+steps=   7107 episodes= 216 phase=dagger/hard/agg0 beta=1.00 recent-success=26/50 (52.0%) collide=0/0 (0.0%) train-eval=0.0% (-27.19) val-eval=0.0% ( -7.59) test-eval=12.5% (-65.47) dagger[loss=0.995 h=0.724 go=0.245 s=0.025 steps=248] clone[head_err=76deg go_acc=44% stop_recall=0% stop_fp=0%] expert-mix=87.5% kappa=4.75
+eval at steps=8354 [dagger-hard-1] difficulty=hard (8 ep × train/val/test, greedy)...
+ difficulty=hard
+  train success=0.0% ret=-22.07 geo=9.3m LOS=100% spl=0.00 maps=Cantwell,Greigsville,Pablo,Ribera,Sands1,Sisters1
+  val   success=0.0% ret=-20.06 geo=9.4m LOS=100% spl=0.00 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=0.0% ret= -2.09 geo=10.2m LOS=100% spl=0.00 maps=Denmark,Eastville,Scioto2,Sisters2,Swormville
+steps=   8354 episodes= 240 phase=dagger/hard/agg1 beta=0.75 recent-success=43/50 (86.0%) collide=0/0 (0.0%) train-eval=0.0% (-22.07) val-eval=0.0% (-20.06) test-eval=0.0% ( -2.09) dagger[loss=1.114 h=0.634 go=0.346 s=0.134 steps=231] clone[head_err=65deg go_acc=46% stop_recall=0% stop_fp=0%] expert-mix=91.7% kappa=4.66
+eval at steps=10012 [dagger-hard-2] difficulty=hard (8 ep × train/val/test, greedy)...
+ difficulty=hard
+  train success=0.0% ret=-53.33 geo=9.5m LOS=100% spl=0.00 maps=Cantwell,Eudora,Ribera,Sisters1
+  val   success=12.5% ret=-52.69 geo=9.1m LOS=100% spl=0.06 maps=Sands1,Sands2,Scioto1,Sisters1
+  test  success=0.0% ret=-20.57 geo=9.1m LOS=100% spl=0.00 maps=Elmira,Mosquito,Sisters2,Swormville
+steps=  10012 episodes= 264 phase=dagger/hard/agg2 beta=0.50 recent-success=39/50 (78.0%) collide=0/0 (0.0%) train-eval=0.0% (-53.33) val-eval=12.5% (-52.69) test-eval=0.0% (-20.57) dagger[loss=0.936 h=0.641 go=0.293 s=0.002 steps=345] clone[head_err=79deg go_acc=25% stop_recall=0% stop_fp=0%] expert-mix=62.5% kappa=4.50

@@ -1,0 +1,103 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+[      8s] init from /data/jw_workspace/MIMO/MIMOPathFinder/results_v6/runs/B1_s7/best_val.pt
+[      8s] {"method": "B2", "seed": 7, "reward": "oracle", "iters": 200, "workers": 14, "T": 128, "env_steps": 358400, "params_actor": 554666, "params_critic": 554666, "trainable": "all actor + critic params (nothing frozen)", "train_envs": ["Cantwell", "Edgemere", "Eudora", "Greigsville", "Pablo", "Ribera", "Sands1", "Sands2"], "difficulty_sampling": "uniform easy/modest/hard", "lr_actor": 0.0001, "ent_coef": 0.003, "kl_coef": 0.05, "critic_warmup": 10}
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1449: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+  result = _VF.gru(
+/data/jw_workspace/MIMO/MIMOPathFinder/rfdyn/ppo.py:156: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  stats["v"].append(float(v_loss))
+[     15s] it 5 steps=8960 trainSR=0.714 ret=8.33 ent=None kl=None klA=None v=1.1704 ev=0.303 gnA=None gnC=7.1489 acts={'STOP': 0.008, 'FORWARD': 0.518, 'TURN_L30': 0.142, 'TURN_R30': 0.172, 'TURN_L90': 0.072, 'TURN_R90': 0.087}
+[     22s] it 10 steps=17920 trainSR=0.689 ret=7.62 ent=None kl=None klA=None v=0.6211 ev=0.253 gnA=None gnC=4.3496 acts={'STOP': 0.004, 'FORWARD': 0.47, 'TURN_L30': 0.181, 'TURN_R30': 0.177, 'TURN_L90': 0.078, 'TURN_R90': 0.089}
+[     35s]   VAL it 10: macroSR=0.522 macroSPL=0.328 | easy: SR=0.65 SPL=0.45 prog=0.54 [es=1 jam=16 tl=1 wd=3] | modest: SR=0.48 SPL=0.30 prog=0.53 [es=0 jam=23 tl=1 wd=7] | hard: SR=0.43 SPL=0.23 prog=0.54 [es=2 jam=23 tl=0 wd=9]
+[     35s]   new best_val (0.5222, 0.3283) @ it 10
+[     43s] it 15 steps=26880 trainSR=0.686 ret=7.78 ent=0.7715 kl=0.014 klA=0.1287 v=0.6312 ev=0.264 gnA=1.8018 gnC=3.7701 acts={'STOP': 0.004, 'FORWARD': 0.44, 'TURN_L30': 0.155, 'TURN_R30': 0.156, 'TURN_L90': 0.113, 'TURN_R90': 0.133}
+[     51s] it 20 steps=35840 trainSR=0.66 ret=7.23 ent=0.795 kl=0.0143 klA=0.1999 v=0.4774 ev=0.412 gnA=2.1062 gnC=3.649 acts={'STOP': 0.002, 'FORWARD': 0.402, 'TURN_L30': 0.228, 'TURN_R30': 0.167, 'TURN_L90': 0.097, 'TURN_R90': 0.104}
+[     65s]   VAL it 20: macroSR=0.472 macroSPL=0.303 | easy: SR=0.57 SPL=0.43 prog=0.50 [es=1 jam=18 tl=3 wd=4] | modest: SR=0.52 SPL=0.29 prog=0.56 [es=1 jam=15 tl=5 wd=8] | hard: SR=0.33 SPL=0.19 prog=0.49 [es=2 jam=20 tl=2 wd=16]
+[     73s] it 25 steps=44800 trainSR=0.673 ret=7.41 ent=0.7117 kl=0.0208 klA=0.2114 v=0.8006 ev=0.254 gnA=1.9338 gnC=4.5728 acts={'STOP': 0.004, 'FORWARD': 0.47, 'TURN_L30': 0.147, 'TURN_R30': 0.191, 'TURN_L90': 0.088, 'TURN_R90': 0.099}
+[     81s] it 30 steps=53760 trainSR=0.667 ret=7.36 ent=0.7118 kl=0.0206 klA=0.206 v=0.8215 ev=0.261 gnA=1.8822 gnC=4.4312 acts={'STOP': 0.004, 'FORWARD': 0.439, 'TURN_L30': 0.21, 'TURN_R30': 0.211, 'TURN_L90': 0.059, 'TURN_R90': 0.077}
+[     98s]   VAL it 30: macroSR=0.578 macroSPL=0.385 | easy: SR=0.77 SPL=0.52 prog=0.66 [es=2 jam=11 tl=0 wd=1] | modest: SR=0.58 SPL=0.38 prog=0.66 [es=3 jam=12 tl=1 wd=9] | hard: SR=0.38 SPL=0.26 prog=0.51 [es=4 jam=18 tl=0 wd=15]
+[     98s]   new best_val (0.5778, 0.3849) @ it 30
+[    105s] it 35 steps=62720 trainSR=0.653 ret=7.11 ent=0.7096 kl=0.012 klA=0.3034 v=1.2393 ev=0.249 gnA=1.7626 gnC=5.1676 acts={'STOP': 0.006, 'FORWARD': 0.45, 'TURN_L30': 0.2, 'TURN_R30': 0.198, 'TURN_L90': 0.068, 'TURN_R90': 0.078}
+[    113s] it 40 steps=71680 trainSR=0.663 ret=7.39 ent=0.7406 kl=0.0142 klA=0.2708 v=0.5348 ev=0.551 gnA=1.9394 gnC=3.2668 acts={'STOP': 0.003, 'FORWARD': 0.441, 'TURN_L30': 0.191, 'TURN_R30': 0.177, 'TURN_L90': 0.091, 'TURN_R90': 0.097}
+[    124s]   VAL it 40: macroSR=0.533 macroSPL=0.331 | easy: SR=0.68 SPL=0.45 prog=0.59 [es=2 jam=10 tl=5 wd=2] | modest: SR=0.52 SPL=0.30 prog=0.59 [es=2 jam=18 tl=2 wd=7] | hard: SR=0.40 SPL=0.24 prog=0.52 [es=0 jam=18 tl=4 wd=14]
+[    132s] it 45 steps=80640 trainSR=0.677 ret=7.57 ent=0.7403 kl=0.0127 klA=0.2622 v=0.6586 ev=0.432 gnA=2.0413 gnC=4.628 acts={'STOP': 0.004, 'FORWARD': 0.45, 'TURN_L30': 0.188, 'TURN_R30': 0.161, 'TURN_L90': 0.089, 'TURN_R90': 0.107}
+[    139s] it 50 steps=89600 trainSR=0.663 ret=7.49 ent=0.7569 kl=0.0111 klA=0.2766 v=0.5531 ev=0.373 gnA=1.8345 gnC=5.4453 acts={'STOP': 0.003, 'FORWARD': 0.448, 'TURN_L30': 0.182, 'TURN_R30': 0.153, 'TURN_L90': 0.094, 'TURN_R90': 0.12}
+[    149s]   VAL it 50: macroSR=0.583 macroSPL=0.370 | easy: SR=0.68 SPL=0.46 prog=0.61 [es=3 jam=11 tl=1 wd=4] | modest: SR=0.63 SPL=0.38 prog=0.66 [es=1 jam=10 tl=5 wd=6] | hard: SR=0.43 SPL=0.27 prog=0.59 [es=2 jam=18 tl=2 wd=12]
+[    149s]   new best_val (0.5833, 0.3697) @ it 50
+[    157s] it 55 steps=98560 trainSR=0.683 ret=7.96 ent=0.7179 kl=0.0151 klA=0.2913 v=0.6502 ev=0.324 gnA=1.9442 gnC=4.0944 acts={'STOP': 0.004, 'FORWARD': 0.475, 'TURN_L30': 0.161, 'TURN_R30': 0.146, 'TURN_L90': 0.109, 'TURN_R90': 0.105}
+[    165s] it 60 steps=107520 trainSR=0.68 ret=7.82 ent=0.7457 kl=0.0122 klA=0.2688 v=0.9758 ev=0.24 gnA=1.8045 gnC=6.1137 acts={'STOP': 0.004, 'FORWARD': 0.462, 'TURN_L30': 0.147, 'TURN_R30': 0.166, 'TURN_L90': 0.104, 'TURN_R90': 0.116}
+[    176s]   VAL it 60: macroSR=0.556 macroSPL=0.335 | easy: SR=0.68 SPL=0.41 prog=0.60 [es=3 jam=11 tl=0 wd=5] | modest: SR=0.60 SPL=0.37 prog=0.66 [es=3 jam=11 tl=2 wd=8] | hard: SR=0.38 SPL=0.23 prog=0.57 [es=3 jam=19 tl=3 wd=12]
+[    183s] it 65 steps=116480 trainSR=0.683 ret=7.96 ent=0.7509 kl=0.0102 klA=0.2886 v=0.5851 ev=0.091 gnA=1.8372 gnC=5.8748 acts={'STOP': 0.003, 'FORWARD': 0.445, 'TURN_L30': 0.148, 'TURN_R30': 0.17, 'TURN_L90': 0.107, 'TURN_R90': 0.127}
+[    191s] it 70 steps=125440 trainSR=0.667 ret=7.62 ent=0.6726 kl=0.0207 klA=0.2558 v=0.986 ev=0.327 gnA=1.712 gnC=5.442 acts={'STOP': 0.006, 'FORWARD': 0.509, 'TURN_L30': 0.124, 'TURN_R30': 0.139, 'TURN_L90': 0.113, 'TURN_R90': 0.108}
+[    202s]   VAL it 70: macroSR=0.517 macroSPL=0.304 | easy: SR=0.62 SPL=0.39 prog=0.54 [es=3 jam=15 tl=4 wd=1] | modest: SR=0.53 SPL=0.31 prog=0.60 [es=1 jam=12 tl=1 wd=14] | hard: SR=0.40 SPL=0.21 prog=0.61 [es=7 jam=16 tl=1 wd=12]
+[    209s] it 75 steps=134400 trainSR=0.667 ret=7.72 ent=0.7355 kl=0.0109 klA=0.2847 v=0.5944 ev=0.423 gnA=1.7172 gnC=4.3283 acts={'STOP': 0.002, 'FORWARD': 0.448, 'TURN_L30': 0.162, 'TURN_R30': 0.182, 'TURN_L90': 0.081, 'TURN_R90': 0.124}
+[    217s] it 80 steps=143360 trainSR=0.65 ret=7.43 ent=0.7116 kl=0.0143 klA=0.2752 v=0.5745 ev=0.411 gnA=1.7062 gnC=3.2079 acts={'STOP': 0.003, 'FORWARD': 0.448, 'TURN_L30': 0.155, 'TURN_R30': 0.179, 'TURN_L90': 0.113, 'TURN_R90': 0.103}
+[    227s]   VAL it 80: macroSR=0.578 macroSPL=0.369 | easy: SR=0.62 SPL=0.43 prog=0.53 [es=3 jam=10 tl=6 wd=4] | modest: SR=0.68 SPL=0.41 prog=0.70 [es=1 jam=6 tl=3 wd=9] | hard: SR=0.43 SPL=0.27 prog=0.56 [es=2 jam=16 tl=1 wd=15]
+[    234s] it 85 steps=152320 trainSR=0.633 ret=7.28 ent=0.7048 kl=0.0072 klA=0.2574 v=0.7783 ev=0.418 gnA=1.8099 gnC=4.0531 acts={'STOP': 0.004, 'FORWARD': 0.467, 'TURN_L30': 0.157, 'TURN_R30': 0.183, 'TURN_L90': 0.1, 'TURN_R90': 0.088}
+[    242s] it 90 steps=161280 trainSR=0.667 ret=7.88 ent=0.7264 kl=0.0116 klA=0.339 v=0.5571 ev=0.564 gnA=2.0178 gnC=3.9099 acts={'STOP': 0.003, 'FORWARD': 0.477, 'TURN_L30': 0.137, 'TURN_R30': 0.195, 'TURN_L90': 0.091, 'TURN_R90': 0.098}
+[    254s]   VAL it 90: macroSR=0.578 macroSPL=0.332 | easy: SR=0.75 SPL=0.47 prog=0.65 [es=0 jam=9 tl=3 wd=3] | modest: SR=0.55 SPL=0.31 prog=0.63 [es=1 jam=14 tl=3 wd=9] | hard: SR=0.43 SPL=0.22 prog=0.59 [es=1 jam=17 tl=2 wd=14]
+[    261s] it 95 steps=170240 trainSR=0.69 ret=8.31 ent=0.7413 kl=0.0116 klA=0.3735 v=0.7647 ev=0.456 gnA=1.7949 gnC=5.6592 acts={'STOP': 0.004, 'FORWARD': 0.449, 'TURN_L30': 0.104, 'TURN_R30': 0.186, 'TURN_L90': 0.146, 'TURN_R90': 0.111}
+[    269s] it 100 steps=179200 trainSR=0.667 ret=7.86 ent=0.7332 kl=0.0092 klA=0.328 v=0.7525 ev=0.265 gnA=2.0572 gnC=4.5577 acts={'STOP': 0.004, 'FORWARD': 0.478, 'TURN_L30': 0.11, 'TURN_R30': 0.181, 'TURN_L90': 0.122, 'TURN_R90': 0.104}
+[    279s]   VAL it 100: macroSR=0.550 macroSPL=0.363 | easy: SR=0.70 SPL=0.48 prog=0.64 [es=5 jam=4 tl=5 wd=4] | modest: SR=0.52 SPL=0.35 prog=0.60 [es=4 jam=13 tl=1 wd=11] | hard: SR=0.43 SPL=0.25 prog=0.60 [es=5 jam=15 tl=0 wd=14]
+[    286s] it 105 steps=188160 trainSR=0.68 ret=7.91 ent=0.7827 kl=0.0119 klA=0.3702 v=0.6534 ev=0.374 gnA=2.2021 gnC=3.5522 acts={'STOP': 0.005, 'FORWARD': 0.448, 'TURN_L30': 0.16, 'TURN_R30': 0.2, 'TURN_L90': 0.09, 'TURN_R90': 0.097}
+[    294s] it 110 steps=197120 trainSR=0.68 ret=7.9 ent=0.7504 kl=0.0131 klA=0.3589 v=0.948 ev=0.352 gnA=1.8327 gnC=4.9623 acts={'STOP': 0.008, 'FORWARD': 0.463, 'TURN_L30': 0.145, 'TURN_R30': 0.214, 'TURN_L90': 0.081, 'TURN_R90': 0.089}
+[    305s]   VAL it 110: macroSR=0.550 macroSPL=0.345 | easy: SR=0.68 SPL=0.49 prog=0.59 [es=2 jam=6 tl=3 wd=8] | modest: SR=0.57 SPL=0.32 prog=0.63 [es=5 jam=9 tl=2 wd=10] | hard: SR=0.40 SPL=0.23 prog=0.55 [es=4 jam=13 tl=2 wd=17]
+[    313s] it 115 steps=206080 trainSR=0.72 ret=8.61 ent=0.7368 kl=0.0054 klA=0.3701 v=0.6959 ev=0.452 gnA=1.9648 gnC=4.1737 acts={'STOP': 0.003, 'FORWARD': 0.487, 'TURN_L30': 0.13, 'TURN_R30': 0.208, 'TURN_L90': 0.088, 'TURN_R90': 0.084}
+[    321s] it 120 steps=215040 trainSR=0.69 ret=8.26 ent=0.7229 kl=0.0074 klA=0.3437 v=0.7021 ev=0.552 gnA=1.847 gnC=4.7333 acts={'STOP': 0.005, 'FORWARD': 0.463, 'TURN_L30': 0.141, 'TURN_R30': 0.215, 'TURN_L90': 0.095, 'TURN_R90': 0.082}
+[    331s]   VAL it 120: macroSR=0.617 macroSPL=0.383 | easy: SR=0.82 SPL=0.54 prog=0.71 [es=3 jam=6 tl=0 wd=2] | modest: SR=0.60 SPL=0.35 prog=0.62 [es=2 jam=15 tl=2 wd=5] | hard: SR=0.43 SPL=0.26 prog=0.58 [es=3 jam=12 tl=7 wd=12]
+[    331s]   new best_val (0.6167, 0.3827) @ it 120
+[    337s] it 125 steps=224000 trainSR=0.727 ret=8.91 ent=0.7036 kl=0.0058 klA=0.3447 v=0.6716 ev=0.233 gnA=1.9891 gnC=3.5632 acts={'STOP': 0.007, 'FORWARD': 0.469, 'TURN_L30': 0.147, 'TURN_R30': 0.203, 'TURN_L90': 0.092, 'TURN_R90': 0.083}
+[    345s] it 130 steps=232960 trainSR=0.757 ret=9.56 ent=0.7751 kl=0.0059 klA=0.3237 v=0.6954 ev=0.433 gnA=1.794 gnC=4.0227 acts={'STOP': 0.006, 'FORWARD': 0.457, 'TURN_L30': 0.131, 'TURN_R30': 0.182, 'TURN_L90': 0.117, 'TURN_R90': 0.108}
+[    354s]   VAL it 130: macroSR=0.656 macroSPL=0.388 | easy: SR=0.92 SPL=0.56 prog=0.76 [es=1 jam=1 tl=1 wd=2] | modest: SR=0.55 SPL=0.32 prog=0.62 [es=3 jam=14 tl=2 wd=8] | hard: SR=0.50 SPL=0.28 prog=0.62 [es=4 jam=13 tl=0 wd=13]
+[    354s]   new best_val (0.6556, 0.3878) @ it 130
+[    360s] it 135 steps=241920 trainSR=0.767 ret=9.69 ent=0.7625 kl=0.0107 klA=0.339 v=0.6415 ev=0.407 gnA=2.0088 gnC=3.7894 acts={'STOP': 0.006, 'FORWARD': 0.451, 'TURN_L30': 0.142, 'TURN_R30': 0.175, 'TURN_L90': 0.105, 'TURN_R90': 0.12}
+[    368s] it 140 steps=250880 trainSR=0.737 ret=9.1 ent=0.7727 kl=0.0036 klA=0.331 v=0.6986 ev=0.389 gnA=1.7325 gnC=4.1865 acts={'STOP': 0.003, 'FORWARD': 0.48, 'TURN_L30': 0.143, 'TURN_R30': 0.165, 'TURN_L90': 0.095, 'TURN_R90': 0.113}
+[    375s]   VAL it 140: macroSR=0.689 macroSPL=0.427 | easy: SR=0.87 SPL=0.59 prog=0.72 [es=3 jam=3 tl=0 wd=2] | modest: SR=0.70 SPL=0.41 prog=0.68 [es=0 jam=7 tl=1 wd=10] | hard: SR=0.50 SPL=0.28 prog=0.58 [es=1 jam=12 tl=1 wd=16]
+[    375s]   new best_val (0.6889, 0.4272) @ it 140
+[    382s] it 145 steps=259840 trainSR=0.77 ret=9.62 ent=0.7729 kl=0.0048 klA=0.3172 v=0.5943 ev=0.583 gnA=1.8961 gnC=4.519 acts={'STOP': 0.004, 'FORWARD': 0.462, 'TURN_L30': 0.162, 'TURN_R30': 0.185, 'TURN_L90': 0.079, 'TURN_R90': 0.107}
+[    390s] it 150 steps=268800 trainSR=0.767 ret=9.53 ent=0.6786 kl=0.0039 klA=0.3417 v=0.7678 ev=0.34 gnA=2.0296 gnC=4.3315 acts={'STOP': 0.008, 'FORWARD': 0.522, 'TURN_L30': 0.138, 'TURN_R30': 0.145, 'TURN_L90': 0.088, 'TURN_R90': 0.099}
+[    398s]   VAL it 150: macroSR=0.633 macroSPL=0.393 | easy: SR=0.83 SPL=0.59 prog=0.73 [es=4 jam=2 tl=3 wd=1] | modest: SR=0.62 SPL=0.34 prog=0.66 [es=2 jam=12 tl=1 wd=8] | hard: SR=0.45 SPL=0.25 prog=0.58 [es=4 jam=18 tl=2 wd=9]
+[    405s] it 155 steps=277760 trainSR=0.747 ret=9.21 ent=0.6996 kl=0.0097 klA=0.3044 v=0.579 ev=0.441 gnA=2.2467 gnC=4.3037 acts={'STOP': 0.004, 'FORWARD': 0.469, 'TURN_L30': 0.153, 'TURN_R30': 0.172, 'TURN_L90': 0.1, 'TURN_R90': 0.101}
+[    412s] it 160 steps=286720 trainSR=0.763 ret=9.47 ent=0.7225 kl=0.0042 klA=0.3219 v=0.7424 ev=0.438 gnA=2.1817 gnC=4.1823 acts={'STOP': 0.005, 'FORWARD': 0.51, 'TURN_L30': 0.129, 'TURN_R30': 0.139, 'TURN_L90': 0.113, 'TURN_R90': 0.103}
+[    420s]   VAL it 160: macroSR=0.694 macroSPL=0.434 | easy: SR=0.87 SPL=0.58 prog=0.71 [es=1 jam=5 tl=2 wd=0] | modest: SR=0.60 SPL=0.35 prog=0.67 [es=4 jam=16 tl=0 wd=4] | hard: SR=0.62 SPL=0.37 prog=0.69 [es=3 jam=11 tl=1 wd=8]
+[    420s]   new best_val (0.6944, 0.4344) @ it 160
+[    427s] it 165 steps=295680 trainSR=0.783 ret=9.77 ent=0.7048 kl=0.0004 klA=0.2834 v=0.7436 ev=0.495 gnA=2.1646 gnC=4.6917 acts={'STOP': 0.008, 'FORWARD': 0.514, 'TURN_L30': 0.146, 'TURN_R30': 0.127, 'TURN_L90': 0.093, 'TURN_R90': 0.113}
+[    434s] it 170 steps=304640 trainSR=0.777 ret=9.85 ent=0.6857 kl=0.0043 klA=0.3047 v=0.6307 ev=0.414 gnA=2.1842 gnC=4.2041 acts={'STOP': 0.006, 'FORWARD': 0.525, 'TURN_L30': 0.119, 'TURN_R30': 0.137, 'TURN_L90': 0.102, 'TURN_R90': 0.111}
+[    441s]   VAL it 170: macroSR=0.728 macroSPL=0.433 | easy: SR=0.90 SPL=0.57 prog=0.74 [es=1 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.41 prog=0.68 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.57 SPL=0.32 prog=0.66 [es=5 jam=12 tl=1 wd=8]
+[    441s]   new best_val (0.7278, 0.4328) @ it 170
+[    448s] it 175 steps=313600 trainSR=0.773 ret=9.77 ent=0.6654 kl=0.0031 klA=0.3317 v=0.5936 ev=0.553 gnA=2.036 gnC=4.4737 acts={'STOP': 0.006, 'FORWARD': 0.523, 'TURN_L30': 0.105, 'TURN_R30': 0.129, 'TURN_L90': 0.105, 'TURN_R90': 0.132}
+[    455s] it 180 steps=322560 trainSR=0.777 ret=9.97 ent=0.7067 kl=0.0021 klA=0.3268 v=0.6164 ev=0.597 gnA=2.2132 gnC=4.3136 acts={'STOP': 0.006, 'FORWARD': 0.526, 'TURN_L30': 0.115, 'TURN_R30': 0.131, 'TURN_L90': 0.1, 'TURN_R90': 0.122}
+[    463s]   VAL it 180: macroSR=0.689 macroSPL=0.422 | easy: SR=0.82 SPL=0.54 prog=0.68 [es=0 jam=7 tl=1 wd=3] | modest: SR=0.73 SPL=0.39 prog=0.75 [es=2 jam=8 tl=2 wd=4] | hard: SR=0.52 SPL=0.33 prog=0.63 [es=3 jam=13 tl=0 wd=13]
+[    470s] it 185 steps=331520 trainSR=0.763 ret=9.88 ent=0.7059 kl=0.0029 klA=0.3135 v=0.7663 ev=0.356 gnA=2.177 gnC=4.6371 acts={'STOP': 0.004, 'FORWARD': 0.507, 'TURN_L30': 0.127, 'TURN_R30': 0.152, 'TURN_L90': 0.111, 'TURN_R90': 0.098}
+[    477s] it 190 steps=340480 trainSR=0.757 ret=9.72 ent=0.7859 kl=0.0008 klA=0.2646 v=0.4457 ev=0.531 gnA=2.6263 gnC=3.488 acts={'STOP': 0.003, 'FORWARD': 0.453, 'TURN_L30': 0.155, 'TURN_R30': 0.145, 'TURN_L90': 0.121, 'TURN_R90': 0.124}
+[    484s]   VAL it 190: macroSR=0.722 macroSPL=0.440 | easy: SR=0.77 SPL=0.49 prog=0.64 [es=0 jam=7 tl=1 wd=6] | modest: SR=0.87 SPL=0.48 prog=0.81 [es=0 jam=3 tl=0 wd=5] | hard: SR=0.53 SPL=0.34 prog=0.62 [es=1 jam=16 tl=1 wd=10]
+[    491s] it 195 steps=349440 trainSR=0.757 ret=9.63 ent=0.7368 kl=0.0003 klA=0.2968 v=0.8614 ev=0.362 gnA=2.1782 gnC=5.9036 acts={'STOP': 0.004, 'FORWARD': 0.506, 'TURN_L30': 0.162, 'TURN_R30': 0.138, 'TURN_L90': 0.089, 'TURN_R90': 0.102}
+[    498s] it 200 steps=358400 trainSR=0.737 ret=9.24 ent=0.7316 kl=0.0 klA=0.3229 v=0.6877 ev=0.444 gnA=2.4601 gnC=3.583 acts={'STOP': 0.006, 'FORWARD': 0.506, 'TURN_L30': 0.124, 'TURN_R30': 0.134, 'TURN_L90': 0.111, 'TURN_R90': 0.118}
+[    505s]   VAL it 200: macroSR=0.694 macroSPL=0.427 | easy: SR=0.83 SPL=0.55 prog=0.69 [es=0 jam=6 tl=1 wd=3] | modest: SR=0.68 SPL=0.38 prog=0.70 [es=2 jam=12 tl=2 wd=3] | hard: SR=0.57 SPL=0.35 prog=0.66 [es=1 jam=9 tl=0 wd=16]
+[    511s] val tau=0.3: macroSR=0.722 macroSPL=0.432 | easy: SR=0.90 SPL=0.57 prog=0.74 [es=1 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.41 prog=0.68 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.55 SPL=0.32 prog=0.66 [es=6 jam=12 tl=1 wd=8]
+[    518s] val tau=0.5: macroSR=0.728 macroSPL=0.433 | easy: SR=0.90 SPL=0.57 prog=0.74 [es=1 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.41 prog=0.68 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.57 SPL=0.32 prog=0.66 [es=5 jam=12 tl=1 wd=8]
+[    526s] val tau=0.7: macroSR=0.744 macroSPL=0.440 | easy: SR=0.92 SPL=0.58 prog=0.75 [es=0 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.40 prog=0.69 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.60 SPL=0.34 prog=0.67 [es=3 jam=12 tl=1 wd=8]
+[    533s] val tau=0.85: macroSR=0.750 macroSPL=0.441 | easy: SR=0.92 SPL=0.58 prog=0.76 [es=0 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.40 prog=0.69 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.62 SPL=0.34 prog=0.67 [es=2 jam=12 tl=1 wd=8]
+[    541s] val tau=0.95: macroSR=0.739 macroSPL=0.429 | easy: SR=0.92 SPL=0.57 prog=0.76 [es=0 jam=1 tl=2 wd=2] | modest: SR=0.70 SPL=0.38 prog=0.69 [es=2 jam=5 tl=2 wd=9] | hard: SR=0.60 SPL=0.34 prog=0.67 [es=2 jam=12 tl=1 wd=9]
+[    548s] val tau=0.99: macroSR=0.744 macroSPL=0.429 | easy: SR=0.92 SPL=0.57 prog=0.76 [es=0 jam=1 tl=2 wd=2] | modest: SR=0.72 SPL=0.38 prog=0.69 [es=1 jam=5 tl=2 wd=9] | hard: SR=0.60 SPL=0.33 prog=0.67 [es=2 jam=12 tl=1 wd=9]
+[    548s] chosen tau_stop=0.85 (val only)
+[    593s] TEST: macroSR=0.574 macroSPL=0.333 | easy: SR=0.74 SPL=0.45 prog=0.63 [es=5 jam=43 tl=8 wd=21] | modest: SR=0.62 SPL=0.36 prog=0.64 [es=6 jam=59 tl=8 wd=40] | hard: SR=0.36 SPL=0.19 prog=0.46 [es=4 jam=60 tl=3 wd=126]
+[    602s] SEEN: macroSR=0.632 macroSPL=0.373 | easy: SR=0.78 SPL=0.52 prog=0.66 [es=2 jam=4 tl=3 wd=5] | modest: SR=0.58 SPL=0.32 prog=0.65 [es=2 jam=17 tl=2 wd=6] | hard: SR=0.54 SPL=0.28 prog=0.61 [es=1 jam=7 tl=0 wd=18]
+[    602s] FINAL {"checkpoint": "best_val.pt", "ckpt_step": 170, "tau_stop": 0.85, "val_calibration": {"0.3": {"macro_sr": 0.7222222222222223, "macro_spl": 0.4318038888888889}, "0.5": {"macro_sr": 0.7277777777777779, "macro_spl": 0.43280222222222214}, "0.7": {"macro_sr": 0.7444444444444445, "macro_spl": 0.43984944444444446}, "0.85": {"macro_sr": 0.75, "macro_spl": 0.44065055555555555}, "0.95": {"macro_sr": 0.7388888888888889, "macro_spl": 0.42912944444444445}, "0.99": {"macro_sr": 0.7444444444444445, "macro_spl": 0.429375}}, "test": {"macro_sr": 0.5744444444444444, "macro_spl": 0.3328257777777778, "sr": 0.5744444444444444, "spl": 0.3328257777777777}, "seen": {"macro_sr": 0.6316964285714285, "macro_spl": 0.3726481398809523, "sr": 0.6358695652173914, "spl": 0.3768358695652174}, "gen_gap_sr": 0.06142512077294693}

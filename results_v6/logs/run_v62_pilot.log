@@ -1,0 +1,9 @@
+16:16:20 START P4_frz_s7 gpu1 freeze_dyn=true
+16:16:20 START P4_aux_s7 gpu0 dyn_aux=1.0
+16:47:25 DONE P4_frz_s7 rc=0
+16:47:25 START B4_kl_s7 gpu1 kl_coef=0.2 lr_actor=5e-5
+16:49:04 DONE P4_aux_s7 rc=0
+16:49:04 START P4_kl_s7 gpu0 kl_coef=0.2 lr_actor=5e-5
+17:01:42 DONE B4_kl_s7 rc=0
+17:21:10 DONE P4_kl_s7 rc=0
+17:21:10 ALL DONE

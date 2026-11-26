@@ -1,0 +1,24 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+easy: Edgemere {'geo_m': 2.5500000000000003, 'euc_m': 2.1868927728629037, 'detour_ratio': 1.1660379656665771, 'extra_m': 0.36310722713709653, 'los_blocked': False, 'walls': 0}
+wrote outputs/v2_protocol/viz/easy_rf.png and outputs/v2_protocol/viz/easy_rf.gif
+modest: Cantwell {'geo_m': 6.5200000000000005, 'euc_m': 4.5461632174835085, 'detour_ratio': 1.434176400646058, 'extra_m': 1.973836782516492, 'los_blocked': True, 'walls': 2}
+wrote outputs/v2_protocol/viz/modest_rf.png and outputs/v2_protocol/viz/modest_rf.gif
+hard: Greigsville {'geo_m': 9.66, 'euc_m': 5.795895099119721, 'detour_ratio': 1.666696831947003, 'extra_m': 3.864104900880279, 'los_blocked': True, 'walls': 1}
+wrote outputs/v2_protocol/viz/hard_rf.png and outputs/v2_protocol/viz/hard_rf.gif

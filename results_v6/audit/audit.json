@@ -1,0 +1,113 @@
+{
+ "split": {
+  "disjoint": true,
+  "pairs_same_split": true,
+  "train": [
+   "Cantwell",
+   "Edgemere",
+   "Eudora",
+   "Greigsville",
+   "Pablo",
+   "Ribera",
+   "Sands1",
+   "Sands2"
+  ],
+  "val": [
+   "Sisters1",
+   "Sisters2",
+   "Swormville"
+  ],
+  "test": [
+   "Denmark",
+   "Eastville",
+   "Elmira",
+   "Mosquito",
+   "Scioto1",
+   "Scioto2"
+  ],
+  "demo_train_ok": true,
+  "explore_train_ok": true,
+  "demo_val_ok": true,
+  "explore_val_ok": true,
+  "manifest_val_ok": true,
+  "manifest_test_ok": true,
+  "manifest_train_ok": true
+ },
+ "determinism_all_equal": true,
+ "alignment_obs_matches_post_action_state": true,
+ "motion_response_cfr_l2": {
+  "FORWARD": {
+   "los": 21.17,
+   "nlos": 15.608
+  },
+  "TURN_L30": {
+   "los": 21.493,
+   "nlos": 20.573
+  },
+  "TURN_R30": {
+   "los": 21.411,
+   "nlos": 21.487
+  },
+  "TURN_L90": {
+   "los": 22.005,
+   "nlos": 21.539
+  },
+  "TURN_R90": {
+   "los": 22.292,
+   "nlos": 22.133
+  }
+ },
+ "motion_response_rss_db": {
+  "FORWARD": {
+   "los": 2.656,
+   "nlos": 2.897
+  },
+  "TURN_L30": {
+   "los": 0.817,
+   "nlos": 0.268
+  },
+  "TURN_R30": {
+   "los": 0.863,
+   "nlos": 0.527
+  },
+  "TURN_L90": {
+   "los": 1.093,
+   "nlos": 0.488
+  },
+  "TURN_R90": {
+   "los": 1.093,
+   "nlos": 0.488
+  }
+ },
+ "obs_layout": {
+  "cfr": [
+   2,
+   4,
+   4,
+   16
+  ],
+  "rss": 1,
+  "proprio": [
+   "STOP",
+   "FORWARD",
+   "TURN_L30",
+   "TURN_R30",
+   "TURN_L90",
+   "TURN_R90",
+   "moved_frac",
+   "bump"
+  ],
+  "absent": [
+   "pose_xy",
+   "pose_time",
+   "world heading",
+   "K-factor",
+   "ray AoA",
+   "delay_spread",
+   "n_paths",
+   "map",
+   "source",
+   "geodesic"
+  ]
+ }
+}

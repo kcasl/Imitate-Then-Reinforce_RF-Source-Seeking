@@ -1,0 +1,76 @@
+[      0s] loaded pretrain pretrain_actcond_cfr_s29
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+[      9s] {"method": "P1-cand", "seed": 29, "phi": "cfr", "dyn_mode": "candidate", "pretrain": "actcond", "params_total": 1072234, "params_dynamics": 140608, "demo_episodes": 3600, "demo_rows": 130116, "label_envs": ["Cantwell", "Edgemere", "Eudora", "Greigsville", "Pablo", "Ribera", "Sands1", "Sands2"], "il_steps": 6000, "batch_episodes": 32, "selection": "closed-loop VAL macro SR (tie: SPL), n=180", "stop_band_ignored": [0.7, 1.0], "stop_pos_weight": 3.0}
+/data/jw_workspace/MIMO/MIMOPathFinder/scripts/v6/03_train/train_il.py:105: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  log.event(kind="train", step=it, loss=float(loss), grad_norm=float(gn), **parts)
+[     51s] step 500 loss=1.535 {"stop": 0.012, "move": 0.784, "prog": 0.01, "move_acc": 0.713, "stop_recall": 1.0, "stop_fp": 0.003, "dyn": 7.343}
+[     51s]   val-demo {"stop": 0.026, "move": 0.924, "prog": 0.013, "move_acc": 0.668, "stop_recall": 0.963, "stop_fp": 0.005}
+[     51s]   VAL macroSR=0.083 macroSPL=0.071 | easy: SR=0.20 SPL=0.16 prog=0.19 [es=4 jam=44 tl=0 wd=0] | modest: SR=0.05 SPL=0.05 prog=0.18 [es=1 jam=55 tl=0 wd=1] | hard: SR=0.00 SPL=0.00 prog=0.18 [es=0 jam=54 tl=0 wd=6]
+[     51s]   new best_val (0.0833, 0.0708) @ 500
+[     85s] step 1000 loss=1.481 {"stop": 0.003, "move": 0.704, "prog": 0.011, "move_acc": 0.738, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.68}
+[     85s]   val-demo {"stop": 0.024, "move": 0.864, "prog": 0.012, "move_acc": 0.674, "stop_recall": 0.994, "stop_fp": 0.008}
+[     85s]   VAL macroSR=0.317 macroSPL=0.222 | easy: SR=0.45 SPL=0.33 prog=0.47 [es=10 jam=20 tl=3 wd=0] | modest: SR=0.25 SPL=0.17 prog=0.35 [es=3 jam=37 tl=0 wd=5] | hard: SR=0.25 SPL=0.17 prog=0.41 [es=2 jam=36 tl=0 wd=7]
+[     85s]   new best_val (0.3167, 0.2221) @ 1000
+[    113s] step 1500 loss=1.419 {"stop": 0.003, "move": 0.665, "prog": 0.012, "move_acc": 0.744, "stop_recall": 1.0, "stop_fp": 0.001, "dyn": 7.447}
+[    113s]   val-demo {"stop": 0.025, "move": 0.848, "prog": 0.013, "move_acc": 0.689, "stop_recall": 0.981, "stop_fp": 0.007}
+[    113s]   VAL macroSR=0.406 macroSPL=0.269 | easy: SR=0.55 SPL=0.40 prog=0.52 [es=10 jam=17 tl=0 wd=0] | modest: SR=0.38 SPL=0.23 prog=0.50 [es=7 jam=25 tl=1 wd=4] | hard: SR=0.28 SPL=0.17 prog=0.48 [es=9 jam=27 tl=0 wd=7]
+[    113s]   new best_val (0.4056, 0.2686) @ 1500
+[    139s] step 2000 loss=1.211 {"stop": 0.004, "move": 0.456, "prog": 0.009, "move_acc": 0.833, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.471}
+[    139s]   val-demo {"stop": 0.027, "move": 0.88, "prog": 0.013, "move_acc": 0.69, "stop_recall": 0.968, "stop_fp": 0.006}
+[    139s]   VAL macroSR=0.561 macroSPL=0.374 | easy: SR=0.72 SPL=0.50 prog=0.63 [es=5 jam=11 tl=0 wd=1] | modest: SR=0.58 SPL=0.35 prog=0.61 [es=5 jam=14 tl=1 wd=5] | hard: SR=0.38 SPL=0.28 prog=0.54 [es=8 jam=17 tl=1 wd=11]
+[    139s]   new best_val (0.5611, 0.3741) @ 2000
+[    165s] step 2500 loss=1.251 {"stop": 0.004, "move": 0.43, "prog": 0.01, "move_acc": 0.841, "stop_recall": 1.0, "stop_fp": 0.001, "dyn": 8.128}
+[    165s]   val-demo {"stop": 0.024, "move": 0.943, "prog": 0.012, "move_acc": 0.68, "stop_recall": 0.978, "stop_fp": 0.005}
+[    165s]   VAL macroSR=0.628 macroSPL=0.407 | easy: SR=0.77 SPL=0.52 prog=0.67 [es=7 jam=5 tl=1 wd=1] | modest: SR=0.58 SPL=0.36 prog=0.59 [es=1 jam=19 tl=1 wd=4] | hard: SR=0.53 SPL=0.34 prog=0.63 [es=3 jam=16 tl=1 wd=8]
+[    165s]   new best_val (0.6278, 0.4067) @ 2500
+[    189s] step 3000 loss=1.047 {"stop": 0.005, "move": 0.302, "prog": 0.011, "move_acc": 0.884, "stop_recall": 1.0, "stop_fp": 0.001, "dyn": 7.35}
+[    189s]   val-demo {"stop": 0.027, "move": 1.024, "prog": 0.012, "move_acc": 0.665, "stop_recall": 0.942, "stop_fp": 0.004}
+[    189s]   VAL macroSR=0.628 macroSPL=0.410 | easy: SR=0.80 SPL=0.57 prog=0.68 [es=4 jam=6 tl=0 wd=2] | modest: SR=0.57 SPL=0.34 prog=0.61 [es=3 jam=13 tl=1 wd=9] | hard: SR=0.52 SPL=0.32 prog=0.63 [es=7 jam=11 tl=0 wd=11]
+[    189s]   new best_val (0.6278, 0.4099) @ 3000
+[    214s] step 3500 loss=1.100 {"stop": 0.001, "move": 0.328, "prog": 0.008, "move_acc": 0.894, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.676}
+[    214s]   val-demo {"stop": 0.025, "move": 1.104, "prog": 0.012, "move_acc": 0.655, "stop_recall": 0.968, "stop_fp": 0.005}
+[    214s]   VAL macroSR=0.628 macroSPL=0.406 | easy: SR=0.80 SPL=0.57 prog=0.68 [es=5 jam=6 tl=0 wd=1] | modest: SR=0.62 SPL=0.35 prog=0.67 [es=6 jam=12 tl=0 wd=5] | hard: SR=0.47 SPL=0.29 prog=0.56 [es=3 jam=13 tl=0 wd=16]
+[    240s] step 4000 loss=1.006 {"stop": 0.001, "move": 0.247, "prog": 0.009, "move_acc": 0.931, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.535}
+[    240s]   val-demo {"stop": 0.027, "move": 1.19, "prog": 0.012, "move_acc": 0.641, "stop_recall": 0.958, "stop_fp": 0.005}
+[    240s]   VAL macroSR=0.617 macroSPL=0.407 | easy: SR=0.78 SPL=0.57 prog=0.64 [es=1 jam=9 tl=0 wd=3] | modest: SR=0.58 SPL=0.35 prog=0.63 [es=4 jam=18 tl=0 wd=3] | hard: SR=0.48 SPL=0.31 prog=0.64 [es=7 jam=17 tl=0 wd=7]
+[    264s] step 4500 loss=1.028 {"stop": 0.001, "move": 0.241, "prog": 0.01, "move_acc": 0.927, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.811}
+[    264s]   val-demo {"stop": 0.025, "move": 1.268, "prog": 0.012, "move_acc": 0.631, "stop_recall": 0.962, "stop_fp": 0.005}
+[    264s]   VAL macroSR=0.689 macroSPL=0.453 | easy: SR=0.77 SPL=0.59 prog=0.68 [es=8 jam=4 tl=0 wd=2] | modest: SR=0.68 SPL=0.43 prog=0.75 [es=6 jam=10 tl=0 wd=3] | hard: SR=0.62 SPL=0.35 prog=0.68 [es=6 jam=10 tl=0 wd=7]
+[    264s]   new best_val (0.6889, 0.4533) @ 4500
+[    288s] step 5000 loss=0.947 {"stop": 0.001, "move": 0.191, "prog": 0.011, "move_acc": 0.941, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.499}
+[    288s]   val-demo {"stop": 0.027, "move": 1.317, "prog": 0.012, "move_acc": 0.627, "stop_recall": 0.955, "stop_fp": 0.004}
+[    288s]   VAL macroSR=0.622 macroSPL=0.420 | easy: SR=0.73 SPL=0.52 prog=0.63 [es=6 jam=9 tl=0 wd=1] | modest: SR=0.57 SPL=0.39 prog=0.71 [es=11 jam=9 tl=0 wd=6] | hard: SR=0.57 SPL=0.35 prog=0.66 [es=4 jam=15 tl=0 wd=7]
+[    313s] step 5500 loss=0.842 {"stop": 0.005, "move": 0.155, "prog": 0.007, "move_acc": 0.949, "stop_recall": 1.0, "stop_fp": 0.002, "dyn": 6.79}
+[    313s]   val-demo {"stop": 0.027, "move": 1.341, "prog": 0.012, "move_acc": 0.623, "stop_recall": 0.958, "stop_fp": 0.005}
+[    313s]   VAL macroSR=0.667 macroSPL=0.438 | easy: SR=0.75 SPL=0.54 prog=0.68 [es=7 jam=5 tl=1 wd=2] | modest: SR=0.70 SPL=0.42 prog=0.74 [es=5 jam=10 tl=0 wd=3] | hard: SR=0.55 SPL=0.35 prog=0.64 [es=4 jam=17 tl=0 wd=6]
+[    338s] step 6000 loss=0.938 {"stop": 0.001, "move": 0.184, "prog": 0.008, "move_acc": 0.941, "stop_recall": 1.0, "stop_fp": 0.0, "dyn": 7.485}
+[    338s]   val-demo {"stop": 0.028, "move": 1.344, "prog": 0.012, "move_acc": 0.625, "stop_recall": 0.962, "stop_fp": 0.005}
+[    338s]   VAL macroSR=0.628 macroSPL=0.413 | easy: SR=0.70 SPL=0.50 prog=0.65 [es=10 jam=8 tl=0 wd=0] | modest: SR=0.67 SPL=0.40 prog=0.73 [es=8 jam=9 tl=0 wd=3] | hard: SR=0.52 SPL=0.34 prog=0.62 [es=4 jam=12 tl=1 wd=12]
+[    353s] val tau=0.3: macroSR=0.672 macroSPL=0.447 | easy: SR=0.78 SPL=0.60 prog=0.67 [es=7 jam=4 tl=0 wd=2] | modest: SR=0.65 SPL=0.42 prog=0.76 [es=9 jam=10 tl=0 wd=2] | hard: SR=0.58 SPL=0.33 prog=0.68 [es=8 jam=10 tl=0 wd=7]
+[    369s] val tau=0.5: macroSR=0.689 macroSPL=0.453 | easy: SR=0.77 SPL=0.59 prog=0.68 [es=8 jam=4 tl=0 wd=2] | modest: SR=0.68 SPL=0.43 prog=0.75 [es=6 jam=10 tl=0 wd=3] | hard: SR=0.62 SPL=0.35 prog=0.68 [es=6 jam=10 tl=0 wd=7]
+[    385s] val tau=0.7: macroSR=0.728 macroSPL=0.473 | easy: SR=0.82 SPL=0.61 prog=0.69 [es=5 jam=4 tl=0 wd=2] | modest: SR=0.72 SPL=0.45 prog=0.75 [es=4 jam=10 tl=0 wd=3] | hard: SR=0.65 SPL=0.37 prog=0.69 [es=4 jam=10 tl=0 wd=7]
+[    401s] val tau=0.85: macroSR=0.739 macroSPL=0.474 | easy: SR=0.83 SPL=0.61 prog=0.70 [es=4 jam=4 tl=0 wd=2] | modest: SR=0.72 SPL=0.45 prog=0.75 [es=4 jam=10 tl=0 wd=3] | hard: SR=0.67 SPL=0.37 prog=0.70 [es=3 jam=10 tl=0 wd=7]
+[    417s] val tau=0.95: macroSR=0.756 macroSPL=0.481 | easy: SR=0.83 SPL=0.62 prog=0.71 [es=4 jam=4 tl=0 wd=2] | modest: SR=0.75 SPL=0.45 prog=0.76 [es=2 jam=10 tl=0 wd=3] | hard: SR=0.68 SPL=0.37 prog=0.70 [es=2 jam=10 tl=0 wd=7]
+[    432s] val tau=0.99: macroSR=0.761 macroSPL=0.474 | easy: SR=0.85 SPL=0.61 prog=0.74 [es=3 jam=4 tl=0 wd=2] | modest: SR=0.75 SPL=0.44 prog=0.76 [es=2 jam=10 tl=0 wd=3] | hard: SR=0.68 SPL=0.37 prog=0.71 [es=2 jam=10 tl=0 wd=7]
+[    432s] chosen tau_stop=0.99 (val only)
+[    527s] TEST: macroSR=0.662 macroSPL=0.419 | easy: SR=0.83 SPL=0.57 prog=0.70 [es=9 jam=35 tl=1 wd=6] | modest: SR=0.68 SPL=0.41 prog=0.71 [es=11 jam=49 tl=0 wd=35] | hard: SR=0.47 SPL=0.28 prog=0.55 [es=6 jam=50 tl=1 wd=101]
+[    543s] SEEN: macroSR=0.674 macroSPL=0.462 | easy: SR=0.86 SPL=0.57 prog=0.74 [es=4 jam=3 tl=0 wd=2] | modest: SR=0.61 SPL=0.44 prog=0.68 [es=5 jam=15 tl=0 wd=5] | hard: SR=0.55 SPL=0.38 prog=0.65 [es=3 jam=11 tl=0 wd=11]
+[    543s] FINAL {"checkpoint": "best_val.pt", "ckpt_step": 4500, "tau_stop": 0.99, "val_calibration": {"0.3": {"macro_sr": 0.6722222222222222, "macro_spl": 0.44664611111111113}, "0.5": {"macro_sr": 0.688888888888889, "macro_spl": 0.45328166666666664}, "0.7": {"macro_sr": 0.7277777777777777, "macro_spl": 0.47283888888888886}, "0.85": {"macro_sr": 0.7388888888888889, "macro_spl": 0.4743144444444444}, "0.95": {"macro_sr": 0.7555555555555555, "macro_spl": 0.4812355555555556}, "0.99": {"macro_sr": 0.7611111111111111, "macro_spl": 0.474215}}, "test": {"macro_sr": 0.6622222222222222, "macro_spl": 0.4191833333333333, "sr": 0.6622222222222223, "spl": 0.4191833333333333}, "seen": {"macro_sr": 0.6741071428571429, "macro_spl": 0.462143675595238, "sr": 0.6793478260869565, "spl": 0.4659315217391305}, "gen_gap_sr": 0.017125603864734273}

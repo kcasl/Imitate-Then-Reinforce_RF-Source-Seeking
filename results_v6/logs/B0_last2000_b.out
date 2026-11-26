@@ -1,0 +1,28 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+[      0s] eval_last2000: last.pt step 2000 (standard protocol, select tau on valL)
+[     23s] valL last.pt tau=0.3: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.03 [es=0 jam=3 tl=176 wd=1] | modest: SR=0.00 SPL=0.00 prog=0.04 [es=0 jam=13 tl=164 wd=3] | hard: SR=0.00 SPL=0.00 prog=0.07 [es=0 jam=24 tl=134 wd=22] n_stop=0
+[     63s] last2000 TEST: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.03 [es=0 jam=7 tl=292 wd=1] | modest: SR=0.00 SPL=0.00 prog=0.05 [es=0 jam=16 tl=273 wd=11] | hard: SR=0.00 SPL=0.00 prog=0.05 [es=0 jam=31 tl=201 wd=68]
+[     71s] last2000 SEEN: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.02 [es=0 jam=0 tl=64 wd=0] | modest: SR=0.00 SPL=0.00 prog=0.04 [es=0 jam=2 tl=62 wd=0] | hard: SR=0.00 SPL=0.00 prog=0.10 [es=0 jam=6 tl=42 wd=8]
+B0_s11: step 2000 tau 0.5 test SR 0.000 seen SR 0.000 stops test/seen 0/0
+[      0s] eval_last2000: last.pt step 2000 (standard protocol, select tau on valL)
+[     23s] valL last.pt tau=0.3: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.02 [es=0 jam=3 tl=177 wd=0] | modest: SR=0.00 SPL=0.00 prog=0.05 [es=0 jam=14 tl=162 wd=4] | hard: SR=0.00 SPL=0.00 prog=0.07 [es=0 jam=23 tl=142 wd=15] n_stop=0
+[     62s] last2000 TEST: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.03 [es=0 jam=5 tl=295 wd=0] | modest: SR=0.00 SPL=0.00 prog=0.05 [es=0 jam=28 tl=262 wd=10] | hard: SR=0.00 SPL=0.00 prog=0.05 [es=0 jam=59 tl=185 wd=56]
+[     70s] last2000 SEEN: macroSR=0.000 macroSPL=0.000 | easy: SR=0.00 SPL=0.00 prog=0.02 [es=0 jam=1 tl=62 wd=1] | modest: SR=0.00 SPL=0.00 prog=0.04 [es=0 jam=2 tl=61 wd=1] | hard: SR=0.00 SPL=0.00 prog=0.10 [es=0 jam=8 tl=41 wd=7]
+B0_s29: step 2000 tau 0.5 test SR 0.000 seen SR 0.000 stops test/seen 0/0

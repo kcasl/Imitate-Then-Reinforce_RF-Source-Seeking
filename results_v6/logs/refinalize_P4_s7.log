@@ -1,0 +1,35 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+[      0s] refinalize (protocol: select on valL; previous kept as final_v6.0.json)
+[     12s] valL best_val.pt tau=0.3: macroSR=0.833 macroSPL=0.603 | easy: SR=0.94 SPL=0.73 prog=0.76 [es=3 jam=3 tl=4 wd=1] | modest: SR=0.82 SPL=0.57 prog=0.80 [es=7 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.51 prog=0.78 [es=2 jam=20 tl=4 wd=21]
+[     23s] valL best_val.pt tau=0.5: macroSR=0.839 macroSPL=0.604 | easy: SR=0.94 SPL=0.73 prog=0.77 [es=2 jam=3 tl=4 wd=1] | modest: SR=0.83 SPL=0.57 prog=0.81 [es=5 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.51 prog=0.78 [es=2 jam=20 tl=4 wd=21]
+[     34s] valL best_val.pt tau=0.7: macroSR=0.839 macroSPL=0.602 | easy: SR=0.94 SPL=0.73 prog=0.78 [es=2 jam=3 tl=4 wd=1] | modest: SR=0.83 SPL=0.57 prog=0.81 [es=5 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.51 prog=0.78 [es=2 jam=20 tl=4 wd=21]
+[     46s] valL best_val.pt tau=0.85: macroSR=0.843 macroSPL=0.601 | easy: SR=0.94 SPL=0.72 prog=0.79 [es=1 jam=4 tl=4 wd=1] | modest: SR=0.84 SPL=0.58 prog=0.82 [es=3 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.51 prog=0.78 [es=1 jam=20 tl=4 wd=22]
+[     58s] valL best_val.pt tau=0.95: macroSR=0.850 macroSPL=0.600 | easy: SR=0.95 SPL=0.71 prog=0.81 [es=0 jam=4 tl=4 wd=1] | modest: SR=0.86 SPL=0.58 prog=0.83 [es=1 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.51 prog=0.78 [es=0 jam=20 tl=4 wd=22]
+[     70s] valL best_val.pt tau=0.99: macroSR=0.848 macroSPL=0.590 | easy: SR=0.94 SPL=0.70 prog=0.82 [es=1 jam=4 tl=4 wd=1] | modest: SR=0.86 SPL=0.57 prog=0.83 [es=1 jam=13 tl=3 wd=9] | hard: SR=0.74 SPL=0.50 prog=0.79 [es=0 jam=20 tl=4 wd=22]
+[     81s] valL last.pt tau=0.3: macroSR=0.831 macroSPL=0.598 | easy: SR=0.94 SPL=0.72 prog=0.79 [es=4 jam=5 tl=0 wd=2] | modest: SR=0.84 SPL=0.58 prog=0.82 [es=4 jam=13 tl=6 wd=5] | hard: SR=0.71 SPL=0.50 prog=0.74 [es=3 jam=24 tl=2 wd=23]
+[     93s] valL last.pt tau=0.5: macroSR=0.839 macroSPL=0.601 | easy: SR=0.96 SPL=0.73 prog=0.80 [es=1 jam=5 tl=0 wd=2] | modest: SR=0.85 SPL=0.58 prog=0.82 [es=3 jam=13 tl=6 wd=5] | hard: SR=0.71 SPL=0.49 prog=0.74 [es=2 jam=24 tl=3 wd=23]
+[    105s] valL last.pt tau=0.7: macroSR=0.837 macroSPL=0.595 | easy: SR=0.94 SPL=0.71 prog=0.81 [es=3 jam=5 tl=0 wd=2] | modest: SR=0.86 SPL=0.58 prog=0.82 [es=2 jam=13 tl=6 wd=5] | hard: SR=0.71 SPL=0.49 prog=0.75 [es=1 jam=24 tl=3 wd=24]
+[    117s] valL last.pt tau=0.85: macroSR=0.841 macroSPL=0.594 | easy: SR=0.95 SPL=0.71 prog=0.82 [es=2 jam=5 tl=0 wd=2] | modest: SR=0.87 SPL=0.58 prog=0.83 [es=0 jam=13 tl=6 wd=5] | hard: SR=0.71 SPL=0.49 prog=0.75 [es=2 jam=24 tl=3 wd=24]
+[    129s] valL last.pt tau=0.95: macroSR=0.843 macroSPL=0.587 | easy: SR=0.95 SPL=0.70 prog=0.83 [es=2 jam=5 tl=0 wd=2] | modest: SR=0.87 SPL=0.58 prog=0.84 [es=0 jam=13 tl=6 wd=5] | hard: SR=0.71 SPL=0.48 prog=0.75 [es=1 jam=24 tl=3 wd=24]
+[    141s] valL last.pt tau=0.99: macroSR=0.846 macroSPL=0.579 | easy: SR=0.96 SPL=0.69 prog=0.85 [es=1 jam=5 tl=0 wd=2] | modest: SR=0.87 SPL=0.57 prog=0.84 [es=0 jam=13 tl=6 wd=5] | hard: SR=0.72 SPL=0.48 prog=0.76 [es=0 jam=24 tl=3 wd=24]
+[    141s] selected best_val.pt (step 540) tau_stop=0.95 on valL (val buildings only)
+[    162s] TEST: macroSR=0.757 macroSPL=0.510 | easy: SR=0.90 SPL=0.65 prog=0.77 [es=5 jam=18 tl=6 wd=2] | modest: SR=0.83 SPL=0.56 prog=0.79 [es=3 jam=25 tl=4 wd=19] | hard: SR=0.54 SPL=0.32 prog=0.61 [es=2 jam=49 tl=6 wd=80]
+[    165s] SEEN: macroSR=0.849 macroSPL=0.607 | easy: SR=0.98 SPL=0.75 prog=0.82 [es=0 jam=1 tl=0 wd=0] | modest: SR=0.81 SPL=0.59 prog=0.81 [es=1 jam=8 tl=0 wd=3] | hard: SR=0.75 SPL=0.48 prog=0.75 [es=0 jam=3 tl=1 wd=10]
+P4_s7: test macroSR 0.757 (best_val.pt, tau 0.95)

@@ -1,0 +1,4 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+manifest val: 180 episodes (6s)
+manifest test: 900 episodes (7s)
+manifest train: 184 episodes (9s)

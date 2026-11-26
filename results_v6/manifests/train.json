@@ -1,0 +1,4079 @@
+{
+"note": "seen-environment eval (fresh spawns) for \u0394gen",
+"n": 184,
+"cells": {
+"Cantwell/easy": 8,
+"Cantwell/modest": 8,
+"Cantwell/hard": 8,
+"Edgemere/easy": 8,
+"Edgemere/modest": 8,
+"Eudora/easy": 8,
+"Eudora/modest": 8,
+"Eudora/hard": 8,
+"Greigsville/easy": 8,
+"Greigsville/modest": 8,
+"Greigsville/hard": 8,
+"Pablo/easy": 8,
+"Pablo/modest": 8,
+"Pablo/hard": 8,
+"Ribera/easy": 8,
+"Ribera/modest": 8,
+"Ribera/hard": 8,
+"Sands1/easy": 8,
+"Sands1/modest": 8,
+"Sands1/hard": 8,
+"Sands2/easy": 8,
+"Sands2/modest": 8,
+"Sands2/hard": 8
+},
+"episodes": [
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+273,
+418
+],
+"source": [
+298,
+680
+],
+"heading": -1.7518015186676563,
+"noise_seed": 42672640,
+"geo_m": 2.87,
+"euc_m": 2.631900454044567,
+"detour_ratio": 1.0904667749076657,
+"extra_m": 0.23809954595543292,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/000"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+1423,
+283
+],
+"source": [
+1050,
+339
+],
+"heading": -2.3874484725949907,
+"noise_seed": 1441987055,
+"geo_m": 4.29,
+"euc_m": 3.771803282251078,
+"detour_ratio": 1.1373869947532507,
+"extra_m": 0.5181967177489222,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/001"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+67,
+282
+],
+"source": [
+331,
+337
+],
+"heading": -0.7068068977187179,
+"noise_seed": 23482723,
+"geo_m": 3.19,
+"euc_m": 2.6966831478688778,
+"detour_ratio": 1.182934673849606,
+"extra_m": 0.4933168521311222,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/002"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+1408,
+675
+],
+"source": [
+1456,
+458
+],
+"heading": -2.6298361880830976,
+"noise_seed": 437420065,
+"geo_m": 2.65,
+"euc_m": 2.2224535990656813,
+"detour_ratio": 1.1923758503277904,
+"extra_m": 0.4275464009343186,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/003"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+64,
+399
+],
+"source": [
+108,
+189
+],
+"heading": -0.20242880034870758,
+"noise_seed": 1389845852,
+"geo_m": 2.54,
+"euc_m": 2.145600149142426,
+"detour_ratio": 1.1838179639459905,
+"extra_m": 0.3943998508575741,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/004"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+324,
+274
+],
+"source": [
+713,
+329
+],
+"heading": -1.0487710514382624,
+"noise_seed": 1634795534,
+"geo_m": 4.44,
+"euc_m": 3.9286893488795984,
+"detour_ratio": 1.1301478955739324,
+"extra_m": 0.511310651120402,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/005"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+1403,
+48
+],
+"source": [
+1363,
+260
+],
+"heading": 0.21577039103542717,
+"noise_seed": 1398619400,
+"geo_m": 2.52,
+"euc_m": 2.157405849625888,
+"detour_ratio": 1.1680695129462955,
+"extra_m": 0.3625941503741119,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/006"
+},
+{
+"building": "Cantwell",
+"difficulty": "easy",
+"split": "train",
+"start": [
+114,
+399
+],
+"source": [
+78,
+177
+],
+"heading": 1.770731579784127,
+"noise_seed": 314111140,
+"geo_m": 2.58,
+"euc_m": 2.248999777678957,
+"detour_ratio": 1.1471766363012477,
+"extra_m": 0.33100022232104287,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Cantwell/easy/007"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+523,
+364
+],
+"source": [
+968,
+160
+],
+"heading": 1.2731738773297288,
+"noise_seed": 1162094937,
+"geo_m": 6.49,
+"euc_m": 4.895314085939737,
+"detour_ratio": 1.3257576298608706,
+"extra_m": 1.5946859140602632,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/modest/000"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+324,
+243
+],
+"source": [
+195,
+619
+],
+"heading": -2.618745630923736,
+"noise_seed": 2128505797,
+"geo_m": 5.05,
+"euc_m": 3.9751352178259296,
+"detour_ratio": 1.2703970363961437,
+"extra_m": 1.0748647821740702,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/modest/001"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+962,
+476
+],
+"source": [
+1295,
+192
+],
+"heading": 2.9149089963436685,
+"noise_seed": 1785646831,
+"geo_m": 6.25,
+"euc_m": 4.376585427019561,
+"detour_ratio": 1.4280539256504876,
+"extra_m": 1.8734145729804386,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Cantwell/modest/002"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+1377,
+107
+],
+"source": [
+942,
+317
+],
+"heading": 0.11234228912520638,
+"noise_seed": 1641610437,
+"geo_m": 6.45,
+"euc_m": 4.830372656431385,
+"detour_ratio": 1.3353007021957544,
+"extra_m": 1.6196273435686148,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Cantwell/modest/003"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+775,
+312
+],
+"source": [
+1326,
+187
+],
+"heading": -2.8814647051583573,
+"noise_seed": 725398820,
+"geo_m": 6.76,
+"euc_m": 5.650008849550592,
+"detour_ratio": 1.1964583029879143,
+"extra_m": 1.1099911504494075,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Cantwell/modest/004"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+428,
+666
+],
+"source": [
+773,
+681
+],
+"heading": 2.2768305789971954,
+"noise_seed": 1560343123,
+"geo_m": 5.12,
+"euc_m": 3.4532593299664014,
+"detour_ratio": 1.4826572552979436,
+"extra_m": 1.6667406700335987,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/modest/005"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+700,
+302
+],
+"source": [
+270,
+636
+],
+"heading": 0.9722559121347922,
+"noise_seed": 1171756709,
+"geo_m": 7.640000000000001,
+"euc_m": 5.444777314087327,
+"detour_ratio": 1.4031795166779277,
+"extra_m": 2.1952226859126736,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Cantwell/modest/006"
+},
+{
+"building": "Cantwell",
+"difficulty": "modest",
+"split": "train",
+"start": [
+954,
+674
+],
+"source": [
+1198,
+340
+],
+"heading": 0.735714273783556,
+"noise_seed": 1163361622,
+"geo_m": 5.78,
+"euc_m": 4.136326872963499,
+"detour_ratio": 1.3973750570294945,
+"extra_m": 1.643673127036501,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/modest/007"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+247,
+634
+],
+"source": [
+968,
+510
+],
+"heading": 1.2130642912411078,
+"noise_seed": 55610438,
+"geo_m": 12.27,
+"euc_m": 7.3158526502383845,
+"detour_ratio": 1.6771797610768153,
+"extra_m": 4.954147349761615,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Cantwell/hard/000"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+908,
+616
+],
+"source": [
+352,
+198
+],
+"heading": 2.2322461634023707,
+"noise_seed": 1480787394,
+"geo_m": 9.74,
+"euc_m": 6.956004600343505,
+"detour_ratio": 1.4002290912112128,
+"extra_m": 2.7839953996564955,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Cantwell/hard/001"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+981,
+628
+],
+"source": [
+1417,
+239
+],
+"heading": 0.6617103158829893,
+"noise_seed": 1761496563,
+"geo_m": 8.71,
+"euc_m": 5.843089935984214,
+"detour_ratio": 1.4906496554776858,
+"extra_m": 2.866910064015787,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/hard/002"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+1205,
+313
+],
+"source": [
+1365,
+625
+],
+"heading": -0.7952281248263819,
+"noise_seed": 1811576994,
+"geo_m": 10.120000000000001,
+"euc_m": 3.5063371201297806,
+"detour_ratio": 2.8862027960464416,
+"extra_m": 6.613662879870221,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/hard/003"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+1421,
+495
+],
+"source": [
+1291,
+261
+],
+"heading": -0.5360216601466132,
+"noise_seed": 1531049740,
+"geo_m": 13.36,
+"euc_m": 2.67686383665662,
+"detour_ratio": 4.99091504657425,
+"extra_m": 10.683136163343379,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/hard/004"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+1453,
+601
+],
+"source": [
+879,
+317
+],
+"heading": 2.010483837675536,
+"noise_seed": 1757458450,
+"geo_m": 9.52,
+"euc_m": 6.404154901312117,
+"detour_ratio": 1.4865349365689908,
+"extra_m": 3.115845098687883,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Cantwell/hard/005"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+979,
+648
+],
+"source": [
+587,
+574
+],
+"heading": 0.8113498760671862,
+"noise_seed": 2090778560,
+"geo_m": 8.9,
+"euc_m": 3.989235515734813,
+"detour_ratio": 2.2310039015985823,
+"extra_m": 4.910764484265187,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Cantwell/hard/006"
+},
+{
+"building": "Cantwell",
+"difficulty": "hard",
+"split": "train",
+"start": [
+1356,
+483
+],
+"source": [
+571,
+354
+],
+"heading": -0.3739555005195272,
+"noise_seed": 1540626410,
+"geo_m": 12.44,
+"euc_m": 7.955287549799818,
+"detour_ratio": 1.563739829908855,
+"extra_m": 4.484712450200181,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Cantwell/hard/007"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+142,
+342
+],
+"source": [
+120,
+575
+],
+"heading": -1.8538148250404813,
+"noise_seed": 1702198201,
+"geo_m": 2.5500000000000003,
+"euc_m": 2.340363219673391,
+"detour_ratio": 1.0895744637261326,
+"extra_m": 0.20963678032660926,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/000"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+90,
+485
+],
+"source": [
+334,
+469
+],
+"heading": 2.65017930063234,
+"noise_seed": 2099701062,
+"geo_m": 2.6,
+"euc_m": 2.445240274492468,
+"detour_ratio": 1.0632901916109876,
+"extra_m": 0.15475972550753214,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/001"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+175,
+692
+],
+"source": [
+127,
+478
+],
+"heading": 1.0982173539901838,
+"noise_seed": 545019671,
+"geo_m": 2.62,
+"euc_m": 2.1931712199461306,
+"detour_ratio": 1.1946171717793896,
+"extra_m": 0.4268287800538695,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/002"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+330,
+531
+],
+"source": [
+93,
+516
+],
+"heading": 1.9552121507119846,
+"noise_seed": 1389537145,
+"geo_m": 2.52,
+"euc_m": 2.3747420912595962,
+"detour_ratio": 1.0611678671444094,
+"extra_m": 0.14525790874040378,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/003"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+309,
+494
+],
+"source": [
+59,
+521
+],
+"heading": 1.237449708599489,
+"noise_seed": 2119738122,
+"geo_m": 2.77,
+"euc_m": 2.5145377308761945,
+"detour_ratio": 1.1015941284105486,
+"extra_m": 0.25546226912380554,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/004"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+240,
+631
+],
+"source": [
+230,
+362
+],
+"heading": 2.3997013149325266,
+"noise_seed": 1597378348,
+"geo_m": 2.79,
+"euc_m": 2.691858094328154,
+"detour_ratio": 1.0364587962042406,
+"extra_m": 0.098141905671846,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/005"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+241,
+550
+],
+"source": [
+226,
+209
+],
+"heading": -2.67867917633608,
+"noise_seed": 1591801877,
+"geo_m": 3.56,
+"euc_m": 3.4132975258538485,
+"detour_ratio": 1.0429796913497758,
+"extra_m": 0.14670247414615156,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/006"
+},
+{
+"building": "Edgemere",
+"difficulty": "easy",
+"split": "train",
+"start": [
+127,
+373
+],
+"source": [
+177,
+637
+],
+"heading": -1.6924702296599727,
+"noise_seed": 977569651,
+"geo_m": 3.14,
+"euc_m": 2.686931335185178,
+"detour_ratio": 1.1686193684527475,
+"extra_m": 0.45306866481482233,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Edgemere/easy/007"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+91,
+103
+],
+"source": [
+145,
+596
+],
+"heading": -0.23880226862809684,
+"noise_seed": 346207132,
+"geo_m": 5.99,
+"euc_m": 4.959485860449649,
+"detour_ratio": 1.2077864860485599,
+"extra_m": 1.030514139550351,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/000"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+261,
+44
+],
+"source": [
+32,
+504
+],
+"heading": -0.12796789698817035,
+"noise_seed": 1007434185,
+"geo_m": 6.890000000000001,
+"euc_m": 5.138491996685409,
+"detour_ratio": 1.3408603155253338,
+"extra_m": 1.7515080033145916,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/001"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+28,
+593
+],
+"source": [
+207,
+195
+],
+"heading": 1.8222432985510562,
+"noise_seed": 161495072,
+"geo_m": 5.7700000000000005,
+"euc_m": 4.364000458295118,
+"detour_ratio": 1.3221813460244602,
+"extra_m": 1.4059995417048823,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/002"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+236,
+41
+],
+"source": [
+61,
+466
+],
+"heading": -1.6607135985994381,
+"noise_seed": 846331906,
+"geo_m": 6.0,
+"euc_m": 4.59619407771256,
+"detour_ratio": 1.3054279037290106,
+"extra_m": 1.4038059222874404,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/003"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+80,
+174
+],
+"source": [
+319,
+466
+],
+"heading": -2.102897490285984,
+"noise_seed": 1715626170,
+"geo_m": 5.3100000000000005,
+"euc_m": 3.7733936979859393,
+"detour_ratio": 1.4072213039509314,
+"extra_m": 1.5366063020140612,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/004"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+35,
+457
+],
+"source": [
+226,
+102
+],
+"heading": 2.1894579783715438,
+"noise_seed": 1194203932,
+"geo_m": 5.46,
+"euc_m": 4.031203294303079,
+"detour_ratio": 1.3544342970040992,
+"extra_m": 1.4287967056969206,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/005"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+27,
+495
+],
+"source": [
+239,
+198
+],
+"heading": 2.4873473967786186,
+"noise_seed": 1719865234,
+"geo_m": 5.09,
+"euc_m": 3.6490135653351583,
+"detour_ratio": 1.394897527472603,
+"extra_m": 1.4409864346648416,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/006"
+},
+{
+"building": "Edgemere",
+"difficulty": "modest",
+"split": "train",
+"start": [
+28,
+635
+],
+"source": [
+200,
+77
+],
+"heading": 0.7817548031687429,
+"noise_seed": 1663452089,
+"geo_m": 7.3,
+"euc_m": 5.839075269252829,
+"detour_ratio": 1.2501979617286405,
+"extra_m": 1.4609247307471707,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Edgemere/modest/007"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+662,
+331
+],
+"source": [
+347,
+298
+],
+"heading": 0.7293975760085134,
+"noise_seed": 1602704840,
+"geo_m": 3.48,
+"euc_m": 3.167238544852598,
+"detour_ratio": 1.0987489419310403,
+"extra_m": 0.31276145514740206,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/000"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+580,
+96
+],
+"source": [
+348,
+116
+],
+"heading": -1.6604790568580718,
+"noise_seed": 275678018,
+"geo_m": 2.52,
+"euc_m": 2.3286047324524612,
+"detour_ratio": 1.0821931111279515,
+"extra_m": 0.19139526754753877,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/001"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+335,
+395
+],
+"source": [
+111,
+441
+],
+"heading": 1.5915402615949903,
+"noise_seed": 1824149146,
+"geo_m": 2.7,
+"euc_m": 2.2867444107289296,
+"detour_ratio": 1.180717874429762,
+"extra_m": 0.41325558927107053,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/002"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+661,
+320
+],
+"source": [
+259,
+281
+],
+"heading": -1.7297492979512001,
+"noise_seed": 9996593,
+"geo_m": 4.41,
+"euc_m": 4.038873605350878,
+"detour_ratio": 1.0918885884810652,
+"extra_m": 0.37112639464912256,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/003"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+299,
+135
+],
+"source": [
+660,
+101
+],
+"heading": -1.72070451549722,
+"noise_seed": 1078366745,
+"geo_m": 3.95,
+"euc_m": 3.6259757307516556,
+"detour_ratio": 1.0893619520120659,
+"extra_m": 0.3240242692483446,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/004"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+533,
+284
+],
+"source": [
+205,
+252
+],
+"heading": 0.38583202315127796,
+"noise_seed": 2050067894,
+"geo_m": 3.6,
+"euc_m": 3.2955727878473566,
+"detour_ratio": 1.092374598211042,
+"extra_m": 0.30442721215264346,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/005"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+273,
+285
+],
+"source": [
+519,
+338
+],
+"heading": 2.246487467592317,
+"noise_seed": 1512795902,
+"geo_m": 2.99,
+"euc_m": 2.516445906432324,
+"detour_ratio": 1.1881836968389496,
+"extra_m": 0.4735540935676763,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/006"
+},
+{
+"building": "Eudora",
+"difficulty": "easy",
+"split": "train",
+"start": [
+309,
+124
+],
+"source": [
+569,
+71
+],
+"heading": 1.256294688118916,
+"noise_seed": 1827090692,
+"geo_m": 3.13,
+"euc_m": 2.6534694269955326,
+"detour_ratio": 1.179587738285733,
+"extra_m": 0.47653057300446733,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Eudora/easy/007"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+676,
+308
+],
+"source": [
+112,
+518
+],
+"heading": -2.5862029509145112,
+"noise_seed": 80812354,
+"geo_m": 7.74,
+"euc_m": 6.018272177294742,
+"detour_ratio": 1.2860834093215086,
+"extra_m": 1.7217278227052581,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Eudora/modest/000"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+37,
+80
+],
+"source": [
+515,
+361
+],
+"heading": -0.7838055550841432,
+"noise_seed": 1718147625,
+"geo_m": 7.59,
+"euc_m": 5.544772312728449,
+"detour_ratio": 1.3688569289989734,
+"extra_m": 2.0452276872715505,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/modest/001"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+607,
+73
+],
+"source": [
+220,
+334
+],
+"heading": 0.8079752014739223,
+"noise_seed": 1743976384,
+"geo_m": 6.48,
+"euc_m": 4.667868892760378,
+"detour_ratio": 1.3882137971034585,
+"extra_m": 1.8121311072396225,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/modest/002"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+305,
+255
+],
+"source": [
+654,
+140
+],
+"heading": -1.3768257203090466,
+"noise_seed": 2040648576,
+"geo_m": 5.22,
+"euc_m": 3.67458841232593,
+"detour_ratio": 1.420567262034079,
+"extra_m": 1.54541158767407,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Eudora/modest/003"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+45,
+86
+],
+"source": [
+310,
+326
+],
+"heading": 2.8399087463512904,
+"noise_seed": 394603959,
+"geo_m": 5.05,
+"euc_m": 3.575262228144951,
+"detour_ratio": 1.4124838061515355,
+"extra_m": 1.474737771855049,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/modest/004"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+140,
+436
+],
+"source": [
+544,
+280
+],
+"heading": 1.8457168196244718,
+"noise_seed": 1981222784,
+"geo_m": 5.6000000000000005,
+"euc_m": 4.330727421577119,
+"detour_ratio": 1.293085307585729,
+"extra_m": 1.269272578422881,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/modest/005"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+111,
+504
+],
+"source": [
+466,
+290
+],
+"heading": 2.729561252211365,
+"noise_seed": 240465082,
+"geo_m": 5.69,
+"euc_m": 4.145129672278058,
+"detour_ratio": 1.372695295409883,
+"extra_m": 1.5448703277219424,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Eudora/modest/006"
+},
+{
+"building": "Eudora",
+"difficulty": "modest",
+"split": "train",
+"start": [
+106,
+346
+],
+"source": [
+449,
+162
+],
+"heading": 1.7650798300684754,
+"noise_seed": 867905426,
+"geo_m": 5.2700000000000005,
+"euc_m": 3.892364320050219,
+"detour_ratio": 1.3539328713022443,
+"extra_m": 1.3776356799497815,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/modest/007"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+651,
+120
+],
+"source": [
+549,
+390
+],
+"heading": -0.741977660929638,
+"noise_seed": 2129955911,
+"geo_m": 8.16,
+"euc_m": 2.8862432329933667,
+"detour_ratio": 2.8272045497486156,
+"extra_m": 5.273756767006633,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/000"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+683,
+63
+],
+"source": [
+500,
+444
+],
+"heading": -0.6037005120324848,
+"noise_seed": 532376735,
+"geo_m": 8.92,
+"euc_m": 4.226700841081612,
+"detour_ratio": 2.110393031203357,
+"extra_m": 4.693299158918388,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/001"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+608,
+470
+],
+"source": [
+528,
+134
+],
+"heading": 0.36775920382286253,
+"noise_seed": 1874034352,
+"geo_m": 8.0,
+"euc_m": 3.453925303187664,
+"detour_ratio": 2.3162052730603975,
+"extra_m": 4.546074696812336,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/002"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+629,
+324
+],
+"source": [
+657,
+147
+],
+"heading": 2.6956246173744987,
+"noise_seed": 1856850143,
+"geo_m": 8.63,
+"euc_m": 1.7920100446147058,
+"detour_ratio": 4.815821220385798,
+"extra_m": 6.837989955385295,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/003"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+603,
+470
+],
+"source": [
+559,
+132
+],
+"heading": 1.075488749761929,
+"noise_seed": 1699649761,
+"geo_m": 8.28,
+"euc_m": 3.4085187398634034,
+"detour_ratio": 2.4292077092502127,
+"extra_m": 4.871481260136596,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/004"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+502,
+458
+],
+"source": [
+665,
+74
+],
+"heading": -2.7100093173782867,
+"noise_seed": 1840104083,
+"geo_m": 8.790000000000001,
+"euc_m": 4.17163037672323,
+"detour_ratio": 2.10708984406822,
+"extra_m": 4.618369623276771,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/005"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+50,
+77
+],
+"source": [
+576,
+26
+],
+"heading": 1.1023249249151919,
+"noise_seed": 1615574709,
+"geo_m": 8.53,
+"euc_m": 5.2846664984651595,
+"detour_ratio": 1.6141037476021223,
+"extra_m": 3.24533350153484,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Eudora/hard/006"
+},
+{
+"building": "Eudora",
+"difficulty": "hard",
+"split": "train",
+"start": [
+683,
+76
+],
+"source": [
+586,
+290
+],
+"heading": -0.12701177671394603,
+"noise_seed": 826907329,
+"geo_m": 8.11,
+"euc_m": 2.3495744295510197,
+"detour_ratio": 3.4516889092761107,
+"extra_m": 5.76042557044898,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Eudora/hard/007"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+440,
+147
+],
+"source": [
+495,
+438
+],
+"heading": -0.16257221595992943,
+"noise_seed": 2110356881,
+"geo_m": 3.46,
+"euc_m": 2.9615198800615876,
+"detour_ratio": 1.1683190186547205,
+"extra_m": 0.49848011993841235,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/000"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+479,
+253
+],
+"source": [
+700,
+215
+],
+"heading": -1.3548754282604623,
+"noise_seed": 1698182840,
+"geo_m": 2.59,
+"euc_m": 2.2424317157942624,
+"detour_ratio": 1.1549961507223108,
+"extra_m": 0.3475682842057375,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/001"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+383,
+200
+],
+"source": [
+106,
+237
+],
+"heading": -0.5408440088811974,
+"noise_seed": 811084243,
+"geo_m": 3.14,
+"euc_m": 2.7946019394539894,
+"detour_ratio": 1.123594725842599,
+"extra_m": 0.34539806054601074,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/002"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+88,
+85
+],
+"source": [
+134,
+474
+],
+"heading": -3.0099754388421602,
+"noise_seed": 923890579,
+"geo_m": 4.3500000000000005,
+"euc_m": 3.9171035217364376,
+"detour_ratio": 1.110514433907956,
+"extra_m": 0.4328964782635629,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/003"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+681,
+178
+],
+"source": [
+236,
+177
+],
+"heading": 1.8616537662647428,
+"noise_seed": 1226830179,
+"geo_m": 4.46,
+"euc_m": 4.450011235940871,
+"detour_ratio": 1.0022446604130915,
+"extra_m": 0.00998876405912874,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/004"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+407,
+76
+],
+"source": [
+425,
+340
+],
+"heading": 2.416230111393612,
+"noise_seed": 1564221381,
+"geo_m": 2.82,
+"euc_m": 2.6461292485439936,
+"detour_ratio": 1.0657075808189176,
+"extra_m": 0.17387075145600628,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/005"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+626,
+251
+],
+"source": [
+328,
+211
+],
+"heading": -0.34081308850923175,
+"noise_seed": 1403577216,
+"geo_m": 3.38,
+"euc_m": 3.006725793949292,
+"detour_ratio": 1.1241464076311454,
+"extra_m": 0.37327420605070794,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/006"
+},
+{
+"building": "Greigsville",
+"difficulty": "easy",
+"split": "train",
+"start": [
+72,
+92
+],
+"source": [
+93,
+449
+],
+"heading": -1.9305122713039373,
+"noise_seed": 2049822855,
+"geo_m": 3.7800000000000002,
+"euc_m": 3.576171136844544,
+"detour_ratio": 1.0569963951264665,
+"extra_m": 0.20382886315545612,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Greigsville/easy/007"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+152,
+348
+],
+"source": [
+581,
+173
+],
+"heading": 2.560204471392707,
+"noise_seed": 96825177,
+"geo_m": 6.04,
+"euc_m": 4.633206233268707,
+"detour_ratio": 1.3036328831274162,
+"extra_m": 1.406793766731293,
+"los_blocked": true,
+"walls": 5,
+"episode_id": "train/Greigsville/modest/000"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+735,
+114
+],
+"source": [
+204,
+259
+],
+"heading": -1.9209809414135497,
+"noise_seed": 1966704350,
+"geo_m": 6.76,
+"euc_m": 5.5044164086667715,
+"detour_ratio": 1.2281047613614944,
+"extra_m": 1.2555835913332283,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Greigsville/modest/001"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+132,
+98
+],
+"source": [
+455,
+405
+],
+"heading": 2.2809824131323317,
+"noise_seed": 922714078,
+"geo_m": 6.3,
+"euc_m": 4.456209151285428,
+"detour_ratio": 1.4137576999012078,
+"extra_m": 1.8437908487145718,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Greigsville/modest/002"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+734,
+108
+],
+"source": [
+155,
+287
+],
+"heading": -1.2356268508149724,
+"noise_seed": 1961069914,
+"geo_m": 7.58,
+"euc_m": 6.060379526069304,
+"detour_ratio": 1.2507467506604006,
+"extra_m": 1.5196204739306962,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Greigsville/modest/003"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+589,
+119
+],
+"source": [
+360,
+491
+],
+"heading": -0.9185258052046366,
+"noise_seed": 1724529062,
+"geo_m": 6.01,
+"euc_m": 4.368352092036538,
+"detour_ratio": 1.3758048512060577,
+"extra_m": 1.6416479079634616,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Greigsville/modest/004"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+512,
+395
+],
+"source": [
+130,
+91
+],
+"heading": 0.21781706015435098,
+"noise_seed": 1077796994,
+"geo_m": 6.86,
+"euc_m": 4.8820077836890015,
+"detour_ratio": 1.405159578589685,
+"extra_m": 1.9779922163109989,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Greigsville/modest/005"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+746,
+142
+],
+"source": [
+190,
+298
+],
+"heading": -2.2426530250082086,
+"noise_seed": 837792995,
+"geo_m": 7.12,
+"euc_m": 5.774703455589733,
+"detour_ratio": 1.2329637451959654,
+"extra_m": 1.3452965444102674,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/modest/006"
+},
+{
+"building": "Greigsville",
+"difficulty": "modest",
+"split": "train",
+"start": [
+113,
+539
+],
+"source": [
+406,
+292
+],
+"heading": -3.048192212485747,
+"noise_seed": 1267389585,
+"geo_m": 5.4,
+"euc_m": 3.832205631225966,
+"detour_ratio": 1.4091101886598083,
+"extra_m": 1.5677943687740346,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Greigsville/modest/007"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+311,
+570
+],
+"source": [
+77,
+107
+],
+"heading": 2.06836691926068,
+"noise_seed": 1848984501,
+"geo_m": 8.83,
+"euc_m": 5.1877258986958825,
+"detour_ratio": 1.7020945540356578,
+"extra_m": 3.6422741013041176,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Greigsville/hard/000"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+302,
+673
+],
+"source": [
+97,
+282
+],
+"heading": 2.8420806615037373,
+"noise_seed": 669113203,
+"geo_m": 8.0,
+"euc_m": 4.414815964454237,
+"detour_ratio": 1.8120800650382185,
+"extra_m": 3.5851840355457627,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Greigsville/hard/001"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+92,
+581
+],
+"source": [
+514,
+142
+],
+"heading": 2.02388699486574,
+"noise_seed": 1450990775,
+"geo_m": 8.61,
+"euc_m": 6.089375994303522,
+"detour_ratio": 1.4139379811748307,
+"extra_m": 2.5206240056964777,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/002"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+306,
+637
+],
+"source": [
+725,
+201
+],
+"heading": 2.3245088461184515,
+"noise_seed": 607377732,
+"geo_m": 8.55,
+"euc_m": 6.046957912868256,
+"detour_ratio": 1.413934100947707,
+"extra_m": 2.503042087131745,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/003"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+504,
+128
+],
+"source": [
+97,
+597
+],
+"heading": -2.956173248791554,
+"noise_seed": 1602381490,
+"geo_m": 8.76,
+"euc_m": 6.209750397560275,
+"detour_ratio": 1.4106847198627632,
+"extra_m": 2.5502496024397248,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/004"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+310,
+559
+],
+"source": [
+127,
+83
+],
+"heading": 1.5665092346242426,
+"noise_seed": 680056396,
+"geo_m": 8.47,
+"euc_m": 5.099656851200873,
+"detour_ratio": 1.6608960655863494,
+"extra_m": 3.3703431487991278,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/005"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+39,
+85
+],
+"source": [
+322,
+438
+],
+"heading": -1.8385232235191171,
+"noise_seed": 1973905716,
+"geo_m": 8.0,
+"euc_m": 4.524356307807775,
+"detour_ratio": 1.7682073328739019,
+"extra_m": 3.475643692192225,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/006"
+},
+{
+"building": "Greigsville",
+"difficulty": "hard",
+"split": "train",
+"start": [
+312,
+668
+],
+"source": [
+197,
+129
+],
+"heading": 2.063770116136637,
+"noise_seed": 108023024,
+"geo_m": 8.38,
+"euc_m": 5.511315632405751,
+"detour_ratio": 1.5205080889809313,
+"extra_m": 2.86868436759425,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Greigsville/hard/007"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+304,
+263
+],
+"source": [
+21,
+300
+],
+"heading": -0.4587854551835786,
+"noise_seed": 611746307,
+"geo_m": 3.2,
+"euc_m": 2.8540847920130195,
+"detour_ratio": 1.121200045967451,
+"extra_m": 0.3459152079869807,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/000"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+153,
+32
+],
+"source": [
+118,
+264
+],
+"heading": -0.2832408542902578,
+"noise_seed": 498498662,
+"geo_m": 2.67,
+"euc_m": 2.346252330845939,
+"detour_ratio": 1.137985017594989,
+"extra_m": 0.32374766915406106,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/001"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+695,
+122
+],
+"source": [
+248,
+85
+],
+"heading": -1.8798102656095725,
+"noise_seed": 274700772,
+"geo_m": 4.84,
+"euc_m": 4.485287058817975,
+"detour_ratio": 1.079083665444482,
+"extra_m": 0.3547129411820249,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/002"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+719,
+129
+],
+"source": [
+308,
+122
+],
+"heading": 2.2470268791145163,
+"noise_seed": 1630248893,
+"geo_m": 4.18,
+"euc_m": 4.1105960638330785,
+"detour_ratio": 1.016884153803768,
+"extra_m": 0.0694039361669212,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/003"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+359,
+129
+],
+"source": [
+842,
+118
+],
+"heading": -1.7705111246685814,
+"noise_seed": 2103302225,
+"geo_m": 4.94,
+"euc_m": 4.83125242561388,
+"detour_ratio": 1.0225091890892666,
+"extra_m": 0.10874757438612015,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/004"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+905,
+126
+],
+"source": [
+627,
+166
+],
+"heading": -1.3666298805917048,
+"noise_seed": 1372878875,
+"geo_m": 3.18,
+"euc_m": 2.8086295590554484,
+"detour_ratio": 1.1322247854820144,
+"extra_m": 0.37137044094455174,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/005"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+280,
+86
+],
+"source": [
+543,
+53
+],
+"heading": 1.4304923374780634,
+"noise_seed": 600178411,
+"geo_m": 2.96,
+"euc_m": 2.6506225683789837,
+"detour_ratio": 1.1167187796979408,
+"extra_m": 0.3093774316210163,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/006"
+},
+{
+"building": "Pablo",
+"difficulty": "easy",
+"split": "train",
+"start": [
+56,
+109
+],
+"source": [
+400,
+45
+],
+"heading": 1.0740990498339213,
+"noise_seed": 1614596347,
+"geo_m": 4.08,
+"euc_m": 3.4990284365806463,
+"detour_ratio": 1.166037965666577,
+"extra_m": 0.5809715634193537,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Pablo/easy/007"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+539,
+270
+],
+"source": [
+111,
+72
+],
+"heading": 0.18183898003246268,
+"noise_seed": 1184245785,
+"geo_m": 6.26,
+"euc_m": 4.715803218964931,
+"detour_ratio": 1.3274514879723933,
+"extra_m": 1.544196781035069,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/modest/000"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+43,
+302
+],
+"source": [
+496,
+49
+],
+"heading": -1.814637136285824,
+"noise_seed": 395470622,
+"geo_m": 7.0600000000000005,
+"euc_m": 5.188622167782118,
+"detour_ratio": 1.360669513351327,
+"extra_m": 1.871377832217883,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Pablo/modest/001"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+132,
+240
+],
+"source": [
+564,
+174
+],
+"heading": 2.830910144232048,
+"noise_seed": 1024111625,
+"geo_m": 5.66,
+"euc_m": 4.370125856311234,
+"detour_ratio": 1.2951572073893387,
+"extra_m": 1.289874143688766,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/modest/002"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+62,
+238
+],
+"source": [
+433,
+44
+],
+"heading": -2.6677117938582797,
+"noise_seed": 1717808618,
+"geo_m": 5.65,
+"euc_m": 4.186609606829851,
+"detour_ratio": 1.3495406858052488,
+"extra_m": 1.4633903931701493,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/modest/003"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+167,
+262
+],
+"source": [
+524,
+30
+],
+"heading": 0.6834675915783106,
+"noise_seed": 1131667572,
+"geo_m": 6.05,
+"euc_m": 4.257616704213755,
+"detour_ratio": 1.4209827751784998,
+"extra_m": 1.7923832957862444,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/modest/004"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+548,
+293
+],
+"source": [
+192,
+113
+],
+"heading": -1.6857575568414933,
+"noise_seed": 766512841,
+"geo_m": 5.36,
+"euc_m": 3.9891853805006354,
+"detour_ratio": 1.343632719151129,
+"extra_m": 1.370814619499365,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/modest/005"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+899,
+230
+],
+"source": [
+296,
+55
+],
+"heading": 0.9267565337571888,
+"noise_seed": 2034359938,
+"geo_m": 7.78,
+"euc_m": 6.278805618905558,
+"detour_ratio": 1.2390891631641419,
+"extra_m": 1.5011943810944421,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/modest/006"
+},
+{
+"building": "Pablo",
+"difficulty": "modest",
+"split": "train",
+"start": [
+434,
+132
+],
+"source": [
+925,
+278
+],
+"heading": -0.8802146484433933,
+"noise_seed": 1597403120,
+"geo_m": 6.37,
+"euc_m": 5.122470107282228,
+"detour_ratio": 1.24354068771319,
+"extra_m": 1.2475298927177718,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/modest/007"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+268,
+310
+],
+"source": [
+564,
+289
+],
+"heading": 1.0088191851005845,
+"noise_seed": 1690868033,
+"geo_m": 8.33,
+"euc_m": 2.967439974119106,
+"detour_ratio": 2.807133445883025,
+"extra_m": 5.362560025880894,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/hard/000"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+185,
+308
+],
+"source": [
+908,
+297
+],
+"heading": 2.417400158265856,
+"noise_seed": 1345795327,
+"geo_m": 11.0,
+"euc_m": 7.230836742729018,
+"detour_ratio": 1.5212623920822264,
+"extra_m": 3.769163257270982,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/hard/001"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+291,
+263
+],
+"source": [
+740,
+131
+],
+"heading": -1.5773758155653412,
+"noise_seed": 1640697540,
+"geo_m": 8.45,
+"euc_m": 4.680010683748489,
+"detour_ratio": 1.8055514337484182,
+"extra_m": 3.76998931625151,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/hard/002"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+263,
+306
+],
+"source": [
+902,
+121
+],
+"heading": 0.8738276659622075,
+"noise_seed": 1290755143,
+"geo_m": 10.32,
+"euc_m": 6.652413096012603,
+"detour_ratio": 1.551316770479229,
+"extra_m": 3.667586903987397,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/hard/003"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+639,
+316
+],
+"source": [
+105,
+232
+],
+"heading": 1.2674997425571108,
+"noise_seed": 26002579,
+"geo_m": 8.02,
+"euc_m": 5.405663696531629,
+"detour_ratio": 1.48362910647693,
+"extra_m": 2.61433630346837,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Pablo/hard/004"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+231,
+257
+],
+"source": [
+880,
+158
+],
+"heading": -1.6763022952876219,
+"noise_seed": 1165681144,
+"geo_m": 9.28,
+"euc_m": 6.565074257005781,
+"detour_ratio": 1.413540751667362,
+"extra_m": 2.714925742994218,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Pablo/hard/005"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+863,
+131
+],
+"source": [
+320,
+266
+],
+"heading": -0.1806751059045597,
+"noise_seed": 1100989130,
+"geo_m": 10.0,
+"euc_m": 5.595301600450149,
+"detour_ratio": 1.7872137579135121,
+"extra_m": 4.404698399549851,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/hard/006"
+},
+{
+"building": "Pablo",
+"difficulty": "hard",
+"split": "train",
+"start": [
+336,
+378
+],
+"source": [
+495,
+62
+],
+"heading": 2.4024860929216487,
+"noise_seed": 424958107,
+"geo_m": 8.290000000000001,
+"euc_m": 3.5374708479364183,
+"detour_ratio": 2.3434822098494377,
+"extra_m": 4.752529152063582,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Pablo/hard/007"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+434,
+841
+],
+"source": [
+175,
+838
+],
+"heading": -0.16788029195434095,
+"noise_seed": 1473140454,
+"geo_m": 2.62,
+"euc_m": 2.5901737393464557,
+"detour_ratio": 1.0115151583079018,
+"extra_m": 0.029826260653544434,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/000"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+478,
+851
+],
+"source": [
+27,
+808
+],
+"heading": -0.176228080367129,
+"noise_seed": 1558651827,
+"geo_m": 4.94,
+"euc_m": 4.530452516029718,
+"detour_ratio": 1.0903988028836447,
+"extra_m": 0.4095474839702824,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/001"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+472,
+550
+],
+"source": [
+498,
+315
+],
+"heading": -0.5412973388255038,
+"noise_seed": 1919486049,
+"geo_m": 2.61,
+"euc_m": 2.3643392311595224,
+"detour_ratio": 1.1039025050225133,
+"extra_m": 0.2456607688404775,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/002"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+523,
+415
+],
+"source": [
+468,
+769
+],
+"heading": -2.7607080545733327,
+"noise_seed": 948397812,
+"geo_m": 4.09,
+"euc_m": 3.5824712141202197,
+"detour_ratio": 1.1416700248363107,
+"extra_m": 0.5075287858797801,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/003"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+532,
+743
+],
+"source": [
+490,
+456
+],
+"heading": 2.453447067377649,
+"noise_seed": 442846162,
+"geo_m": 3.29,
+"euc_m": 2.9005689097140923,
+"detour_ratio": 1.1342602442512886,
+"extra_m": 0.3894310902859077,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/004"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+374,
+854
+],
+"source": [
+390,
+580
+],
+"heading": 1.3848885783033253,
+"noise_seed": 2051868150,
+"geo_m": 2.9,
+"euc_m": 2.744667557282667,
+"detour_ratio": 1.0565942648701392,
+"extra_m": 0.15533244271733304,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/005"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+473,
+750
+],
+"source": [
+509,
+391
+],
+"heading": -0.17173208615356605,
+"noise_seed": 377776884,
+"geo_m": 3.95,
+"euc_m": 3.6080049889100763,
+"detour_ratio": 1.0947878431823441,
+"extra_m": 0.3419950110899239,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/006"
+},
+{
+"building": "Ribera",
+"difficulty": "easy",
+"split": "train",
+"start": [
+490,
+758
+],
+"source": [
+111,
+780
+],
+"heading": -1.225222107652083,
+"noise_seed": 1248081478,
+"geo_m": 4.01,
+"euc_m": 3.7963798545456435,
+"detour_ratio": 1.0562694339447027,
+"extra_m": 0.21362014545435626,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Ribera/easy/007"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+212,
+311
+],
+"source": [
+348,
+664
+],
+"heading": -2.6457230118009054,
+"noise_seed": 1485732763,
+"geo_m": 5.23,
+"euc_m": 3.7829221509304154,
+"detour_ratio": 1.3825291114472642,
+"extra_m": 1.447077849069585,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Ribera/modest/000"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+204,
+850
+],
+"source": [
+384,
+351
+],
+"heading": 0.06533731093607198,
+"noise_seed": 1785580856,
+"geo_m": 6.79,
+"euc_m": 5.304724309518828,
+"detour_ratio": 1.2799911180711099,
+"extra_m": 1.4852756904811724,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/modest/001"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+444,
+213
+],
+"source": [
+94,
+660
+],
+"heading": -2.7105648201434853,
+"noise_seed": 1650780108,
+"geo_m": 7.97,
+"euc_m": 5.677226435505282,
+"detour_ratio": 1.403854521312687,
+"extra_m": 2.292773564494718,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Ribera/modest/002"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+252,
+226
+],
+"source": [
+187,
+840
+],
+"heading": -1.8416400288164225,
+"noise_seed": 1092901827,
+"geo_m": 7.2700000000000005,
+"euc_m": 6.1743096780125954,
+"detour_ratio": 1.1774595670005474,
+"extra_m": 1.095690321987405,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/modest/003"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+540,
+618
+],
+"source": [
+136,
+694
+],
+"heading": -0.28402737841635295,
+"noise_seed": 665811357,
+"geo_m": 5.36,
+"euc_m": 4.110863656216295,
+"detour_ratio": 1.3038622655107541,
+"extra_m": 1.2491363437837055,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Ribera/modest/004"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+419,
+327
+],
+"source": [
+103,
+714
+],
+"heading": 0.2877907425390678,
+"noise_seed": 412420949,
+"geo_m": 7.03,
+"euc_m": 4.9962485926943225,
+"detour_ratio": 1.4070556877973397,
+"extra_m": 2.0337514073056777,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Ribera/modest/005"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+168,
+835
+],
+"source": [
+300,
+231
+],
+"heading": 1.2939557866667526,
+"noise_seed": 1132678000,
+"geo_m": 7.36,
+"euc_m": 6.18255610568962,
+"detour_ratio": 1.1904461316941086,
+"extra_m": 1.1774438943103807,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Ribera/modest/006"
+},
+{
+"building": "Ribera",
+"difficulty": "modest",
+"split": "train",
+"start": [
+527,
+212
+],
+"source": [
+307,
+723
+],
+"heading": -2.73564433690731,
+"noise_seed": 2085325905,
+"geo_m": 7.3100000000000005,
+"euc_m": 5.5634611529155125,
+"detour_ratio": 1.3139302673425195,
+"extra_m": 1.746538847084488,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Ribera/modest/007"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+103,
+848
+],
+"source": [
+531,
+417
+],
+"heading": 0.8467000952844201,
+"noise_seed": 321894096,
+"geo_m": 8.59,
+"euc_m": 6.074084293126003,
+"detour_ratio": 1.414204937807867,
+"extra_m": 2.5159157068739972,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Ribera/hard/000"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+605,
+104
+],
+"source": [
+145,
+512
+],
+"heading": -0.7686378807738232,
+"noise_seed": 69247395,
+"geo_m": 8.68,
+"euc_m": 6.148690917585628,
+"detour_ratio": 1.4116826030683498,
+"extra_m": 2.5313090824143716,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/hard/001"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+548,
+116
+],
+"source": [
+466,
+717
+],
+"heading": 0.831933560692721,
+"noise_seed": 1462213623,
+"geo_m": 8.59,
+"euc_m": 6.065682154547829,
+"detour_ratio": 1.4161638841493744,
+"extra_m": 2.5243178454521704,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Ribera/hard/002"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+593,
+91
+],
+"source": [
+392,
+581
+],
+"heading": -2.3339197970522787,
+"noise_seed": 17106414,
+"geo_m": 8.11,
+"euc_m": 5.296234511424131,
+"detour_ratio": 1.5312766046341972,
+"extra_m": 2.8137654885758687,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/hard/003"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+541,
+851
+],
+"source": [
+508,
+157
+],
+"heading": 1.3410651884458789,
+"noise_seed": 1806426549,
+"geo_m": 9.870000000000001,
+"euc_m": 6.947841391396324,
+"detour_ratio": 1.4205851060765802,
+"extra_m": 2.9221586086036773,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Ribera/hard/004"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+177,
+198
+],
+"source": [
+65,
+799
+],
+"heading": -0.4653643431749068,
+"noise_seed": 1684509753,
+"geo_m": 9.11,
+"euc_m": 6.11346873714097,
+"detour_ratio": 1.4901523818473619,
+"extra_m": 2.9965312628590297,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/hard/005"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+593,
+98
+],
+"source": [
+431,
+692
+],
+"heading": -1.8467366399579166,
+"noise_seed": 1078883836,
+"geo_m": 9.06,
+"euc_m": 6.156947295535346,
+"detour_ratio": 1.4715084546151267,
+"extra_m": 2.9030527044646544,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Ribera/hard/006"
+},
+{
+"building": "Ribera",
+"difficulty": "hard",
+"split": "train",
+"start": [
+574,
+106
+],
+"source": [
+34,
+804
+],
+"heading": -1.5589520264751489,
+"noise_seed": 570667789,
+"geo_m": 12.38,
+"euc_m": 8.824987252115438,
+"detour_ratio": 1.4028348876121481,
+"extra_m": 3.555012747884563,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Ribera/hard/007"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+95,
+127
+],
+"source": [
+311,
+80
+],
+"heading": 1.8442731967934165,
+"noise_seed": 498076110,
+"geo_m": 2.63,
+"euc_m": 2.21054291973714,
+"detour_ratio": 1.1897529681589436,
+"extra_m": 0.4194570802628599,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/000"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+252,
+488
+],
+"source": [
+553,
+538
+],
+"heading": 3.0189241357910337,
+"noise_seed": 1668814282,
+"geo_m": 3.5100000000000002,
+"euc_m": 3.051245647272602,
+"detour_ratio": 1.1503498589625067,
+"extra_m": 0.4587543527273983,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/001"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+504,
+434
+],
+"source": [
+266,
+477
+],
+"heading": -0.6496627716592682,
+"noise_seed": 1752370182,
+"geo_m": 2.81,
+"euc_m": 2.4185326129701044,
+"detour_ratio": 1.161861529148102,
+"extra_m": 0.3914673870298957,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/002"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+537,
+173
+],
+"source": [
+518,
+421
+],
+"heading": -0.6652967117801531,
+"noise_seed": 576091675,
+"geo_m": 2.67,
+"euc_m": 2.487267577081324,
+"detour_ratio": 1.0734671350209544,
+"extra_m": 0.18273242291867575,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/003"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+334,
+96
+],
+"source": [
+90,
+139
+],
+"heading": -0.977206368399469,
+"noise_seed": 1921184545,
+"geo_m": 2.87,
+"euc_m": 2.47759964481754,
+"detour_ratio": 1.158379242587984,
+"extra_m": 0.3924003551824602,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/004"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+210,
+479
+],
+"source": [
+482,
+533
+],
+"heading": 1.7395580875816314,
+"noise_seed": 1863267548,
+"geo_m": 3.2600000000000002,
+"euc_m": 2.7730849247724096,
+"detour_ratio": 1.1755860669386287,
+"extra_m": 0.4869150752275906,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/005"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+596,
+546
+],
+"source": [
+335,
+523
+],
+"heading": 2.231879700147508,
+"noise_seed": 1464070649,
+"geo_m": 2.84,
+"euc_m": 2.6201145013147804,
+"detour_ratio": 1.0839220952270905,
+"extra_m": 0.21988549868521945,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/006"
+},
+{
+"building": "Sands1",
+"difficulty": "easy",
+"split": "train",
+"start": [
+294,
+48
+],
+"source": [
+248,
+286
+],
+"heading": 0.7392182030491159,
+"noise_seed": 222674638,
+"geo_m": 2.84,
+"euc_m": 2.4240462041801103,
+"detour_ratio": 1.1715948297943348,
+"extra_m": 0.41595379581988956,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands1/easy/007"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+476,
+249
+],
+"source": [
+290,
+659
+],
+"heading": 0.8290421481316614,
+"noise_seed": 81843240,
+"geo_m": 6.74,
+"euc_m": 4.502177251064201,
+"detour_ratio": 1.4970534530613682,
+"extra_m": 2.237822748935799,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/modest/000"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+542,
+271
+],
+"source": [
+270,
+501
+],
+"heading": -2.383736699457824,
+"noise_seed": 1467733325,
+"geo_m": 5.0200000000000005,
+"euc_m": 3.5620780451865457,
+"detour_ratio": 1.4092897281640284,
+"extra_m": 1.4579219548134548,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/modest/001"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+525,
+618
+],
+"source": [
+360,
+149
+],
+"heading": 0.6516457327520127,
+"noise_seed": 636712814,
+"geo_m": 6.34,
+"euc_m": 4.971780365221296,
+"detour_ratio": 1.2751971193960423,
+"extra_m": 1.3682196347787041,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Sands1/modest/002"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+274,
+81
+],
+"source": [
+510,
+523
+],
+"heading": -0.1830496234774226,
+"noise_seed": 834828975,
+"geo_m": 6.88,
+"euc_m": 5.010588787757383,
+"detour_ratio": 1.3730921237859792,
+"extra_m": 1.8694112122426167,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/modest/003"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+587,
+148
+],
+"source": [
+158,
+285
+],
+"heading": 0.4773763853619539,
+"noise_seed": 196417038,
+"geo_m": 5.66,
+"euc_m": 4.503443127208336,
+"detour_ratio": 1.2568161382574423,
+"extra_m": 1.156556872791664,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/modest/004"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+186,
+176
+],
+"source": [
+728,
+120
+],
+"heading": -2.7673953633075783,
+"noise_seed": 1678838596,
+"geo_m": 6.86,
+"euc_m": 5.448853090330111,
+"detour_ratio": 1.2589805388906892,
+"extra_m": 1.4111469096698892,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/modest/005"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+703,
+120
+],
+"source": [
+258,
+242
+],
+"heading": 1.917868432090927,
+"noise_seed": 799537869,
+"geo_m": 5.67,
+"euc_m": 4.614206323952149,
+"detour_ratio": 1.228813711811557,
+"extra_m": 1.055793676047851,
+"los_blocked": true,
+"walls": 4,
+"episode_id": "train/Sands1/modest/006"
+},
+{
+"building": "Sands1",
+"difficulty": "modest",
+"split": "train",
+"start": [
+388,
+640
+],
+"source": [
+580,
+150
+],
+"heading": 3.0014836025172844,
+"noise_seed": 726091644,
+"geo_m": 6.82,
+"euc_m": 5.262736930533389,
+"detour_ratio": 1.2959036505191186,
+"extra_m": 1.557263069466611,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/modest/007"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+170,
+562
+],
+"source": [
+361,
+191
+],
+"heading": -2.8042792889305037,
+"noise_seed": 270280756,
+"geo_m": 8.700000000000001,
+"euc_m": 4.172792829748441,
+"detour_ratio": 2.084934564202768,
+"extra_m": 4.52720717025156,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/hard/000"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+425,
+31
+],
+"source": [
+376,
+642
+],
+"heading": -0.9011995611264996,
+"noise_seed": 1330151296,
+"geo_m": 11.64,
+"euc_m": 6.129616627489846,
+"detour_ratio": 1.8989768377678662,
+"extra_m": 5.510383372510154,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/hard/001"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+220,
+572
+],
+"source": [
+711,
+151
+],
+"heading": -2.3112725336123057,
+"noise_seed": 1461950386,
+"geo_m": 9.120000000000001,
+"euc_m": 6.467781690811774,
+"detour_ratio": 1.4100661457012391,
+"extra_m": 2.6522183091882274,
+"los_blocked": true,
+"walls": 3,
+"episode_id": "train/Sands1/hard/002"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+333,
+609
+],
+"source": [
+447,
+129
+],
+"heading": -0.17465936764985068,
+"noise_seed": 222811107,
+"geo_m": 11.44,
+"euc_m": 4.933518014561212,
+"detour_ratio": 2.318832112548286,
+"extra_m": 6.506481985438787,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/hard/003"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+203,
+33
+],
+"source": [
+350,
+668
+],
+"heading": -3.0367141285238404,
+"noise_seed": 1722190751,
+"geo_m": 11.120000000000001,
+"euc_m": 6.5179291189763635,
+"detour_ratio": 1.7060633518743127,
+"extra_m": 4.6020708810236375,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/hard/004"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+205,
+453
+],
+"source": [
+279,
+124
+],
+"heading": 1.2326501970593382,
+"noise_seed": 216058657,
+"geo_m": 8.75,
+"euc_m": 3.372195130771646,
+"detour_ratio": 2.594749016791852,
+"extra_m": 5.377804869228354,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/hard/005"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+165,
+688
+],
+"source": [
+466,
+279
+],
+"heading": 0.6786191936861479,
+"noise_seed": 1082158513,
+"geo_m": 8.08,
+"euc_m": 5.0782083454698865,
+"detour_ratio": 1.5911123471741602,
+"extra_m": 3.0017916545301135,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands1/hard/006"
+},
+{
+"building": "Sands1",
+"difficulty": "hard",
+"split": "train",
+"start": [
+136,
+162
+],
+"source": [
+627,
+626
+],
+"heading": -2.7963428562189887,
+"noise_seed": 2008142351,
+"geo_m": 9.55,
+"euc_m": 6.755568073818811,
+"detour_ratio": 1.413648696252652,
+"extra_m": 2.79443192618119,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands1/hard/007"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+683,
+269
+],
+"source": [
+651,
+681
+],
+"heading": -1.4923821273410809,
+"noise_seed": 1871247528,
+"geo_m": 4.44,
+"euc_m": 4.132408498684514,
+"detour_ratio": 1.0744339533261058,
+"extra_m": 0.3075915013154864,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/000"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+610,
+355
+],
+"source": [
+668,
+617
+],
+"heading": -2.4907480333621947,
+"noise_seed": 859414564,
+"geo_m": 3.2,
+"euc_m": 2.6834306400576113,
+"detour_ratio": 1.1925033396545321,
+"extra_m": 0.5165693599423888,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/001"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+473,
+265
+],
+"source": [
+61,
+280
+],
+"heading": 1.8160899353560458,
+"noise_seed": 802577730,
+"geo_m": 4.2700000000000005,
+"euc_m": 4.122729678259296,
+"detour_ratio": 1.0357215566466353,
+"extra_m": 0.1472703217407041,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/002"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+639,
+343
+],
+"source": [
+667,
+584
+],
+"heading": -3.0478862337485513,
+"noise_seed": 188530807,
+"geo_m": 2.69,
+"euc_m": 2.426211037811839,
+"detour_ratio": 1.1087246567083744,
+"extra_m": 0.26378896218816106,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/003"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+496,
+500
+],
+"source": [
+268,
+522
+],
+"heading": -0.06690701457809656,
+"noise_seed": 687949724,
+"geo_m": 2.5,
+"euc_m": 2.290589443789524,
+"detour_ratio": 1.0914221257669072,
+"extra_m": 0.209410556210476,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/004"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+420,
+252
+],
+"source": [
+110,
+206
+],
+"heading": 0.0041912920787492425,
+"noise_seed": 21693794,
+"geo_m": 3.56,
+"euc_m": 3.1339432030590473,
+"detour_ratio": 1.135949112455222,
+"extra_m": 0.4260567969409528,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/005"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+636,
+513
+],
+"source": [
+578,
+206
+],
+"heading": 1.0754386623490682,
+"noise_seed": 1467389065,
+"geo_m": 3.65,
+"euc_m": 3.124307923364789,
+"detour_ratio": 1.1682587278622192,
+"extra_m": 0.5256920766352109,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/006"
+},
+{
+"building": "Sands2",
+"difficulty": "easy",
+"split": "train",
+"start": [
+396,
+395
+],
+"source": [
+412,
+678
+],
+"heading": -1.1615143907471734,
+"noise_seed": 855965329,
+"geo_m": 2.99,
+"euc_m": 2.8345193596093146,
+"detour_ratio": 1.0548525589933229,
+"extra_m": 0.15548064039068565,
+"los_blocked": false,
+"walls": 0,
+"episode_id": "train/Sands2/easy/007"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+446,
+638
+],
+"source": [
+661,
+255
+],
+"heading": 2.124431193367392,
+"noise_seed": 227768842,
+"geo_m": 5.98,
+"euc_m": 4.392197627611946,
+"detour_ratio": 1.3615052206226315,
+"extra_m": 1.5878023723880546,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/000"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+264,
+38
+],
+"source": [
+592,
+396
+],
+"heading": -0.7800283788848117,
+"noise_seed": 812275643,
+"geo_m": 6.86,
+"euc_m": 4.855388758894596,
+"detour_ratio": 1.412863179582305,
+"extra_m": 2.0046112411054047,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/001"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+273,
+126
+],
+"source": [
+563,
+340
+],
+"heading": -1.1662042422800798,
+"noise_seed": 2009178770,
+"geo_m": 5.04,
+"euc_m": 3.6041087663942664,
+"detour_ratio": 1.398403967991863,
+"extra_m": 1.4358912336057337,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/002"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+307,
+415
+],
+"source": [
+635,
+106
+],
+"heading": 2.4162763304413764,
+"noise_seed": 1363253101,
+"geo_m": 6.37,
+"euc_m": 4.506273404932284,
+"detour_ratio": 1.4135848910161104,
+"extra_m": 1.8637265950677158,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands2/modest/003"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+90,
+183
+],
+"source": [
+587,
+432
+],
+"heading": -0.4400470424694509,
+"noise_seed": 1523196899,
+"geo_m": 7.46,
+"euc_m": 5.5588667909925675,
+"detour_ratio": 1.3420001378856525,
+"extra_m": 1.9011332090074324,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/004"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+110,
+108
+],
+"source": [
+505,
+445
+],
+"heading": 3.098707049480211,
+"noise_seed": 43314325,
+"geo_m": 7.32,
+"euc_m": 5.192244216136218,
+"detour_ratio": 1.4097950125788077,
+"extra_m": 2.1277557838637824,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/005"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+453,
+563
+],
+"source": [
+40,
+247
+],
+"heading": 0.4680439016854634,
+"noise_seed": 1711521003,
+"geo_m": 7.29,
+"euc_m": 5.200240379059415,
+"detour_ratio": 1.40185827358207,
+"extra_m": 2.089759620940585,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/006"
+},
+{
+"building": "Sands2",
+"difficulty": "modest",
+"split": "train",
+"start": [
+125,
+46
+],
+"source": [
+415,
+409
+],
+"heading": -1.3705632543790605,
+"noise_seed": 255233524,
+"geo_m": 6.53,
+"euc_m": 4.646170466093555,
+"detour_ratio": 1.4054585486378735,
+"extra_m": 1.8838295339064448,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/modest/007"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+54,
+113
+],
+"source": [
+448,
+610
+],
+"heading": 2.989130194489417,
+"noise_seed": 2041527306,
+"geo_m": 8.91,
+"euc_m": 6.342278770284385,
+"detour_ratio": 1.404857831501544,
+"extra_m": 2.567721229715615,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/000"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+210,
+691
+],
+"source": [
+223,
+30
+],
+"heading": 0.5736933840787439,
+"noise_seed": 639180586,
+"geo_m": 10.36,
+"euc_m": 6.611278242518613,
+"detour_ratio": 1.567019208686834,
+"extra_m": 3.7487217574813867,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/001"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+86,
+46
+],
+"source": [
+494,
+530
+],
+"heading": -1.0068427319752367,
+"noise_seed": 1521305984,
+"geo_m": 8.92,
+"euc_m": 6.330244860982868,
+"detour_ratio": 1.4091082092225786,
+"extra_m": 2.5897551390171323,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/002"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+239,
+714
+],
+"source": [
+704,
+303
+],
+"heading": 1.0412805638844116,
+"noise_seed": 1453998715,
+"geo_m": 8.76,
+"euc_m": 6.206013213005592,
+"detour_ratio": 1.4115342167886722,
+"extra_m": 2.5539867869944075,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/003"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+146,
+25
+],
+"source": [
+597,
+436
+],
+"heading": 2.9653089907876833,
+"noise_seed": 278343550,
+"geo_m": 8.620000000000001,
+"euc_m": 6.101819400801698,
+"detour_ratio": 1.4126934007367453,
+"extra_m": 2.5181805991983026,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/004"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+679,
+663
+],
+"source": [
+159,
+37
+],
+"heading": 2.660378439422022,
+"noise_seed": 1645460854,
+"geo_m": 11.46,
+"euc_m": 8.138034160655753,
+"detour_ratio": 1.4082024938411621,
+"extra_m": 3.321965839344248,
+"los_blocked": true,
+"walls": 2,
+"episode_id": "train/Sands2/hard/005"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+307,
+699
+],
+"source": [
+247,
+151
+],
+"heading": 1.4725482740069005,
+"noise_seed": 709229317,
+"geo_m": 8.02,
+"euc_m": 5.512748860595774,
+"detour_ratio": 1.4548096063881388,
+"extra_m": 2.507251139404225,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/006"
+},
+{
+"building": "Sands2",
+"difficulty": "hard",
+"split": "train",
+"start": [
+299,
+695
+],
+"source": [
+729,
+247
+],
+"heading": 0.9931680711862807,
+"noise_seed": 2083331118,
+"geo_m": 8.78,
+"euc_m": 6.209702086251804,
+"detour_ratio": 1.4139164613772375,
+"extra_m": 2.5702979137481954,
+"los_blocked": true,
+"walls": 1,
+"episode_id": "train/Sands2/hard/007"
+}
+]
+}

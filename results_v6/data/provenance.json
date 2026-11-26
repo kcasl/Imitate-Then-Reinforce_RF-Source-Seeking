@@ -1,0 +1,85 @@
+{
+ "manifest_val": 180,
+ "manifest_test": 900,
+ "manifest_train": 184,
+ "split": {
+  "train": [
+   "Cantwell",
+   "Edgemere",
+   "Eudora",
+   "Greigsville",
+   "Pablo",
+   "Ribera",
+   "Sands1",
+   "Sands2"
+  ],
+  "val": [
+   "Swormville",
+   "Sisters1",
+   "Sisters2"
+  ],
+  "test": [
+   "Denmark",
+   "Eastville",
+   "Elmira",
+   "Mosquito",
+   "Scioto1",
+   "Scioto2"
+  ]
+ },
+ "demo_train": {
+  "episodes": 3600,
+  "rows": 130116,
+  "transitions": 126516,
+  "success_rate": 0.9958333333333333,
+  "buildings": [
+   "Cantwell",
+   "Edgemere",
+   "Eudora",
+   "Greigsville",
+   "Pablo",
+   "Ribera",
+   "Sands1",
+   "Sands2"
+  ]
+ },
+ "demo_val": {
+  "episodes": 240,
+  "rows": 8524,
+  "transitions": 8284,
+  "success_rate": 1.0,
+  "buildings": [
+   "Sisters1",
+   "Sisters2",
+   "Swormville"
+  ]
+ },
+ "explore_train": {
+  "episodes": 1800,
+  "rows": 217800,
+  "transitions": 216000,
+  "success_rate": 0.0,
+  "buildings": [
+   "Cantwell",
+   "Edgemere",
+   "Eudora",
+   "Greigsville",
+   "Pablo",
+   "Ribera",
+   "Sands1",
+   "Sands2"
+  ]
+ },
+ "explore_val": {
+  "episodes": 300,
+  "rows": 36300,
+  "transitions": 36000,
+  "success_rate": 0.0,
+  "buildings": [
+   "Sisters1",
+   "Sisters2",
+   "Swormville"
+  ]
+ },
+ "manifest_valL": 540
+}

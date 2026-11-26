@@ -1,0 +1,78 @@
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+=== teacher / easy ===
+  train       success=87.5% SPL=1.09 geo=3.4m walls=0.0
+  val_seen    success=100.0% SPL=1.26 geo=3.5m walls=0.0
+  val_unseen  success=100.0% SPL=1.28 geo=3.3m walls=0.0
+  test        success=93.8% SPL=1.20 geo=3.3m walls=0.0
+=== teacher / modest ===
+  train       success=87.5% SPL=0.98 geo=6.3m walls=1.4
+  val_seen    success=93.8% SPL=1.06 geo=6.1m walls=1.4
+  val_unseen  success=100.0% SPL=1.12 geo=6.5m walls=1.6
+  test        success=62.5% SPL=0.72 geo=6.6m walls=1.9
+=== teacher / hard ===
+  train       success=87.5% SPL=0.92 geo=9.3m walls=1.6
+  val_seen    success=87.5% SPL=0.94 geo=9.3m walls=1.8
+  val_unseen  success=75.0% SPL=0.80 geo=9.7m walls=1.2
+  test        success=62.5% SPL=0.67 geo=9.8m walls=2.6
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+=== dagger_easy / easy ===
+  train       success=62.5% SPL=0.67 geo=3.8m walls=0.0
+  val_seen    success=50.0% SPL=0.41 geo=3.1m walls=0.0
+  val_unseen  success=50.0% SPL=0.46 geo=3.7m walls=0.0
+  test        success=43.8% SPL=0.42 geo=3.4m walls=0.0
+=== dagger_easy / modest ===
+  train       success=12.5% SPL=0.07 geo=6.0m walls=1.4
+  val_seen    success=0.0% SPL=0.00 geo=6.5m walls=1.2
+  val_unseen  success=25.0% SPL=0.29 geo=6.3m walls=1.4
+  test        success=18.8% SPL=0.13 geo=6.5m walls=1.5
+=== dagger_easy / hard ===
+  train       success=0.0% SPL=0.00 geo=8.9m walls=1.5
+  val_seen    success=0.0% SPL=0.00 geo=9.1m walls=1.4
+  val_unseen  success=6.2% SPL=0.02 geo=9.2m walls=1.2
+  test        success=6.2% SPL=0.07 geo=9.4m walls=2.1
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+=== dagger_modest / modest ===
+  train       success=37.5% SPL=0.22 geo=6.5m walls=1.6
+  val_seen    success=25.0% SPL=0.19 geo=6.4m walls=1.6
+  val_unseen  success=31.2% SPL=0.34 geo=6.7m walls=1.3
+  test        success=25.0% SPL=0.19 geo=6.1m walls=1.6
+=== dagger_hard / hard ===
+  train       success=6.2% SPL=0.03 geo=9.2m walls=1.6
+  val_seen    success=12.5% SPL=0.07 geo=9.0m walls=1.3
+  val_unseen  success=6.2% SPL=0.03 geo=9.7m walls=1.1
+  test        success=25.0% SPL=0.15 geo=9.2m walls=2.3
+=== ilft_easy / easy ===
+  train       success=62.5% SPL=0.45 geo=3.3m walls=0.0
+  val_seen    success=56.2% SPL=0.60 geo=3.3m walls=0.0
+  val_unseen  success=37.5% SPL=0.31 geo=3.3m walls=0.0
+  test        success=31.2% SPL=0.24 geo=3.4m walls=0.0
+=== ilft_modest / modest ===
+  train       success=31.2% SPL=0.31 geo=6.3m walls=1.4
+  val_seen    success=18.8% SPL=0.09 geo=7.0m walls=1.6
+  val_unseen  success=25.0% SPL=0.09 geo=6.6m walls=1.2
+  test        success=31.2% SPL=0.18 geo=6.6m walls=1.6
+=== ilft_hard / hard ===
+  train       success=0.0% SPL=0.00 geo=8.9m walls=1.8
+  val_seen    success=18.8% SPL=0.08 geo=9.5m walls=1.5
+  val_unseen  success=18.8% SPL=0.13 geo=9.5m walls=1.1
+  test        success=6.2% SPL=0.07 geo=9.7m walls=2.8
+wrote outputs/v2_protocol/master_eval.csv and outputs/v2_protocol/RESULTS.md

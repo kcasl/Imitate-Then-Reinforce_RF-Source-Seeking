@@ -1,0 +1,44 @@
+{
+ "checkpoint": "best_val.pt",
+ "ckpt_step": 50,
+ "tau_stop": 0.5,
+ "val_calibration": {
+  "0.3": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  },
+  "0.5": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  },
+  "0.7": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  },
+  "0.85": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  },
+  "0.95": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  },
+  "0.99": {
+   "macro_sr": 0.0,
+   "macro_spl": 0.0
+  }
+ },
+ "test": {
+  "macro_sr": 0.0,
+  "macro_spl": 0.0,
+  "sr": 0.0,
+  "spl": 0.0
+ },
+ "seen": {
+  "macro_sr": 0.0,
+  "macro_spl": 0.0,
+  "sr": 0.0,
+  "spl": 0.0
+ },
+ "gen_gap_sr": 0.0
+}

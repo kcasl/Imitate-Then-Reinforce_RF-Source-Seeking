@@ -1,0 +1,8 @@
+03:08:30 START pre_act_s11
+03:08:30 START pre_agn_s11
+03:08:30 START B1_s11
+03:08:30 START B0_s11
+03:09:45 DONE pre_act_s11 rc=0
+03:09:45 START P1_s11
+03:09:50 DONE pre_agn_s11 rc=0
+03:09:50 START P1-agnostic_s11

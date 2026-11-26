@@ -1,0 +1,206 @@
+{
+ "all": {
+  "n": 900,
+  "sr": 0.42333333333333334,
+  "spl": 0.2745497777777778,
+  "progress": 0.4756807777777778,
+  "collisions": 45.467777777777776,
+  "teacher_agree": 0.20805555555555555,
+  "recovery_rate": 0.3881228978007762,
+  "early_stop_remaining_m_median": 1.12,
+  "categories": {
+   "success": 381,
+   "turn_loop": 6,
+   "jam": 321,
+   "early_stop": 38,
+   "wander": 154
+  }
+ },
+ "difficulty=easy": {
+  "n": 300,
+  "sr": 0.5433333333333333,
+  "spl": 0.3921156666666667,
+  "progress": 0.47314300000000004,
+  "collisions": 43.64333333333333,
+  "teacher_agree": 0.25334999999999996,
+  "recovery_rate": 0.36329767441860467,
+  "early_stop_remaining_m_median": 1.06,
+  "categories": {
+   "success": 163,
+   "turn_loop": 4,
+   "jam": 103,
+   "early_stop": 15,
+   "wander": 15
+  }
+ },
+ "difficulty=hard": {
+  "n": 300,
+  "sr": 0.2966666666666667,
+  "spl": 0.17236466666666667,
+  "progress": 0.44483233333333333,
+  "collisions": 43.093333333333334,
+  "teacher_agree": 0.18192999999999998,
+  "recovery_rate": 0.39346020761245676,
+  "early_stop_remaining_m_median": 1.22,
+  "categories": {
+   "jam": 101,
+   "wander": 98,
+   "success": 89,
+   "early_stop": 11,
+   "turn_loop": 1
+  }
+ },
+ "difficulty=modest": {
+  "n": 300,
+  "sr": 0.43,
+  "spl": 0.259169,
+  "progress": 0.509067,
+  "collisions": 49.666666666666664,
+  "teacher_agree": 0.18888666666666665,
+  "recovery_rate": 0.40223048327137545,
+  "early_stop_remaining_m_median": 1.09,
+  "categories": {
+   "jam": 117,
+   "success": 129,
+   "wander": 41,
+   "early_stop": 12,
+   "turn_loop": 1
+  }
+ },
+ "building=Denmark": {
+  "n": 150,
+  "sr": 0.49333333333333335,
+  "spl": 0.33146533333333333,
+  "progress": 0.5406826666666666,
+  "collisions": 47.88,
+  "teacher_agree": 0.19465333333333334,
+  "recovery_rate": 0.39861475409836067,
+  "early_stop_remaining_m_median": 1.16,
+  "categories": {
+   "success": 74,
+   "turn_loop": 1,
+   "jam": 58,
+   "early_stop": 9,
+   "wander": 8
+  }
+ },
+ "building=Eastville": {
+  "n": 150,
+  "sr": 0.38666666666666666,
+  "spl": 0.256162,
+  "progress": 0.46031800000000006,
+  "collisions": 51.9,
+  "teacher_agree": 0.20195333333333332,
+  "recovery_rate": 0.32235714285714295,
+  "early_stop_remaining_m_median": 1.105,
+  "categories": {
+   "jam": 59,
+   "early_stop": 10,
+   "success": 58,
+   "wander": 22,
+   "turn_loop": 1
+  }
+ },
+ "building=Elmira": {
+  "n": 150,
+  "sr": 0.5066666666666667,
+  "spl": 0.3359413333333333,
+  "progress": 0.5663373333333334,
+  "collisions": 46.193333333333335,
+  "teacher_agree": 0.20562,
+  "recovery_rate": 0.4196299212598425,
+  "early_stop_remaining_m_median": 1.07,
+  "categories": {
+   "jam": 52,
+   "success": 76,
+   "wander": 16,
+   "turn_loop": 1,
+   "early_stop": 5
+  }
+ },
+ "building=Mosquito": {
+  "n": 150,
+  "sr": 0.4,
+  "spl": 0.26131466666666664,
+  "progress": 0.4204553333333333,
+  "collisions": 35.56,
+  "teacher_agree": 0.22101333333333334,
+  "recovery_rate": 0.4254848484848485,
+  "early_stop_remaining_m_median": 1.16,
+  "categories": {
+   "success": 60,
+   "jam": 45,
+   "wander": 39,
+   "early_stop": 6
+  }
+ },
+ "building=Scioto1": {
+  "n": 150,
+  "sr": 0.43333333333333335,
+  "spl": 0.271974,
+  "progress": 0.48735666666666666,
+  "collisions": 44.833333333333336,
+  "teacher_agree": 0.2399133333333333,
+  "recovery_rate": 0.35407692307692307,
+  "early_stop_remaining_m_median": 1.045,
+  "categories": {
+   "jam": 53,
+   "wander": 23,
+   "success": 65,
+   "early_stop": 6,
+   "turn_loop": 3
+  }
+ },
+ "building=Scioto2": {
+  "n": 150,
+  "sr": 0.32,
+  "spl": 0.19044133333333335,
+  "progress": 0.3789346666666667,
+  "collisions": 46.44,
+  "teacher_agree": 0.18518,
+  "recovery_rate": 0.40650000000000003,
+  "early_stop_remaining_m_median": 1.08,
+  "categories": {
+   "jam": 54,
+   "success": 48,
+   "wander": 46,
+   "early_stop": 2
+  }
+ },
+ "los_blocked=0": {
+  "n": 300,
+  "sr": 0.5433333333333333,
+  "spl": 0.3921156666666667,
+  "progress": 0.47314300000000004,
+  "collisions": 43.64333333333333,
+  "teacher_agree": 0.25334999999999996,
+  "recovery_rate": 0.36329767441860467,
+  "early_stop_remaining_m_median": 1.06,
+  "categories": {
+   "success": 163,
+   "turn_loop": 4,
+   "jam": 103,
+   "early_stop": 15,
+   "wander": 15
+  }
+ },
+ "los_blocked=1": {
+  "n": 600,
+  "sr": 0.36333333333333334,
+  "spl": 0.2157668333333333,
+  "progress": 0.47694966666666666,
+  "collisions": 46.38,
+  "teacher_agree": 0.18540833333333334,
+  "recovery_rate": 0.39768817204301077,
+  "early_stop_remaining_m_median": 1.17,
+  "categories": {
+   "jam": 218,
+   "success": 218,
+   "wander": 139,
+   "early_stop": 23,
+   "turn_loop": 2
+  }
+ },
+ "macro_sr": 0.42333333333333334,
+ "macro_spl": 0.27454977777777784
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "reached": true,
+    "steps": 10,
+    "path_m": 2.4,
+    "d_ce_m": 0.523545604508337,
+    "building": "Sisters1",
+    "obs_dim": 68,
+    "travel_e_cells": 240.0,
+    "travel_c_cells": 210.0
+  },
+  {
+    "reached": true,
+    "steps": 12,
+    "path_m": 2.9999999999999996,
+    "d_ce_m": 0.5110772935672255,
+    "building": "Edgemere",
+    "obs_dim": 68,
+    "travel_e_cells": 300.0,
+    "travel_c_cells": 270.0
+  }
+]

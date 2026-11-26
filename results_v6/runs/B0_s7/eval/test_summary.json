@@ -1,0 +1,184 @@
+{
+ "all": {
+  "n": 900,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.05889288888888889,
+  "collisions": 14.822222222222223,
+  "teacher_agree": 0.19115333333333331,
+  "recovery_rate": 0.23271508379888273,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 617,
+   "wander": 171,
+   "jam": 112
+  }
+ },
+ "difficulty=easy": {
+  "n": 300,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.06062866666666667,
+  "collisions": 19.426666666666666,
+  "teacher_agree": 0.19929333333333332,
+  "recovery_rate": 0.21008333333333332,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 229,
+   "wander": 34,
+   "jam": 37
+  }
+ },
+ "difficulty=hard": {
+  "n": 300,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.038576000000000006,
+  "collisions": 16.933333333333334,
+  "teacher_agree": 0.18271666666666667,
+  "recovery_rate": 0.23168478260869563,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "jam": 50,
+   "turn_loop": 157,
+   "wander": 93
+  }
+ },
+ "difficulty=modest": {
+  "n": 300,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.077474,
+  "collisions": 8.106666666666667,
+  "teacher_agree": 0.19145,
+  "recovery_rate": 0.2559444444444444,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "jam": 25,
+   "turn_loop": 231,
+   "wander": 44
+  }
+ },
+ "building=Denmark": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.06084933333333333,
+  "collisions": 20.053333333333335,
+  "teacher_agree": 0.18417333333333333,
+  "recovery_rate": 0.21762745098039216,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 105,
+   "wander": 17,
+   "jam": 28
+  }
+ },
+ "building=Eastville": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.07467066666666668,
+  "collisions": 15.4,
+  "teacher_agree": 0.19798000000000002,
+  "recovery_rate": 0.23347457627118645,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 102,
+   "wander": 31,
+   "jam": 17
+  }
+ },
+ "building=Elmira": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.05489199999999999,
+  "collisions": 13.386666666666667,
+  "teacher_agree": 0.20539333333333334,
+  "recovery_rate": 0.24975714285714282,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 109,
+   "wander": 20,
+   "jam": 21
+  }
+ },
+ "building=Mosquito": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.05739866666666667,
+  "collisions": 12.833333333333334,
+  "teacher_agree": 0.18,
+  "recovery_rate": 0.23975000000000005,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 93,
+   "jam": 16,
+   "wander": 41
+  }
+ },
+ "building=Scioto1": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.059561333333333334,
+  "collisions": 11.78,
+  "teacher_agree": 0.1996333333333333,
+  "recovery_rate": 0.1187142857142857,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 126,
+   "jam": 11,
+   "wander": 13
+  }
+ },
+ "building=Scioto2": {
+  "n": 150,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.04598533333333333,
+  "collisions": 15.48,
+  "teacher_agree": 0.17973999999999998,
+  "recovery_rate": 0.26229729729729734,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "wander": 49,
+   "turn_loop": 82,
+   "jam": 19
+  }
+ },
+ "los_blocked=0": {
+  "n": 300,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.06062866666666667,
+  "collisions": 19.426666666666666,
+  "teacher_agree": 0.19929333333333332,
+  "recovery_rate": 0.21008333333333332,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "turn_loop": 229,
+   "wander": 34,
+   "jam": 37
+  }
+ },
+ "los_blocked=1": {
+  "n": 600,
+  "sr": 0.0,
+  "spl": 0.0,
+  "progress": 0.05802499999999999,
+  "collisions": 12.52,
+  "teacher_agree": 0.18708333333333332,
+  "recovery_rate": 0.23965328467153282,
+  "early_stop_remaining_m_median": null,
+  "categories": {
+   "jam": 75,
+   "turn_loop": 388,
+   "wander": 137
+  }
+ },
+ "macro_sr": 0.0,
+ "macro_spl": 0.0
+}

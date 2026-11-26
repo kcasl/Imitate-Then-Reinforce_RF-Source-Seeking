@@ -1,0 +1,10 @@
+4 jobs pending: ['B3_s7', 'B4_s7', 'P3_s7', 'P4_s7']
+06:13:34 START B3_s7 gpu0
+06:13:34 START P3_s7 gpu1
+06:16:34 DONE B3_s7 rc=0
+06:16:34 START B4_s7 gpu0
+06:17:24 DONE P3_s7 rc=0
+06:17:24 START P4_s7 gpu1
+06:29:04 DONE B4_s7 rc=0
+06:48:04 DONE P4_s7 rc=0
+ALL DONE

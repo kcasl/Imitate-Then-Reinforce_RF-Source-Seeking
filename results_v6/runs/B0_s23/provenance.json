@@ -1,0 +1,27 @@
+{
+ "method": "B0",
+ "seed": 23,
+ "reward": "oracle",
+ "iters": 2000,
+ "workers": 14,
+ "T": 128,
+ "env_steps": 3584000,
+ "params_actor": 554666,
+ "params_critic": 554666,
+ "trainable": "all actor + critic params (nothing frozen)",
+ "train_envs": [
+  "Cantwell",
+  "Edgemere",
+  "Eudora",
+  "Greigsville",
+  "Pablo",
+  "Ribera",
+  "Sands1",
+  "Sands2"
+ ],
+ "difficulty_sampling": "uniform easy/modest/hard",
+ "lr_actor": 0.0003,
+ "ent_coef": 0.03,
+ "kl_coef": 0.0,
+ "critic_warmup": 0
+}

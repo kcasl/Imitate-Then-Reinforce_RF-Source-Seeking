@@ -1,0 +1,41 @@
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+Loading ADWA occupancy maps at native PNG resolution (no downsample)
+  loaded Cantwell: 1528x727 px @ 1 cm/px, spawn=425489
+  loaded Denmark: 815x546 px @ 1 cm/px, spawn=150100
+  loaded Eastville: 1041x1408 px @ 1 cm/px, spawn=437150
+  loaded Edgemere: 348x733 px @ 1 cm/px, spawn=155957
+  loaded Elmira: 538x847 px @ 1 cm/px, spawn=157650
+  loaded Eudora: 709x560 px @ 1 cm/px, spawn=126025
+  loaded Greigsville: 782x694 px @ 1 cm/px, spawn=189000
+  loaded Mosquito: 1118x2346 px @ 1 cm/px, spawn=911325
+  loaded Pablo: 1002x440 px @ 1 cm/px, spawn=156475
+  loaded Ribera: 638x876 px @ 1 cm/px, spawn=229200
+  loaded Sands1: 772x724 px @ 1 cm/px, spawn=268600
+  loaded Sands2: 772x724 px @ 1 cm/px, spawn=295586
+  loaded Scioto1: 1197x1020 px @ 1 cm/px, spawn=399650
+  loaded Scioto2: 1197x1020 px @ 1 cm/px, spawn=441975
+  loaded Sisters1: 1017x848 px @ 1 cm/px, spawn=225775
+  loaded Sisters2: 1017x848 px @ 1 cm/px, spawn=128450
+  loaded Swormville: 709x1052 px @ 1 cm/px, spawn=245375
+v3_s23 v3_dagger  easy   train      success=37.5% SPL=0.26
+v3_s23 v3_dagger  easy   val_seen   success=50.0% SPL=0.37
+v3_s23 v3_dagger  easy   test       success=50.0% SPL=0.33
+/home/robust_lab/anaconda3/envs/MIMO/lib/python3.12/site-packages/torch/nn/modules/transformer.py:144: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.self_attn.batch_first was not True(use batch_first for better inference performance)
+  self.encoder = TransformerEncoder(
+v3_s23 v3_dagger  modest train      success=12.5% SPL=0.08
+v3_s23 v3_dagger  modest val_seen   success=12.5% SPL=0.11
+v3_s23 v3_dagger  modest test       success=6.2% SPL=0.05
+v3_s23 v3_dagger  hard   train      success=3.1% SPL=0.02
+v3_s23 v3_dagger  hard   val_seen   success=6.2% SPL=0.04
+v3_s23 v3_dagger  hard   test       success=0.0% SPL=0.00
+v3_s23 v3_ilft    easy   train      success=34.4% SPL=0.22
+v3_s23 v3_ilft    easy   val_seen   success=43.8% SPL=0.32
+v3_s23 v3_ilft    easy   test       success=25.0% SPL=0.16
+v3_s23 v3_ilft    modest train      success=9.4% SPL=0.06
+v3_s23 v3_ilft    modest val_seen   success=3.1% SPL=0.01
+v3_s23 v3_ilft    modest test       success=15.6% SPL=0.11
+v3_s23 v3_ilft    hard   train      success=0.0% SPL=0.00
+v3_s23 v3_ilft    hard   val_seen   success=0.0% SPL=0.00
+v3_s23 v3_ilft    hard   test       success=9.4% SPL=0.08
+wrote outputs/v3_protocol/eval/episodes_v3_s23_strict.csv

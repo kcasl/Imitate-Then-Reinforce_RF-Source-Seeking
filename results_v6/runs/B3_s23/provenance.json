@@ -1,0 +1,81 @@
+{
+ "method": "B3",
+ "label": "B3 IL+DAgger",
+ "kind": "dagger",
+ "seed": 23,
+ "init": "B1",
+ "pretrain": null,
+ "dyn_mode": "none",
+ "workers": 12,
+ "hp": {
+  "rounds": 4,
+  "n_per_diff": 200,
+  "betas": [
+   0.5,
+   0.25,
+   0.1,
+   0.0
+  ],
+  "steps_per_round": 1500,
+  "lr_scale": 0.5
+ },
+ "label_envs": [
+  "Cantwell",
+  "Edgemere",
+  "Eudora",
+  "Greigsville",
+  "Pablo",
+  "Ribera",
+  "Sands1",
+  "Sands2"
+ ],
+ "reward": "oracle",
+ "params_total": 554666,
+ "demo_episodes": 3600,
+ "dagger_rounds": [
+  {
+   "episodes": 600,
+   "rows": 22677,
+   "beta": 0.5,
+   "sr_easy": 0.99,
+   "sr_modest": 0.965,
+   "sr_hard": 0.97,
+   "round": 0,
+   "pool_episodes": 4200,
+   "pool_rows": 152793
+  },
+  {
+   "episodes": 600,
+   "rows": 38406,
+   "beta": 0.25,
+   "sr_easy": 0.94,
+   "sr_modest": 0.95,
+   "sr_hard": 0.915,
+   "round": 1,
+   "pool_episodes": 4800,
+   "pool_rows": 191199
+  },
+  {
+   "episodes": 600,
+   "rows": 60414,
+   "beta": 0.1,
+   "sr_easy": 0.935,
+   "sr_modest": 0.82,
+   "sr_hard": 0.75,
+   "round": 2,
+   "pool_episodes": 5400,
+   "pool_rows": 251613
+  },
+  {
+   "episodes": 600,
+   "rows": 96108,
+   "beta": 0.0,
+   "sr_easy": 0.685,
+   "sr_modest": 0.54,
+   "sr_hard": 0.405,
+   "round": 3,
+   "pool_episodes": 6000,
+   "pool_rows": 347721
+  }
+ ]
+}
