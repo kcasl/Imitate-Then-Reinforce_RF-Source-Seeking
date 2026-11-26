@@ -1,4 +1,4 @@
-# MIMOPathFinder — v6: Action-Conditioned MIMO CSI Dynamics for RF Source Seeking
+# v6: Action-Conditioned MIMO CSI Dynamics for RF Source Seeking
 
 An agent must reach a hidden RF transmitter inside an unseen building
 (ADWA IROS-2020 floorplans, 1 cm/px) using **only** a wideband 4×4 MIMO
